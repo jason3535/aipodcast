@@ -998,5 +998,35 @@
 "t": "Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & Mailchimp ",
 "why": "两位嘉宾均不在站内名单中，且为多人对谈节目，非单一主嘉宾的实质性AI访谈。",
 "at": "2026-11-27"
+},
+"-V8jDI2-qgw|josephkim": {
+"t": "Joe Rogan Experience #2587 - Anthony Kim",
+"why": "视频嘉宾是高尔夫球手Anthony Kim，与OpenAI金融服务负责人Joseph Kim无关，属同名误搜。",
+"at": "2026-11-29"
+},
+"cU9uOHRWDmE|vladtenev": {
+"t": "Explosive Growth & Near-Death Survival | Vlad Tenev, Robinhood",
+"why": "人物身份核验一致（Robinhood CEO），但这是David Senra的创业/商业访谈，聚焦公司成长与生存经历，非实质性AI/技术访谈，不符合AI播客收录",
+"at": "2026-11-29"
+},
+"Lmmrt8SkshQ|brettadcock": {
+"t": "Colby Adcock - What If China Can Build a Million Drones a Month? | SRS #359",
+"why": "视频嘉宾是 Colby Adcock（Scout AI 联合创始人兼 CEO），并非 Figure 的 Brett Adcock，两人仅姓氏相同，身份不符。",
+"at": "2026-11-29"
+},
+"cYJbH1rCiMw|danklein": {
+"t": "Ethan Klein is coming back?! + Hailey Bieber Interview disaster",
+"why": "视频是娱乐八卦播客，讨论Ethan Klein与Hailey Bieber，与UC Berkeley NLP教授Dan Klein无关，属同名误搜。",
+"at": "2026-11-29"
+},
+"jiXyYYlt7Yk|scottwu": {
+"t": "🤠 LIVE from TX with TK, Jon Gray & Scott Wu",
+"why": "TBPN 是多人直播访谈栏目，本集同时有 TK、Jon Gray、Scott Wu 三位嘉宾，Scott Wu 只占其中一段，不是围绕他的完整单集。",
+"at": "2026-11-29"
+},
+"DJ6TPvs9NWw": {
+"t": "Message-Market vs Product-Market Fit | Founders Should Launch Broken Products | ",
+"why": "嘉宾David Paffenholz不在站内人物名单中，且为创业访谈而非名单人物主讲。",
+"at": "2026-11-29"
 }
 }
