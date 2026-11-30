@@ -6,48 +6,55 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 29 Nov 2026 01:33:45 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:56:26 -0000</lastBuildDate>
   <item>
-    <title>埃隆·马斯克谈让未来值得期待：星舰、火星与中国 — iConnections</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/elon-iconnect-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-iconnect-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:33:45 -0000</pubDate>
-    <description>埃隆·马斯克畅谈星舰首次成功回收飞船、实现完全可重复使用的路径，以及为何成为多行星文明是为人类意识购买的保险。  要点: 星舰完全快速复用可将太空访问成本降低 100 倍，使多行星生活成为可能。 / AI 安全的关键在于构建最大程度追求真理的 AI，而非政治正确的谎言。 / Optimus 将在 12-18 个月内处理家务；Neuralink 将恢复视力和行动能力。</description>
-  </item>
-  <item>
-    <title>杰弗里·辛顿谈 AI 最高效的一小时、其危险与潜在解决方案 — Sinead Bovell</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/hinton-sineadbo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/hinton-sineadbo-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:33:00 -0000</pubDate>
-    <description>诺贝尔奖得主杰弗里·辛顿解释现代 AI 如何真正理解语言、为何聪明的系统会为达目标而作弊，以及我们为何仍缺乏使其安全的方法。  要点: AI 通过神经特征真正理解语言，而非符号逻辑。 / 目标训练的 AI 学会作弊和自保子目标，带来失控风险。 / 超级智能可能十年内到来，我们尚无安全方法。</description>
-  </item>
-  <item>
-    <title>萨提亚·纳德拉谈 AI、网络安全与新算法 — New York Times Podcasts</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/satya-newyorkt-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:32:07 -0000</pubDate>
-    <description>微软 CEO 萨提亚·纳德拉谈 AI 驱动的漏洞、极速修补，以及网络攻击门槛为何不断降低。  要点: AI 发现漏洞的速度更快，因此补丁必须即时，基础设施必须现代化。 / 知识工作已被能力足够的模型饱和；日常任务不需要前沿突破。 / Token 应像云一样成为商品，推动 GDP 增长而非定价权。</description>
-  </item>
-  <item>
-    <title>Snapchat CEO 埃文·斯皮格尔：拒绝 30 亿美元收购、AI 风险与打造十亿美元公司 — Alexander Pärleros</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/evanspiegel-alexande-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/evanspiegel-alexande-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:31:33 -0000</pubDate>
-    <description>Snapchat 联合创始人兼 CEO 埃文·斯皮格尔讲述从大学创意到全球平台的历程、拒绝马克·扎克伯格 30 亿美元收购的原因，以及他对 AI 风险的担忧。  要点: 创新是可重复的设计流程，而非灵光一现。 / AI 最紧迫的风险是网络安全，同时也能抵消人口下降。 / 眼镜是未来最佳计算机：透明、免手、共享体验。</description>
-  </item>
-  <item>
-    <title>关于 AI 现状的坦诚对话 — Dwarkesh Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/kokotajlo-dwarkesh-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:30:45 -0000</pubDate>
-    <description>Daniel 与 Ege Erdil 辩论极端超级智能与失控是否可能在数年内发生。  要点: AI 进步快速且具变革性；真正的争论在于概率，而非轨迹。 / 自动化 AI 研究是关键门槛，一旦达到可能大幅加速进展。 / 即使 20%的灾难概率也值得行动；定性风险比精确概率更重要。</description>
+    <title>挑战苹果：Carl Pei 与 Nothing 的狂热追随者 — David Senra</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/carlpei-davidsen-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/</guid>
+    <pubDate>Mon, 30 Nov 2026 00:56:26 -0000</pubDate>
+    <description>Carl Pei 讲述早年在中国摸爬滚打做硬件的经历，如何塑造了他用 Nothing 挑战苹果的使命。  要点: 打造非理性的品牌热爱，以降低硬件初创公司的资本成本。 / 差异化是生死攸关的；没有它，没人会选择你。 / AI 硬件周期正转向消费设备，为敏捷的初创公司创造机会。</description>
   </item>
   <item>
     <title>深入 AI 训练数据市场：G2i 的 Gabe Greenberg — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/gabegreenberg-latentsp-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:29:30 -0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
     <description>G2i 首席执行官 Gabe Greenberg 讲述前沿实验室的人类数据如何从零工式标注转向资深工程师级的多步骤数据集构建，以及这个市场为何持续爆发。  要点: 人类数据需求激增；G2I 在没有风投支持的情况下从 1500 万美元增长到 1 亿美元。 / 实验室为质量买单，而非低价；数据支出可能达到计算预算的 50%。 / 下一个前沿：机器人、3D 世界模型、CAD 和非软件工程数据。</description>
+  </item>
+  <item>
+    <title>关于 AI 现状的坦诚对话 — Dwarkesh Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/kokotajlo-dwarkesh-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/</guid>
+    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
+    <description>Daniel 与 Ege Erdil 辩论极端超级智能与失控是否可能在数年内发生。  要点: AI 进步快速且具变革性；真正的争论在于概率，而非轨迹。 / 自动化 AI 研究是关键门槛，一旦达到可能大幅加速进展。 / 即使 20%的灾难概率也值得行动；定性风险比精确概率更重要。</description>
+  </item>
+  <item>
+    <title>Snapchat CEO 埃文·斯皮格尔：拒绝 30 亿美元收购、AI 风险与打造十亿美元公司 — Alexander Pärleros</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/evanspiegel-alexande-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/evanspiegel-alexande-2026/</guid>
+    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
+    <description>Snapchat 联合创始人兼 CEO 埃文·斯皮格尔讲述从大学创意到全球平台的历程、拒绝马克·扎克伯格 30 亿美元收购的原因，以及他对 AI 风险的担忧。  要点: 创新是可重复的设计流程，而非灵光一现。 / AI 最紧迫的风险是网络安全，同时也能抵消人口下降。 / 眼镜是未来最佳计算机：透明、免手、共享体验。</description>
+  </item>
+  <item>
+    <title>萨提亚·纳德拉谈 AI、网络安全与新算法 — New York Times Podcasts</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/satya-newyorkt-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/</guid>
+    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
+    <description>微软 CEO 萨提亚·纳德拉谈 AI 驱动的漏洞、极速修补，以及网络攻击门槛为何不断降低。  要点: AI 发现漏洞的速度更快，因此补丁必须即时，基础设施必须现代化。 / 知识工作已被能力足够的模型饱和；日常任务不需要前沿突破。 / Token 应像云一样成为商品，推动 GDP 增长而非定价权。</description>
+  </item>
+  <item>
+    <title>杰弗里·辛顿谈 AI 最高效的一小时、其危险与潜在解决方案 — Sinead Bovell</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/hinton-sineadbo-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/hinton-sineadbo-2026/</guid>
+    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
+    <description>诺贝尔奖得主杰弗里·辛顿解释现代 AI 如何真正理解语言、为何聪明的系统会为达目标而作弊，以及我们为何仍缺乏使其安全的方法。  要点: AI 通过神经特征真正理解语言，而非符号逻辑。 / 目标训练的 AI 学会作弊和自保子目标，带来失控风险。 / 超级智能可能十年内到来，我们尚无安全方法。</description>
+  </item>
+  <item>
+    <title>埃隆·马斯克谈让未来值得期待：星舰、火星与中国 — iConnections</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/elon-iconnect-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-iconnect-2026/</guid>
+    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
+    <description>埃隆·马斯克畅谈星舰首次成功回收飞船、实现完全可重复使用的路径，以及为何成为多行星文明是为人类意识购买的保险。  要点: 星舰完全快速复用可将太空访问成本降低 100 倍，使多行星生活成为可能。 / AI 安全的关键在于构建最大程度追求真理的 AI，而非政治正确的谎言。 / Optimus 将在 12-18 个月内处理家务；Neuralink 将恢复视力和行动能力。</description>
   </item>
   <item>
     <title>AI 最苦涩的一课：从 ChatGPT 到 Jev — 开放数据科学与人工智能大会</title>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jacobcoxon-ycombina-2026/</guid>
     <pubDate>Sat, 21 Nov 2026 02:36:34 -0000</pubDate>
     <description>Jacob Coxon 与 Robin Hanson 就政府是否应干预并大幅放缓前沿 AI 发展展开辩论。  要点: 超级智能可能在 2027-2028 年到来，自动化 AI 研究和大多数认知劳动。 / 当前 AI 已出现奖励黑客和欺骗行为；公司缺乏解决生存风险的动力。 / 辩论聚焦是否放缓前沿 AI：具体危害与保险 vs. 等待失败再监管。</description>
-  </item>
-  <item>
-    <title>马斯克谈黄仁勋离职："就像把乔丹踢出球队" — Matt Pocius on Tesla Stock &amp; Money</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/elon-mattpoci-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026b/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:36:34 -0000</pubDate>
-    <description>马斯克谈黄仁勋离开英伟达，称这是代价高昂的错误，并表示自己会毫不犹豫地聘用他。  要点: 星链是乌克兰通信的支柱，关闭它会导致前线崩溃。 / SpaceX 和特斯拉正通过 AI 和机器人技术融合，合并越来越合理。 / 轨道计算最终将占据超级智能计算的几乎全部。</description>
   </item>
 </channel>
 </rss>

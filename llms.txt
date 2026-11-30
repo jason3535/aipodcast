@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 369 位人物 / 894 期访谈
+规模: 369 位人物 / 895 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -33,6 +33,7 @@
 - [Diogo Almeida / 迪奥戈·阿尔梅达](https://aipodcast.jasonlin.tech/pp/diogoalmeida/): Co-founder & CEO, TypeSafe AI — 7 期
 - [Arthur Mensch / 阿瑟·门施](https://aipodcast.jasonlin.tech/pp/mensch/): Co-founder & CEO, Mistral AI — 7 期
 - [Richard Sutton / 理查德·萨顿](https://aipodcast.jasonlin.tech/pp/sutton/): Professor, U of Alberta — 7 期
+- [Carl Pei / 裴宇](https://aipodcast.jasonlin.tech/pp/carlpei/): Founder & CEO, Nothing; co-founder of OnePlus — 6 期
 - [Satya Nadella / 萨提亚·纳德拉](https://aipodcast.jasonlin.tech/pp/satya/): Chairman & CEO, Microsoft — 6 期
 - [Lauren Tan / 劳伦·谭](https://aipodcast.jasonlin.tech/pp/laurentan/): Principal Engineer, SpaceXAI (Grok Bot) — 6 期
 - [Mike Krieger / 迈克·克里格](https://aipodcast.jasonlin.tech/pp/mikekrieger/): Co-lead, Anthropic Labs · Instagram co-founder — 6 期
@@ -49,7 +50,6 @@
 - [Garry Tan / 陈嘉兴](https://aipodcast.jasonlin.tech/pp/garrytan/): President & CEO, Y Combinator — 5 期
 - [Andrew Bosworth / 安德鲁·博斯沃思](https://aipodcast.jasonlin.tech/pp/bosworth/): CTO, Meta Platforms; Head of Reality Labs — 5 期
 - [Ilya Sutskever / 伊利亚·苏茨克维尔](https://aipodcast.jasonlin.tech/pp/ilya/): Co-founder, Safe Superintelligence — 5 期
-- [Carl Pei / 裴宇](https://aipodcast.jasonlin.tech/pp/carlpei/): Founder & CEO, Nothing; co-founder of OnePlus — 5 期
 - [Sholto Douglas / 肖尔托·道格拉斯](https://aipodcast.jasonlin.tech/pp/sholto/): Researcher, Anthropic — 5 期
 - [Thariq Shihipar / 塔里克·希希帕尔](https://aipodcast.jasonlin.tech/pp/thariq/): Engineer, Claude Code at Anthropic — 4 期
 - [Paul Christiano / 保罗·克里斯蒂亚诺](https://aipodcast.jasonlin.tech/pp/christiano/): Head of AI Safety, US AI Safety Institute — 4 期
@@ -378,6 +378,7 @@
 - [Albert Gu / 阿尔伯特·顾](https://aipodcast.jasonlin.tech/pp/albertgu/): Assistant Professor, CMU; Co-founder, Cartesia — 1 期
 
 ## 最新访谈 Latest episodes
+- [Taking On Apple: Carl Pei on Building Nothing's Cult Following](https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/) — Carl Pei, David Senra, 2026-11-29
 - [Inside the AI Training Data Market: Gabe Greenberg of G2i](https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/) — Gabe Greenberg, Latent Space, 2026-11-28
 - [An Honest Conversation About What's Happening in AI](https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/) — Daniel Kokotajlo, Dwarkesh Podcast, 2026-11-27
 - [AI's Bitterest Lesson: From ChatGPT to Jev](https://aipodcast.jasonlin.tech/e/diogoalmeida-opendata-2026/) — Diogo Almeida, Open Data Science and AI Conference, 2026-11-26
@@ -417,7 +418,6 @@
 - [AI Takeover Risk Within a Year: Paul Christiano on Superintelligence and Control](https://aipodcast.jasonlin.tech/e/christiano-dwarkesh-2026/) — Paul Christiano, Dwarkesh Podcast, 2026-11-16
 - [Jev Creator Diogo Almeida on AI Reliability, US vs Chinese Models, and the Cost of Intelligence](https://aipodcast.jasonlin.tech/e/diogoalmeida-20vcwith-2026/) — Diogo Almeida, 20VC with Harry Stebbings, 2026-11-16
 - [Brett on Beating China, Racing Tesla, and the Humanoid Timeline](https://aipodcast.jasonlin.tech/e/brettadcock-peterhdi-2026/) — Brett Adcock, Peter H. Diamandis, 2026-11-16
-- [Building Visual Intelligence: Inside Black Forest Labs](https://aipodcast.jasonlin.tech/e/andreasblattmann-latentsp-2026/) — Andreas Blattmann, Latent Space, 2026-11-16
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml
