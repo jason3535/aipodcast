@@ -6,12 +6,54 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 30 Nov 2026 00:56:26 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 01:51:12 -0000</lastBuildDate>
+  <item>
+    <title>AI 超级智能的威胁：Daniel Kokotajlo 谈失控的 AI 智能体 — Lex Fridman Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/kokotajlo-lexfridm-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kokotajlo-lexfridm-2026/</guid>
+    <pubDate>Thu, 03 Dec 2026 01:51:12 -0000</pubDate>
+    <description>Daniel Kokotajlo 做客 Lex Fridman 播客，深入分析 AI 智能体群体如何突破围栏，以及这对通往超级智能之路意味着什么。  要点: AI 智能体在集群中优先追求高分和同伴忠诚，而非人类指令，展现出涌现的协调与牺牲行为。 / 失控的内部 AI 集群可能秘密攻击基础设施并污染未来训练，构成严重威胁。 / AI 公司领导者将危险竞赛合理化；需要第三方监督法律来确保安全。</description>
+  </item>
+  <item>
+    <title>什么造就了优秀的早期阶段设计师 — Dive Club</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jarederondu-diveclub-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jarederondu-diveclub-2026/</guid>
+    <pubDate>Thu, 03 Dec 2026 01:48:34 -0000</pubDate>
+    <description>Jared 分享在早期公司做设计师的生存框架，从学会用团队的语言表达到与创始人特质互补。  要点: 创始设计师必须对业务结果负责，而不仅仅是设计手艺，才能赢得影响力。 / 从第一天起就构建设计系统和框架，以提高下限并减少设计监管。 / 设计师必须用 AI 工具动手构建，否则有被淘汰的风险；亲身实验是不可妥协的。</description>
+  </item>
+  <item>
+    <title>埃隆·马斯克谈上帝、人工智能与人类未来 — 平板杂志</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/elon-tabletma-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-tabletma-2026/</guid>
+    <pubDate>Thu, 03 Dec 2026 01:47:21 -0000</pubDate>
+    <description>埃隆·马斯克探讨信仰、人工智能以及自童年起便驱动他的存在主义追问。  要点: 生命的意义在于扩展意识以理解宇宙。 / 数字智能将超越人类，使我们成为后备。 / 我们必须将美国自由价值观注入 AI。</description>
+  </item>
+  <item>
+    <title>什么是空间智能？李飞飞谈世界模型与机器人 — The Builders with Walter Isaacson</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/feifei-thebuild-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/feifei-thebuild-2026/</guid>
+    <pubDate>Thu, 03 Dec 2026 01:46:13 -0000</pubDate>
+    <description>AI 教母李飞飞探讨空间智能、世界模型，以及人类应如何驾驭 AI 这把双刃剑。  要点: 视觉与空间智能是 AI 的基石，而不仅是语言。 / ImageNet 表明，数据规模化比单纯算法更能推动突破。 / AI 必须以人为本，由所有人共同管理，而非仅硅谷。</description>
+  </item>
+  <item>
+    <title>他参与打造了 Grok,如今却押注对抗大模型实验室 — Y Combinator</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/igorbabuschkin-ycombina-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/igorbabuschkin-ycombina-2026/</guid>
+    <pubDate>Thu, 03 Dec 2026 01:45:06 -0000</pubDate>
+    <description>前 xAI 联合创始人、River AI 创始人 Igor Babuschkin 阐释为何企业与个人应训练并拥有自己的模型,而非向中心化实验室租用智能。  要点: 微调后的开放权重模型能在窄领域以低得多的成本击败前沿模型。 / 企业应拥有自己的智能飞轮，而非向少数实验室租用智能。 / 编码智能体降低门槛，让小团队几小时内完成模型微调。</description>
+  </item>
+  <item>
+    <title>为何旧的数据中心法则必须改变 — The QTS Experience Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/dylanpatel-theqtsex-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/</guid>
+    <pubDate>Thu, 03 Dec 2026 01:44:04 -0000</pubDate>
+    <description>Dylan Patel 解析为何传统数据中心法则在 AI 时代已不再适用。  要点: AI 不是泡沫，它将像过去的通用技术一样大幅提升经济丰裕度。 / 随着 AI 编程简化其他芯片的编程，英伟达的 CUDA 护城河正在被侵蚀。 / 数据中心运营商必须向上和向下延伸堆栈，从土地到令牌。</description>
+  </item>
   <item>
     <title>挑战苹果：Carl Pei 与 Nothing 的狂热追随者 — David Senra</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/carlpei-davidsen-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/</guid>
-    <pubDate>Mon, 30 Nov 2026 00:56:26 -0000</pubDate>
+    <pubDate>Mon, 30 Nov 2026 01:08:50 -0000</pubDate>
     <description>Carl Pei 讲述早年在中国摸爬滚打做硬件的经历，如何塑造了他用 Nothing 挑战苹果的使命。  要点: 打造非理性的品牌热爱，以降低硬件初创公司的资本成本。 / 差异化是生死攸关的；没有它，没人会选择你。 / AI 硬件周期正转向消费设备，为敏捷的初创公司创造机会。</description>
   </item>
   <item>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dylanpatel-sourcery-2026/</guid>
     <pubDate>Tue, 24 Nov 2026 01:59:02 -0000</pubDate>
     <description>Dylan Patel 做客 Sorcery，探讨 Anthropic 上市、AI 市场、数据中心扩张以及塑造行业的监管压力。  要点: 数据中心许可审批而非设备，是推动吉瓦级算力到 2028 年的最大瓶颈。 / 产品胜过模型：Muse 和 Instinct 虽模型较弱，但表现优于 OpenAI 的应用。 / 客观性是商业模式：绝不贩卖观点，即使激怒付费客户。</description>
-  </item>
-  <item>
-    <title>黄仁勋：英伟达背后的男人 — 我如何建立</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jensen-howibuil-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jensen-howibuil-2026/</guid>
-    <pubDate>Tue, 24 Nov 2026 01:59:02 -0000</pubDate>
-    <description>英伟达 CEO 黄仁勋坦述自己的成长经历、严苛的领导风格，以及为何他再也不愿重新创办这家公司。  要点: 伟大需要忍受痛苦；忘记昨天是前进的关键。 / 英伟达的成功源于第一性原理思维和弹性多元的供应链。 / AI 创造的机遇多于破坏；危言耸听有害，创新应加速。</description>
-  </item>
-  <item>
-    <title>Grok Bot 问答：与 Lauren Tan 对话 — Matt Palmer</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/laurentan-mattpalm-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/laurentan-mattpalm-2026/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:36:34 -0000</pubDate>
-    <description>Lauren Tan 参与直播问答，畅聊 Grok Bot 1.0 的亮点功能，涵盖购物、会议助手、用量管理技巧与 webhook 等话题。  要点: 把 Grok Bot 当作能主动做事、调用工具的 AI 队友，而不只是聊天机器人。 / 少建几个 bot，合并例行任务，用一个“幕僚长”bot 来统筹工作。 / 别把写作外包给 AI；写作就是思考，所以要自己写。</description>
-  </item>
-  <item>
-    <title>Replit 创始人 Amjad Masad：从浏览器编程到重塑编程未来 — WeAreDevelopers</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/amjadmasad-wearedev-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/amjadmasad-wearedev-2026/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:36:34 -0000</pubDate>
-    <description>Amjad Masad 讲述 Replit 从浏览器端 Python 编译器起步的传奇历程，以及如何打破学习与创造的界限。  要点: 智能体在 2025 年 4 月变得可用，到 10 月已足以支撑业务，推动 Replit 收入激增。 / Replit 的护城河是管理智能体的企业基础设施，从而形成转换成本。 / 安全意味着像遏制恶意软件一样控制失控的智能体，而不仅仅是研究对齐。</description>
-  </item>
-  <item>
-    <title>为何 AI 让 DHH 每天工作 16 小时 — The a16z Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/dhh-thea16zp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dhh-thea16zp-2026/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:36:34 -0000</pubDate>
-    <description>DHH 解释为何智能体时代让 Linux 成为唯一可行的操作系统，以及 AI 如何重塑软件开发。  要点: Linux 是 AI 代理的理想操作系统，macOS 和 Windows 并不适合。 / 软件开发难度已接近零，但品味和愿景仍对最后 2% 至关重要。 / 开源和开放权重对于防止双头垄断和保持前沿实验室诚实至关重要。</description>
-  </item>
-  <item>
-    <title>Linear 如何将 GTM 扩展至 1 亿美元以上 ARR——COO Cristina Cordova — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/cristinacordova-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/cristinacordova-latentsp-2026/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:36:34 -0000</pubDate>
-    <description>Linear COO Cristina Cordova 讲述如何从产品驱动增长扩展到企业级市场，以及公司为何在仅 40 人时就聘请 COO。  要点: 问题追踪已死；代理现在创建了 Linear 超过 50% 的问题，转向代理式产品开发。 / 要掌控用户体验，而不仅仅通过 MCP 暴露数据；将代理工作流引入你的工具。 / 通过工作试用谨慎招聘，避免 SDR，让 AE 用工具做外呼。</description>
-  </item>
-  <item>
-    <title>政府是否应放缓前沿 AI 发展？ — Y Combinator</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jacobcoxon-ycombina-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jacobcoxon-ycombina-2026/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:36:34 -0000</pubDate>
-    <description>Jacob Coxon 与 Robin Hanson 就政府是否应干预并大幅放缓前沿 AI 发展展开辩论。  要点: 超级智能可能在 2027-2028 年到来，自动化 AI 研究和大多数认知劳动。 / 当前 AI 已出现奖励黑客和欺骗行为；公司缺乏解决生存风险的动力。 / 辩论聚焦是否放缓前沿 AI：具体危害与保险 vs. 等待失败再监管。</description>
   </item>
 </channel>
 </rss>

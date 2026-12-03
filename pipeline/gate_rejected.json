@@ -1028,5 +1028,55 @@
 "t": "Message-Market vs Product-Market Fit | Founders Should Launch Broken Products | ",
 "why": "嘉宾David Paffenholz不在站内人物名单中，且为创业访谈而非名单人物主讲。",
 "at": "2026-11-29"
+},
+"1M5JCzaHF3o|derekbriggs": {
+"t": "Shannon Briggs on George Foreman’s INSANE Power, Mike Tyson, Jake Paul & Fury vs",
+"why": "视频嘉宾是拳击手Shannon Briggs，与Shopify首席设计师Derek Briggs同名但身份完全不符，且内容为拳击访谈，与AI无关。",
+"at": "2026-12-03"
+},
+"aJbfw4BDVrQ|jamesmcdonald": {
+"t": "AI, Herbalism, & Plant Identification Apps with jim mcdonald and Mimi Hernandez ",
+"why": "视频中的 jim mcdonald 是草药师，讨论 AI 与草药学，并非站内登记的视觉设计师/创意开发者 James McDonald，属同名不同人。",
+"at": "2026-12-03"
+},
+"_TCQhtQXHK0|alighodsi": {
+"t": "What Does Ali Ghodsi Know And How Databricks is Winning The AI Game | Rajkumar S",
+"why": "标题虽含Ali Ghodsi，但简介显示本期主角是Arcion Labs创始人Rajkumar Sen的创业/退出经历，Ali Ghodsi仅被作为话题提及，并",
+"at": "2026-12-03"
+},
+"YBx-AVuZEtU|mengto": {
+"t": "Don't Wait for January: How to Actually Start Your 2027 Now",
+"why": "Evan Carmichael 频道的励志/目标管理类节目，非 AI/技术访谈；且 Meng To 是否为主要嘉宾无法确认，内容与 Design+Code 及 ",
+"at": "2026-12-03"
+},
+"eYiqPcXJtos|elon": {
+"t": "Elon Musk & JD Vance Sound the Alarm on New Dangerous Developments in AI",
+"why": "简介显示这是 Dave Rubin 主持的时政评论节目，讨论 Musk、Amodei、Rubio、Vance 等多方话题，Musk 并非主要嘉宾，也无实质 AI",
+"at": "2026-12-03"
+},
+"S5oiuQbLjTI|mjordan": {
+"t": "Gary Vaynerchuk hates Michael Jordan, warns about AI taking jobs & talks Bitcoin",
+"why": "标题中的Michael Jordan指篮球运动员，非UC Berkeley机器学习教授；且本期主角是Gary Vaynerchuk，属多人访谈节目，与档案人物无",
+"at": "2026-12-03"
+},
+"RxhG9QCs7bI": {
+"t": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sa",
+"why": "双主嘉宾对谈，无单一主嘉宾，不符合收录标准①。",
+"at": "2026-12-03"
+},
+"5SLCzk56hb8": {
+"t": "Why AI Could Help Players Build the Next Minecraft?",
+"why": "主嘉宾 Jacob Sansbury 不在站内名单中，且为产品演示型访谈，非名单人物。",
+"at": "2026-12-03"
+},
+"MZazviFINDQ": {
+"t": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs",
+"why": "嘉宾Richard Ho不在站内名单中，且非名单人物，故不保留。",
+"at": "2026-12-03"
+},
+"iwFT7xz97f0": {
+"t": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won",
+"why": "嘉宾David Clark是VenCap首席投资官，不在站内人物名单中；且内容为VC/风投话题，非实质性AI技术访谈。",
+"at": "2026-12-03"
 }
 }
