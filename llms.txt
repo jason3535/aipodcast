@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 370 位人物 / 901 期访谈
+规模: 372 位人物 / 907 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -31,17 +31,18 @@
 - [Noam Brown / 诺姆·布朗](https://aipodcast.jasonlin.tech/pp/noambrown/): Research Scientist, OpenAI — 8 期
 - [Nathan Lambert / 内森·兰伯特](https://aipodcast.jasonlin.tech/pp/lambert/): Research Scientist, Ai2 — 8 期
 - [Diogo Almeida / 迪奥戈·阿尔梅达](https://aipodcast.jasonlin.tech/pp/diogoalmeida/): Co-founder & CEO, TypeSafe AI — 7 期
+- [Andrew Feldman / 安德鲁·费尔德曼](https://aipodcast.jasonlin.tech/pp/feldman/): Co-founder & CEO, Cerebras Systems — 7 期
 - [Arthur Mensch / 阿瑟·门施](https://aipodcast.jasonlin.tech/pp/mensch/): Co-founder & CEO, Mistral AI — 7 期
 - [Richard Sutton / 理查德·萨顿](https://aipodcast.jasonlin.tech/pp/sutton/): Professor, U of Alberta — 7 期
 - [Carl Pei / 裴宇](https://aipodcast.jasonlin.tech/pp/carlpei/): Founder & CEO, Nothing; co-founder of OnePlus — 6 期
 - [Satya Nadella / 萨提亚·纳德拉](https://aipodcast.jasonlin.tech/pp/satya/): Chairman & CEO, Microsoft — 6 期
 - [Lauren Tan / 劳伦·谭](https://aipodcast.jasonlin.tech/pp/laurentan/): Principal Engineer, SpaceXAI (Grok Bot) — 6 期
 - [Mike Krieger / 迈克·克里格](https://aipodcast.jasonlin.tech/pp/mikekrieger/): Co-lead, Anthropic Labs · Instagram co-founder — 6 期
-- [Andrew Feldman / 安德鲁·费尔德曼](https://aipodcast.jasonlin.tech/pp/feldman/): Co-founder & CEO, Cerebras Systems — 6 期
 - [Andrej Karpathy / 安德烈·卡帕西](https://aipodcast.jasonlin.tech/pp/karpathy/): Founder, Eureka Labs — 6 期
 - [Aravind Srinivas / 阿拉文德·斯里尼瓦斯](https://aipodcast.jasonlin.tech/pp/aravind/): Co-founder & CEO, Perplexity — 5 期
 - [Amjad Masad / 阿姆贾德·马萨德](https://aipodcast.jasonlin.tech/pp/amjadmasad/): Founder & CEO, Replit — 5 期
 - [Brett Adcock / 布雷特·阿德科克](https://aipodcast.jasonlin.tech/pp/brettadcock/): Founder & CEO, Figure — 5 期
+- [Benedict Evans / 本尼迪克特·埃文斯](https://aipodcast.jasonlin.tech/pp/benedictevans/): Independent technology analyst; former partner at Andreessen Horowitz (a16z) — 5 期
 - [Jerry Tworek / 杰里·特沃雷克](https://aipodcast.jasonlin.tech/pp/tworek/): Co-founder & CEO, Core Automation — 5 期
 - [Marc Andreessen / 马克·安德森](https://aipodcast.jasonlin.tech/pp/andreessen/): Co-founder & General Partner, Andreessen Horowitz (a16z) — 5 期
 - [Joon Sung Park / 朴俊成](https://aipodcast.jasonlin.tech/pp/joonpark/): Co-founder, Simile; creator of Generative Agents (Stanford) — 5 期
@@ -60,7 +61,6 @@
 - [Jürgen Schmidhuber / 于尔根·施密德胡伯](https://aipodcast.jasonlin.tech/pp/schmidhuber/): Director, KAUST AI — 4 期
 - [Lip-Bu Tan / 陈立武](https://aipodcast.jasonlin.tech/pp/lipbutan/): CEO, Intel — 4 期
 - [Bret Taylor / 布雷特·泰勒](https://aipodcast.jasonlin.tech/pp/brettaylor/): Co-founder & CEO of Sierra; Chairman of the Board, OpenAI — 4 期
-- [Benedict Evans / 本尼迪克特·埃文斯](https://aipodcast.jasonlin.tech/pp/benedictevans/): Independent technology analyst; former partner at Andreessen Horowitz (a16z) — 4 期
 - [Zico Kolter / 齐科·科尔特](https://aipodcast.jasonlin.tech/pp/kolter/): Professor, CMU · OpenAI board — 4 期
 - [Gustav Söderström / 古斯塔夫·瑟德斯特伦](https://aipodcast.jasonlin.tech/pp/gustav/): Co-President & CPTO, Spotify — 4 期
 - [Aaron Levie / 亚伦·莱维](https://aipodcast.jasonlin.tech/pp/aaronlevie/): Cofounder and CEO, Box — 3 期
@@ -68,6 +68,7 @@
 - [Max Jaderberg / 马克斯·亚德伯格](https://aipodcast.jasonlin.tech/pp/jaderberg/): Chief AI Officer · Isomorphic Labs — 3 期
 - [Brendan Foody / 布伦丹·富迪](https://aipodcast.jasonlin.tech/pp/brendanfoody/): CEO, Mercor — 3 期
 - [Parag Agrawal / 帕拉格·阿格拉瓦尔](https://aipodcast.jasonlin.tech/pp/paragagrawal/): Founder & CEO, Parallel Web Systems — 3 期
+- [Carina Hong / 洪乐潼](https://aipodcast.jasonlin.tech/pp/carinahong/): Founder & CEO, Axiom (AI for formal mathematical reasoning) — 3 期
 - [Erik Bernhardsson / 埃里克·伯恩哈德松](https://aipodcast.jasonlin.tech/pp/erikbernhardsson/): CEO, Modal — 3 期
 - [Sundar Pichai / 桑达尔·皮查伊](https://aipodcast.jasonlin.tech/pp/sundarpichai/): CEO, Google & Alphabet — 3 期
 - [Harrison Chase / 哈里森·蔡斯](https://aipodcast.jasonlin.tech/pp/harrisonchase/): Co-founder & CEO, LangChain — 3 期
@@ -94,6 +95,7 @@
 - [Noam Shazeer / 诺姆·沙泽尔](https://aipodcast.jasonlin.tech/pp/shazeer/): Co-lead, Google Gemini — 3 期
 - [Jan Leike / 扬·莱克](https://aipodcast.jasonlin.tech/pp/leike/): Alignment Lead, Anthropic — 3 期
 - [Igor Babuschkin / 伊戈尔·巴布什金](https://aipodcast.jasonlin.tech/pp/igorbabuschkin/): Co-founder, River AI; former Co-founder, xAI — 2 期
+- [Simon Willison / 西蒙·威利森](https://aipodcast.jasonlin.tech/pp/simonwillison/): Independent software developer and AI blogger (simonwillison.net); creator of Datasette and the LLM CLI — 2 期
 - [Katelyn Lesse / 凯特琳·莱斯](https://aipodcast.jasonlin.tech/pp/katelynlessea/): Head of Engineering, Anthropic — 2 期
 - [Noam Segal / 诺姆·西格尔](https://aipodcast.jasonlin.tech/pp/noamsegal/): Research leader (Airbnb, Meta, Figma); AI builder & coach — 2 期
 - [Philip Johnston / 菲利普·约翰斯顿](https://aipodcast.jasonlin.tech/pp/philipjohnston/): Co-founder & CEO, Starcloud — 2 期
@@ -145,7 +147,6 @@
 - [Dan Biderman / 丹·比德曼](https://aipodcast.jasonlin.tech/pp/danbiderman/): Co-founder, Engram; memory & continual learning — 2 期
 - [Andrew Ambrosino / 安德鲁·安布罗西诺](https://aipodcast.jasonlin.tech/pp/ajambrosino/): Codex App Lead, OpenAI — 2 期
 - [Mira Murati / 米拉·穆拉蒂](https://aipodcast.jasonlin.tech/pp/murati/): Founder & CEO, Thinking Machines Lab — 2 期
-- [Carina Hong / 洪乐潼](https://aipodcast.jasonlin.tech/pp/carinahong/): Founder & CEO, Axiom (AI for formal mathematical reasoning) — 2 期
 - [Łukasz Kaiser / 武卡什·凯泽](https://aipodcast.jasonlin.tech/pp/kaiser/): Researcher, OpenAI — 2 期
 - [Reiner Pope / 赖纳·波普](https://aipodcast.jasonlin.tech/pp/reinerpope/): Co-founder & CEO, MatX; ex-Google (LLM serving) — 2 期
 - [Oriol Vinyals / 奥里奥尔·维尼亚尔斯](https://aipodcast.jasonlin.tech/pp/oriol/): VP of Research & Gemini Co-lead · Google DeepMind — 2 期
@@ -160,7 +161,9 @@
 - [Nad Chishtie / 纳德·奇什蒂](https://aipodcast.jasonlin.tech/pp/nadchishtie/): Founding Designer & Head of Design, Lovable — 2 期
 - [Michael Truell / 迈克尔·特鲁埃尔](https://aipodcast.jasonlin.tech/pp/truell/): Co-founder & CEO, Cursor — 2 期
 - [Pieter Abbeel / 彼得·阿贝尔](https://aipodcast.jasonlin.tech/pp/abbeel/): Professor, UC Berkeley — 2 期
+- [Sri Kosuri / 斯里·科苏里](https://aipodcast.jasonlin.tech/pp/srikosuri/): Co-founder & CEO, Octant — 1 期
 - [Jared Erondu / 贾里德·埃龙杜](https://aipodcast.jasonlin.tech/pp/jarederondu/): Head of Design, Span — 1 期
+- [Viren Jain / 维伦·贾恩](https://aipodcast.jasonlin.tech/pp/virenjain/): Research Scientist, Google Research — 1 期
 - [Gabe Greenberg / 盖布·格林伯格](https://aipodcast.jasonlin.tech/pp/gabegreenberg/): Founder & CEO, G2i — 1 期
 - [Jeff Barg / 杰夫·巴格](https://aipodcast.jasonlin.tech/pp/jeffbarg/): Head of AI, Clay — 1 期
 - [Sherif Mansour / 谢里夫·曼苏尔](https://aipodcast.jasonlin.tech/pp/sherifmansour/): Head of AI and Product Craft, Atlassian — 1 期
@@ -312,7 +315,6 @@
 - [Aidan Gomez / 艾丹·戈麦斯](https://aipodcast.jasonlin.tech/pp/gomez/): Co-founder & CEO, Cohere — 1 期
 - [Brian Lovin / 布莱恩·洛文](https://aipodcast.jasonlin.tech/pp/brianlovin/): Designer & Founder, Campsite — 1 期
 - [Amol Avasare / 阿莫尔·阿瓦萨雷](https://aipodcast.jasonlin.tech/pp/amolavasare/): Head of Growth at Anthropic — 1 期
-- [Simon Willison / 西蒙·威利森](https://aipodcast.jasonlin.tech/pp/simonwillison/): Independent software developer and AI blogger (simonwillison.net); creator of Datasette and the LLM CLI — 1 期
 - [Flora Guo / 弗洛拉·郭](https://aipodcast.jasonlin.tech/pp/floraguo/): AI-Native Product Designer — 1 期
 - [Kris Puckett / 克里斯·帕克特](https://aipodcast.jasonlin.tech/pp/krispuckett/): Design Manager, Stripe — 1 期
 - [Karol Hausman / 卡罗尔·豪斯曼](https://aipodcast.jasonlin.tech/pp/hausman/): Co-founder & CEO, Physical Intelligence — 1 期
@@ -379,13 +381,16 @@
 - [Albert Gu / 阿尔伯特·顾](https://aipodcast.jasonlin.tech/pp/albertgu/): Assistant Professor, CMU; Co-founder, Cartesia — 1 期
 
 ## 最新访谈 Latest episodes
+- [Why LLMs May Master the Scientific Method Before Biology](https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/) — Sri Kosuri, Latent Space, 2026-12-03
 - [Why the Old Data Center Playbook Has to Change](https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/) — Dylan Patel, The QTS Experience Podcast, 2026-12-02
 - [He Helped Build Grok, Now He's Betting Against the Labs](https://aipodcast.jasonlin.tech/e/igorbabuschkin-ycombina-2026/) — Igor Babuschkin, Y Combinator, 2026-12-02
 - [What Is Spatial Intelligence? Fei-Fei Li on World Models and Robotics](https://aipodcast.jasonlin.tech/e/feifei-thebuild-2026/) — Fei-Fei Li, The Builders with Walter Isaacson, 2026-12-01
 - [Elon Musk on God, AI, and the Future of Humanity](https://aipodcast.jasonlin.tech/e/elon-tabletma-2026/) — Elon Musk, TabletMagazine, 2026-12-01
 - [What Makes a Great Early Stage Designer](https://aipodcast.jasonlin.tech/e/jarederondu-diveclub-2026/) — Jared Erondu, Dive Club, 2026-12-01
 - [The Threat of AI Superintelligence: Daniel Kokotajlo on Escaping AI Agents](https://aipodcast.jasonlin.tech/e/kokotajlo-lexfridm-2026/) — Daniel Kokotajlo, Lex Fridman Podcast, 2026-12-01
+- [Your Brain Is Not RAM: Personality Lives in the Wetware](https://aipodcast.jasonlin.tech/e/virenjain-latentsp-2026/) — Viren Jain, Latent Space, 2026-11-30
 - [Taking On Apple: Carl Pei on Building Nothing's Cult Following](https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/) — Carl Pei, David Senra, 2026-11-29
+- [Coding Is Solved: Now What Do We Do?](https://aipodcast.jasonlin.tech/e/simonwillison-lennyspo-2026b/) — Simon Willison, Lenny's Podcast, 2026-11-29
 - [Inside the AI Training Data Market: Gabe Greenberg of G2i](https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/) — Gabe Greenberg, Latent Space, 2026-11-28
 - [An Honest Conversation About What's Happening in AI](https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/) — Daniel Kokotajlo, Dwarkesh Podcast, 2026-11-27
 - [AI's Bitterest Lesson: From ChatGPT to Jev](https://aipodcast.jasonlin.tech/e/diogoalmeida-opendata-2026/) — Diogo Almeida, Open Data Science and AI Conference, 2026-11-26
@@ -412,13 +417,10 @@
 - [Elon Musk on Jensen's Exit: 'Kicking Michael Jordan Off the Team'](https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026b/) — Elon Musk, Matt Pocius on Tesla Stock & Money, 2026-11-19
 - [Why Anthropic Will Succeed in the Public Markets](https://aipodcast.jasonlin.tech/e/aaronlevie-alexkant-2026/) — Aaron Levie, Alex Kantrowitz, 2026-11-19
 - [Elon Musk on Making the Future Worth Living: Starship, Mars, and China](https://aipodcast.jasonlin.tech/e/elon-iconnect-2026/) — Elon Musk, iConnections, 2026-11-19
+- [Inside the Largest Chip Ever Built: Cerebras CEO Andrew Feldman on Fast Tokens, OpenAI, and the Future of Inference](https://aipodcast.jasonlin.tech/e/feldman-iconnect-2026/) — Andrew Feldman, iConnections, 2026-11-19
 - [Ramp's Bet on the 100x Employee](https://aipodcast.jasonlin.tech/e/ericglyman-ycombina-2026/) — Eric Glyman, Y Combinator, 2026-11-18
 - [Why Sam Altman and Greg Brockman Say Humans Must Stay in Control of AI](https://aipodcast.jasonlin.tech/e/brockman-thenewyo-2026/) — Greg Brockman, The New York Times, 2026-11-18
 - [AI, Consciousness and the Future of Humanity](https://aipodcast.jasonlin.tech/e/suleyman-yuvalnoa-2026/) — Mustafa Suleyman, Yuval Noah Harari, 2026-11-18
-- [NVIDIA Q3 FY2027 Earnings Call: Bilingual Recap](https://aipodcast.jasonlin.tech/e/colettekress-nvidiaq3-2026/) — Colette Kress, NVIDIA Q3 FY2027 Earnings Call, 2026-11-17
-- [Only Founders in the Building: Chris Pedregal & Euan Blair on Founder Problems](https://aipodcast.jasonlin.tech/e/chrispedregal-founders-2026/) — Chris Pedregal, Founders Forum, 2026-11-17
-- [The Michelin-Star Brand Vending Machine: Scaling Taste with AI](https://aipodcast.jasonlin.tech/e/pauljun-diveclub-2026/) — Paul Jun, Dive Club, 2026-11-17
-- [Yann LeCun: Intelligence Is Adaptability, Not Memorized Text](https://aipodcast.jasonlin.tech/e/lecun-futurolo-2026/) — Yann LeCun, Futurology, 2026-11-17
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

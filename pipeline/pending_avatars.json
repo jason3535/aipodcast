@@ -259,5 +259,23 @@
   "from": "Dive Club",
   "added": "2026-12-03",
   "auto": true
+ },
+ {
+  "pid": "srikosuri",
+  "en": "Sri Kosuri",
+  "zh": "斯里·科苏里",
+  "tiEn": "Co-founder & CEO, Octant",
+  "from": "Latent Space",
+  "added": "2026-12-04",
+  "auto": true
+ },
+ {
+  "pid": "virenjain",
+  "en": "Viren Jain",
+  "zh": "维伦·贾恩",
+  "tiEn": "Research Scientist, Google Research",
+  "from": "Latent Space",
+  "added": "2026-12-04",
+  "auto": true
  }
 ]
