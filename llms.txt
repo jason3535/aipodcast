@@ -3,12 +3,12 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 372 位人物 / 907 期访谈
+规模: 372 位人物 / 908 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
+- [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 26 期
 - [Sam Altman / 萨姆·奥尔特曼](https://aipodcast.jasonlin.tech/pp/altman/): CEO, OpenAI — 26 期
-- [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 25 期
 - [Jensen Huang / 黄仁勋](https://aipodcast.jasonlin.tech/pp/jensen/): Founder & CEO, NVIDIA — 18 期
 - [Dario Amodei / 达里奥·阿莫迪](https://aipodcast.jasonlin.tech/pp/dario/): CEO, Anthropic — 18 期
 - [Greg Brockman / 格雷格·布罗克曼](https://aipodcast.jasonlin.tech/pp/brockman/): President & Co-founder, OpenAI — 15 期
@@ -382,6 +382,7 @@
 
 ## 最新访谈 Latest episodes
 - [Why LLMs May Master the Scientific Method Before Biology](https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/) — Sri Kosuri, Latent Space, 2026-12-03
+- [Tesla 2026 Annual Shareholder Meeting: Amazing Abundance, Optimus, Cybercab, and FSD](https://aipodcast.jasonlin.tech/e/elon-teslaann-2026/) — Elon Musk, Tesla Annual Shareholder Meeting, 2026-12-03
 - [Why the Old Data Center Playbook Has to Change](https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/) — Dylan Patel, The QTS Experience Podcast, 2026-12-02
 - [He Helped Build Grok, Now He's Betting Against the Labs](https://aipodcast.jasonlin.tech/e/igorbabuschkin-ycombina-2026/) — Igor Babuschkin, Y Combinator, 2026-12-02
 - [What Is Spatial Intelligence? Fei-Fei Li on World Models and Robotics](https://aipodcast.jasonlin.tech/e/feifei-thebuild-2026/) — Fei-Fei Li, The Builders with Walter Isaacson, 2026-12-01
@@ -420,7 +421,6 @@
 - [Inside the Largest Chip Ever Built: Cerebras CEO Andrew Feldman on Fast Tokens, OpenAI, and the Future of Inference](https://aipodcast.jasonlin.tech/e/feldman-iconnect-2026/) — Andrew Feldman, iConnections, 2026-11-19
 - [Ramp's Bet on the 100x Employee](https://aipodcast.jasonlin.tech/e/ericglyman-ycombina-2026/) — Eric Glyman, Y Combinator, 2026-11-18
 - [Why Sam Altman and Greg Brockman Say Humans Must Stay in Control of AI](https://aipodcast.jasonlin.tech/e/brockman-thenewyo-2026/) — Greg Brockman, The New York Times, 2026-11-18
-- [AI, Consciousness and the Future of Humanity](https://aipodcast.jasonlin.tech/e/suleyman-yuvalnoa-2026/) — Mustafa Suleyman, Yuval Noah Harari, 2026-11-18
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

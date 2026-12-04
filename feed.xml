@@ -6,48 +6,55 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 04 Dec 2026 01:35:02 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 01:48:14 -0000</lastBuildDate>
   <item>
-    <title>Carina Hong 谈创办 Axiom：面向形式化数学推理的 AI — Stanford eCorner</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/carinahong-stanford-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carinahong-stanford-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:35:02 -0000</pubDate>
-    <description>Axiom 首席执行官 Carina Hong 讲述离开斯坦福创办 AI 数学家公司的历程，以及形式化史上最长数学证明的突破。  要点: 形式化数学推理为可信的 AI 生成代码提供了验证层。 / 设定年度目标而非季度目标，以跟上 AI 的快速演进。 / 人才密度定义了 Neolab；人员管理是 CEO 的核心工作。</description>
-  </item>
-  <item>
-    <title>Benedict Evans：为何无人知晓 AI 将变得多庞大 — Lightspeed India and Southeast Asia</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/benedictevans-lightspe-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-lightspe-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:34:17 -0000</pubDate>
-    <description>Benedict Evans 梳理从个人电脑、移动互联网到 AI 的技术周期规律，并解释为何 AI 的影响力规模至今仍无法确定。  要点: AI 的物理极限未知，因此其发展轨迹无法像过去平台变革那样被建模。 / 聊天机器人是糟糕的界面；GUI 为表达意图提供了必要的脚手架。 / 工作更多是变化而非消失；任务自动化了，但职位名称依然存在。</description>
-  </item>
-  <item>
-    <title>探秘史上最大芯片：Cerebras CEO Andrew Feldman 谈快速 Token、OpenAI 与推理未来 — iConnections</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/feldman-iconnect-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/feldman-iconnect-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:33:30 -0000</pubDate>
-    <description>Cerebras CEO Andrew Feldman 解析为何前沿模型上的快速 Token 是 AI 中最赚钱的 Token，以及史上最大芯片如何为其提供动力。  要点: 前沿模型上的快速 token 是最赚钱的 token，毛利率最高。 / 采用晶圆级芯片的解耦推理可实现 5 倍吞吐量和 10-30 倍加速。 / 三年内，智能体将从根本上改变企业运营和组织模式。</description>
-  </item>
-  <item>
-    <title>编程已被解决：我们接下来该做什么？ — Lenny's Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/simonwillison-lennyspo-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/simonwillison-lennyspo-2026b/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:32:56 -0000</pubDate>
-    <description>西蒙·威利森谈 AI 智能体如何重塑软件工程、50 倍生产力带来的存在主义焦虑，以及为何能动性仍属于人类。  要点: AI 智能体自动化了构建-测试-迭代循环，让工程工作更具挑战性，而非更轻松。 / 工程师的专业能力被放大，只有敲代码在消退，工作转向判断和管理。 / 递归自我改进已以弱形式发生，智能体为训练模型编写代码。</description>
-  </item>
-  <item>
-    <title>你的大脑不是内存：人格存在于湿件之中 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/virenjain-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/virenjain-latentsp-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:31:55 -0000</pubDate>
-    <description>Google Research 的 Viren Jain 解释为何大脑的物理结构而非瞬时电活动编码了我们的本质，以及真正模拟大脑需要什么。  要点: 连接组学旨在绘制神经回路以约束理论，而非直接模拟大脑。 / 果蝇连接组首次让行为追踪到单个细胞和突触成为可能。 / 大脑状态主要编码在物理结构中，而非短暂的脑电活动。</description>
+    <title>特斯拉 2026 年度股东大会：惊人富足、Optimus、Cybercab 与 FSD — 特斯拉年度股东大会</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/elon-teslaann-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-teslaann-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 01:48:14 -0000</pubDate>
+    <description>特斯拉 2026 年度股东大会在得州超级工厂举行：总法律顾问 Brandon Ehrhart 主持正式投票，董事会主席 Robyn Denholm 回顾年度里程碑并介绍与 SpaceX 相关的特别委员会，随后 Elon Musk 阐述“惊人富足”的未来愿景，并回答股东关于 Cybercab、Optimus、FSD、Roadster 和 Terafab 的提问。  要点: 超级智能加机器人是通往全民高收入、解决国家债务的唯一路径。 / 长期看，Optimus 将占特斯拉营收约 80%，Cybercab 约 15%。 / 规模化制造远比原型开发困难，其难度被严重低估。</description>
   </item>
   <item>
     <title>为何大语言模型可能先掌握科学方法，再理解生物学 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/srikosuri-latentsp-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:30:59 -0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
     <description>Octant 的 Sri Kosuri 认为，大语言模型或许会先精通科学方法，之后才能真正理解生物学的复杂性。  要点: 药物发现失败是因为我们对生物学的模型太差，而不是因为人蠢。 / LLM 可能在真正理解生物学之前就先掌握科学方法。 / 像 OpenADMET 这样的盲测竞赛是衡量安全性预测进展的最佳方式。</description>
+  </item>
+  <item>
+    <title>你的大脑不是内存：人格存在于湿件之中 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/virenjain-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/virenjain-latentsp-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
+    <description>Google Research 的 Viren Jain 解释为何大脑的物理结构而非瞬时电活动编码了我们的本质，以及真正模拟大脑需要什么。  要点: 连接组学旨在绘制神经回路以约束理论，而非直接模拟大脑。 / 果蝇连接组首次让行为追踪到单个细胞和突触成为可能。 / 大脑状态主要编码在物理结构中，而非短暂的脑电活动。</description>
+  </item>
+  <item>
+    <title>编程已被解决：我们接下来该做什么？ — Lenny's Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/simonwillison-lennyspo-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/simonwillison-lennyspo-2026b/</guid>
+    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
+    <description>西蒙·威利森谈 AI 智能体如何重塑软件工程、50 倍生产力带来的存在主义焦虑，以及为何能动性仍属于人类。  要点: AI 智能体自动化了构建-测试-迭代循环，让工程工作更具挑战性，而非更轻松。 / 工程师的专业能力被放大，只有敲代码在消退，工作转向判断和管理。 / 递归自我改进已以弱形式发生，智能体为训练模型编写代码。</description>
+  </item>
+  <item>
+    <title>探秘史上最大芯片：Cerebras CEO Andrew Feldman 谈快速 Token、OpenAI 与推理未来 — iConnections</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/feldman-iconnect-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/feldman-iconnect-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
+    <description>Cerebras CEO Andrew Feldman 解析为何前沿模型上的快速 Token 是 AI 中最赚钱的 Token，以及史上最大芯片如何为其提供动力。  要点: 前沿模型上的快速 token 是最赚钱的 token，毛利率最高。 / 采用晶圆级芯片的解耦推理可实现 5 倍吞吐量和 10-30 倍加速。 / 三年内，智能体将从根本上改变企业运营和组织模式。</description>
+  </item>
+  <item>
+    <title>Benedict Evans：为何无人知晓 AI 将变得多庞大 — Lightspeed India and Southeast Asia</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/benedictevans-lightspe-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-lightspe-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
+    <description>Benedict Evans 梳理从个人电脑、移动互联网到 AI 的技术周期规律，并解释为何 AI 的影响力规模至今仍无法确定。  要点: AI 的物理极限未知，因此其发展轨迹无法像过去平台变革那样被建模。 / 聊天机器人是糟糕的界面；GUI 为表达意图提供了必要的脚手架。 / 工作更多是变化而非消失；任务自动化了，但职位名称依然存在。</description>
+  </item>
+  <item>
+    <title>Carina Hong 谈创办 Axiom：面向形式化数学推理的 AI — Stanford eCorner</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/carinahong-stanford-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carinahong-stanford-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
+    <description>Axiom 首席执行官 Carina Hong 讲述离开斯坦福创办 AI 数学家公司的历程，以及形式化史上最长数学证明的突破。  要点: 形式化数学推理为可信的 AI 生成代码提供了验证层。 / 设定年度目标而非季度目标，以跟上 AI 的快速演进。 / 人才密度定义了 Neolab；人员管理是 CEO 的核心工作。</description>
   </item>
   <item>
     <title>为何旧的数据中心法则必须改变 — The QTS Experience Podcast</title>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/christiano-dwarkesh-2026b/</guid>
     <pubDate>Wed, 25 Nov 2026 01:59:49 -0000</pubDate>
     <description>保罗与马克斯·芬斯逐一回应关于递归自我改进与 2030 年超级智能预测的最强质疑。  要点: 超级智能可能在 2030 年前出现（中位数 2029 年）；怀疑者低估了进展速度。 / AI 研究通过可验证的代理指标特别适合爬山法，从而实现自动化。 / 即使部分自动化 AI 研究也能带来双曲线式加速，而非线性增长。</description>
-  </item>
-  <item>
-    <title>OpenAI 的 Noam Brown：从扑克与博弈论走向通用推理 — Training Data</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/noambrown-training-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/noambrown-training-2026/</guid>
-    <pubDate>Wed, 25 Nov 2026 01:59:49 -0000</pubDate>
-    <description>Noam Brown 讲述他从扑克机器人、博弈论自我对弈，到如今推动通用智能的推理模型的研究历程。  要点: AI 必须先思考再行动；对思维链做强化学习能通用地扩展测试时计算。 / 博弈论因理性假设在外交中失效；建模人类非理性更有效。 / 仅靠扩展预训练无法解决推理；围棋需要六个数量级的提升。</description>
   </item>
 </channel>
 </rss>
