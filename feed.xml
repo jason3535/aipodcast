@@ -6,48 +6,48 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 05 Dec 2026 01:34:14 -0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 02:20:22 -0000</lastBuildDate>
   <item>
-    <title>Jason Yuan：为故事而活 — First of Kind</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jasonyuan-firstofk-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jasonyuan-firstofk-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:34:14 -0000</pubDate>
-    <description>High-Fi 创始人 Jason Yuan 谈表演、编剧，以及为何设计师是构建世界的失意音乐人。</description>
-  </item>
-  <item>
-    <title>Rich Sutton 谈创立 Oak Lab：坚持、反共识科学与苦涩的教训 — Radical Ventures</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/sutton-radicalv-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/sutton-radicalv-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:33:31 -0000</pubDate>
-    <description>强化学习先驱 Rich Sutton 畅谈他的首家创业公司 Oak Lab、固执坚持的价值，以及反共识想法为何能推动科学突破。</description>
-  </item>
-  <item>
-    <title>Garry Tan：YC 如何在 10 分钟内挑选创始人，以及为何 AI 代理将改变一切 — The Builders with Walter Isaacson</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/garrytan-thebuild-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/garrytan-thebuild-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:32:51 -0000</pubDate>
-    <description>Y Combinator CEO Garry Tan 揭秘不到 1%录取率背后的 10 分钟创始人筛选法，并阐释为何 AI 代理将在两年内重塑一切。</description>
-  </item>
-  <item>
-    <title>Andy Fang：从宿舍创业到 AI 驱动的 DoorDash 物流帝国 — Mercor</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-mercor-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-mercor-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:32:19 -0000</pubDate>
-    <description>DoorDash 联合创始人 Andy Fang 讲述 20 岁创办 Palo Alto Delivery 的草根岁月、YC 之前的早期摸索，以及庞大的劳动力市场如何将 AI 应用于现实世界。</description>
+    <title>走进 Ode：Anthropic 15 亿美元押注 AI 服务 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/eddiesiegel-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
+    <description>Eddie Siegel 讲述 Ode 如何从 LiveRamp 系创业圈出发，在 Anthropic 15 亿美元押注下打造万亿美元级 AI 服务业务。  要点: Ode 获 Anthropic 和黑石支持，派遣精英工程团队帮助传统企业释放 AI 价值。 / AI 普及的瓶颈是人才和交付，而非模型能力。 / 超额交付和基于成果的定价能建立声誉并比传统服务捕获更多价值。</description>
   </item>
   <item>
     <title>机器人为何火热：深入 Grok Bot 1.0 与数字同事的崛起 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/laurentan-latentsp-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:31:37 -0000</pubDate>
-    <description>SpaceX AI 的 Lauren 做客节目，解读 Grok Bot 1.0、从智能体到机器人的转变，以及打造顶级消费级编程智能体的背后故事。</description>
+    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
+    <description>SpaceX AI 的 Lauren 做客节目，解读 Grok Bot 1.0、从智能体到机器人的转变，以及打造顶级消费级编程智能体的背后故事。  要点: 机器人正从被动代理演变为活跃在 Slack 中的主动型数字同事。 / 通过连接器获取上下文是提升机器人实用性的最大杠杆。 / 技能只是模型缺陷的临时补丁，可能随模型进步而消失。</description>
   </item>
   <item>
-    <title>走进 Ode：Anthropic 15 亿美元押注 AI 服务 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/eddiesiegel-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 01:30:48 -0000</pubDate>
-    <description>Eddie Siegel 讲述 Ode 如何从 LiveRamp 系创业圈出发，在 Anthropic 15 亿美元押注下打造万亿美元级 AI 服务业务。</description>
+    <title>Andy Fang：从宿舍创业到 AI 驱动的 DoorDash 物流帝国 — Mercor</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-mercor-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-mercor-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
+    <description>DoorDash 联合创始人 Andy Fang 讲述 20 岁创办 Palo Alto Delivery 的草根岁月、YC 之前的早期摸索，以及庞大的劳动力市场如何将 AI 应用于现实世界。  要点: DoorDash 赋能本地经济的使命如今延伸至智能体商务与物理 AI。 / 今年推理支出激增 20 倍，但关键指标是投资回报率，而非 token 数量。 / 自动驾驶很可能增加对人类配送员的需求，用于车队管理和远程操作。</description>
+  </item>
+  <item>
+    <title>Garry Tan：YC 如何在 10 分钟内挑选创始人，以及为何 AI 代理将改变一切 — The Builders with Walter Isaacson</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/garrytan-thebuild-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/garrytan-thebuild-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
+    <description>Y Combinator CEO Garry Tan 揭秘不到 1%录取率背后的 10 分钟创始人筛选法，并阐释为何 AI 代理将在两年内重塑一切。  要点: YC 的 10 分钟面试旨在发现真正理解用户问题的创始人。 / AI 代理是拥有巨大工作记忆的新操作系统，而不仅是聊天机器人。 / 我们需要更多亿万富翁和开放的 AI 竞争，以避免反乌托邦式的权力集中。</description>
+  </item>
+  <item>
+    <title>Rich Sutton 谈创立 Oak Lab：坚持、反共识科学与苦涩的教训 — Radical Ventures</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/sutton-radicalv-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/sutton-radicalv-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
+    <description>强化学习先驱 Rich Sutton 畅谈他的首家创业公司 Oak Lab、固执坚持的价值，以及反共识想法为何能推动科学突破。  要点: 终身学习是智能的核心，而当前 AI 在预训练后冻结权重。 / 苦涩的教训青睐随算力扩展的方法，而非人类知识。 / 小而对齐的团队与开放加速进展；基准并非必要。</description>
+  </item>
+  <item>
+    <title>Jason Yuan：为故事而活 — First of Kind</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jasonyuan-firstofk-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jasonyuan-firstofk-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
+    <description>High-Fi 创始人 Jason Yuan 谈表演、编剧，以及为何设计师是构建世界的失意音乐人。  要点: 真相来自不同视角的交叉检验，而非孤立的事实。 / 身份是共同书写的；被他人深刻了解是人生最大的奖赏。 / 社交 AI 需要原则而非规则，并应懂得何时保持沉默。</description>
   </item>
   <item>
     <title>特斯拉 2026 年度股东大会：惊人富足、Optimus、Cybercab 与 FSD — 特斯拉年度股东大会</title>
