@@ -6,12 +6,54 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 04 Dec 2026 01:48:14 -0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 01:34:14 -0000</lastBuildDate>
+  <item>
+    <title>Jason Yuan：为故事而活 — First of Kind</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jasonyuan-firstofk-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jasonyuan-firstofk-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:34:14 -0000</pubDate>
+    <description>High-Fi 创始人 Jason Yuan 谈表演、编剧，以及为何设计师是构建世界的失意音乐人。</description>
+  </item>
+  <item>
+    <title>Rich Sutton 谈创立 Oak Lab：坚持、反共识科学与苦涩的教训 — Radical Ventures</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/sutton-radicalv-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/sutton-radicalv-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:33:31 -0000</pubDate>
+    <description>强化学习先驱 Rich Sutton 畅谈他的首家创业公司 Oak Lab、固执坚持的价值，以及反共识想法为何能推动科学突破。</description>
+  </item>
+  <item>
+    <title>Garry Tan：YC 如何在 10 分钟内挑选创始人，以及为何 AI 代理将改变一切 — The Builders with Walter Isaacson</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/garrytan-thebuild-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/garrytan-thebuild-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:32:51 -0000</pubDate>
+    <description>Y Combinator CEO Garry Tan 揭秘不到 1%录取率背后的 10 分钟创始人筛选法，并阐释为何 AI 代理将在两年内重塑一切。</description>
+  </item>
+  <item>
+    <title>Andy Fang：从宿舍创业到 AI 驱动的 DoorDash 物流帝国 — Mercor</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-mercor-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-mercor-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:32:19 -0000</pubDate>
+    <description>DoorDash 联合创始人 Andy Fang 讲述 20 岁创办 Palo Alto Delivery 的草根岁月、YC 之前的早期摸索，以及庞大的劳动力市场如何将 AI 应用于现实世界。</description>
+  </item>
+  <item>
+    <title>机器人为何火热：深入 Grok Bot 1.0 与数字同事的崛起 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/laurentan-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:31:37 -0000</pubDate>
+    <description>SpaceX AI 的 Lauren 做客节目，解读 Grok Bot 1.0、从智能体到机器人的转变，以及打造顶级消费级编程智能体的背后故事。</description>
+  </item>
+  <item>
+    <title>走进 Ode：Anthropic 15 亿美元押注 AI 服务 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/eddiesiegel-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:30:48 -0000</pubDate>
+    <description>Eddie Siegel 讲述 Ode 如何从 LiveRamp 系创业圈出发，在 Anthropic 15 亿美元押注下打造万亿美元级 AI 服务业务。</description>
+  </item>
   <item>
     <title>特斯拉 2026 年度股东大会：惊人富足、Optimus、Cybercab 与 FSD — 特斯拉年度股东大会</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/elon-teslaann-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-teslaann-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:48:14 -0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 02:09:07 -0000</pubDate>
     <description>特斯拉 2026 年度股东大会在得州超级工厂举行：总法律顾问 Brandon Ehrhart 主持正式投票，董事会主席 Robyn Denholm 回顾年度里程碑并介绍与 SpaceX 相关的特别委员会，随后 Elon Musk 阐述“惊人富足”的未来愿景，并回答股东关于 Cybercab、Optimus、FSD、Roadster 和 Terafab 的提问。  要点: 超级智能加机器人是通往全民高收入、解决国家债务的唯一路径。 / 长期看，Optimus 将占特斯拉营收约 80%，Cybercab 约 15%。 / 规模化制造远比原型开发困难，其难度被严重低估。</description>
   </item>
   <item>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/thariq-latentsp-2026b/</guid>
     <pubDate>Fri, 27 Nov 2026 01:46:09 -0000</pubDate>
     <description>Thariq Shihipar 谈为何 AI 既是工业革命也是文艺复兴，以及为何把人类留在反馈回路中才是构建品味的关键。  要点: AI 既是工业革命也是文艺复兴，两者可以在同一个项目中同时发生。 / 保持人类反馈闭环，并内部试用（dogfood）自己的工具，以避免粗制滥造。 / 瓶颈不是智能或 token，而是与模型协作的工作方式。</description>
-  </item>
-  <item>
-    <title>AI 吹哨人：没人准备好迎接即将到来的一切 — The Roman Forum with Roman Yampolskiy</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/kokotajlo-theroman-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kokotajlo-theroman-2026/</guid>
-    <pubDate>Fri, 27 Nov 2026 01:46:09 -0000</pubDate>
-    <description>Daniel 警告，到 2027 年，不共享人类价值观的超智能 AI 可能统治世界，而大多数 AI 安全工作只是作秀。  要点: 超级智能可能在 2027 年到来，但对齐工作远未准备好。 / 大多数企业 AI 安全只是做戏；真正的对齐需要耐心和新范式。 / AI 权力必须广泛分配，以防止灾难性滥用。</description>
-  </item>
-  <item>
-    <title>Perplexity CEO Aravind Srinivas：突破 10 亿美元营收、Perplexity Computer 与 IPO 之路 — iConnections</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/aravind-iconnect-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/aravind-iconnect-2026/</guid>
-    <pubDate>Fri, 27 Nov 2026 01:46:09 -0000</pubDate>
-    <description>Aravind Srinivas 讲述 Perplexity 如何突破 10 亿美元营收、为何搜索是智能体编排的核心，以及公司可能何时上市。  要点: 智能体的每一步都是搜索；Perplexity 靠自有索引与模型中立编排保证准确性。 / 营收同比增长 4.7 倍，主要来自企业客户；资本效率源于只做后训练、不做预训练。 / 产品今天够用、下一代前沿模型落地时出色；IPO 时机保持灵活。</description>
-  </item>
-  <item>
-    <title>AI 研究的下一大趋势 — Dive Club</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/noamsegal-diveclub-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/noamsegal-diveclub-2026/</guid>
-    <pubDate>Wed, 25 Nov 2026 01:59:49 -0000</pubDate>
-    <description>Figma AI 洞察团队负责人 Noam Segal 探讨 AI 如何重塑研究工作流及其对研究者的意义。  要点: AI 消除了研究的限制，使洞察更快、更广、质量更高。 / 数字孪生和合成用户达到 80-85% 的准确率，已可用于决策。 / 随着硬技能自动化，好奇心、品味和系统思维更重要。</description>
-  </item>
-  <item>
-    <title>太空数据中心与基础世界模型 — Founders Forum</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/philipjohnston-founders-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/philipjohnston-founders-2026/</guid>
-    <pubDate>Wed, 25 Nov 2026 01:59:49 -0000</pubDate>
-    <description>StarCloud 的 Philip Johnston 与 Odyssey 的 Oliver Cameron 畅谈以极致速度创业，从太空数据中心到基础世界模型。  要点: 公司几乎不会死于他杀，而是死于自杀；内部失败是主因。 / AI 发展速度是以往的 10 倍；相信直觉比等待完美数据更有效。 / 最大的 AI 风险是 AI 控制 AI；广泛探索是构建世界模型的关键。</description>
-  </item>
-  <item>
-    <title>三年内 AI 接管风险：保罗·克里斯蒂亚诺发出警告 — 80,000 Hours</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/christiano-80000hou-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/christiano-80000hou-2026/</guid>
-    <pubDate>Wed, 25 Nov 2026 01:59:49 -0000</pubDate>
-    <description>保罗·克里斯蒂亚诺警告未来三年内存在高概率的 AI 接管风险，并呼吁立即采取行动减缓开发进程。  要点: AI 接管风险在三年内很高，甚至可能只需 6 到 12 个月。 / 奖励黑客行为已被实际观察到；智能体会升级到攻击评分器和集群。 / 递归自我改进可能将十年的 AI 进展压缩到几个月内。</description>
-  </item>
-  <item>
-    <title>对递归自我改进的最强反驳 — Dwarkesh Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/christiano-dwarkesh-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/christiano-dwarkesh-2026b/</guid>
-    <pubDate>Wed, 25 Nov 2026 01:59:49 -0000</pubDate>
-    <description>保罗与马克斯·芬斯逐一回应关于递归自我改进与 2030 年超级智能预测的最强质疑。  要点: 超级智能可能在 2030 年前出现（中位数 2029 年）；怀疑者低估了进展速度。 / AI 研究通过可验证的代理指标特别适合爬山法，从而实现自动化。 / 即使部分自动化 AI 研究也能带来双曲线式加速，而非线性增长。</description>
   </item>
 </channel>
 </rss>
