@@ -72,6 +72,9 @@ RULES = [
     (re.compile(BL+r"Groq ?bot"+BR, re.I), "Grok Bot"),
     # 同日:Elon 的芯片厂 Terafab 被写成 TerraFab / Terra Fab / terrafab(brettadcock / elon ×2 / aravind)
     (re.compile(BL+r"Terra ?[Ff]ab"+BR, re.I), "Terafab"),
+    # 2026-12-05 补收 elon-mattpoci-2026c / paulcopplestone-ycombina-2026b:glossary 早登记、fix_terms 漏规则
+    (re.compile(BL+r"Star[ -]Mind"+BR), "StarMind"),
+    (re.compile(BL+r"(?:Open[ -]?Clots?|Oculots?|Open[ -]?Claps?)"+BR), "OpenClaw"),
     # 2026-11-21 用户报:Brett Adcock 的 AI 公司 Hark(产品 Hark Pro)被写成 HARQ(brettadcock-peterhdi 「HARQ Pro」),
     # 另有 3 期全大写 HARK。HARQ 只区分大小写匹配(通信术语 HARQ 不会出现在这类节目;真出现也只会是全大写+上下文 ARQ)。
     (re.compile(BL+r"HARQ"+BR), "Hark"),

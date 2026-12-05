@@ -3,12 +3,12 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 373 位人物 / 914 期访谈
+规模: 375 位人物 / 919 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
-- [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 26 期
-- [Sam Altman / 萨姆·奥尔特曼](https://aipodcast.jasonlin.tech/pp/altman/): CEO, OpenAI — 26 期
+- [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 27 期
+- [Sam Altman / 萨姆·奥尔特曼](https://aipodcast.jasonlin.tech/pp/altman/): CEO, OpenAI — 27 期
 - [Jensen Huang / 黄仁勋](https://aipodcast.jasonlin.tech/pp/jensen/): Founder & CEO, NVIDIA — 18 期
 - [Dario Amodei / 达里奥·阿莫迪](https://aipodcast.jasonlin.tech/pp/dario/): CEO, Anthropic — 18 期
 - [Greg Brockman / 格雷格·布罗克曼](https://aipodcast.jasonlin.tech/pp/brockman/): President & Co-founder, OpenAI — 15 期
@@ -96,6 +96,7 @@
 - [Noam Shazeer / 诺姆·沙泽尔](https://aipodcast.jasonlin.tech/pp/shazeer/): Co-lead, Google Gemini — 3 期
 - [Jan Leike / 扬·莱克](https://aipodcast.jasonlin.tech/pp/leike/): Alignment Lead, Anthropic — 3 期
 - [Igor Babuschkin / 伊戈尔·巴布什金](https://aipodcast.jasonlin.tech/pp/igorbabuschkin/): Co-founder, River AI; former Co-founder, xAI — 2 期
+- [Paul Copplestone / 保罗·科普尔斯通](https://aipodcast.jasonlin.tech/pp/paulcopplestone/): Co-founder & CEO, Supabase — 2 期
 - [Simon Willison / 西蒙·威利森](https://aipodcast.jasonlin.tech/pp/simonwillison/): Independent software developer and AI blogger (simonwillison.net); creator of Datasette and the LLM CLI — 2 期
 - [Katelyn Lesse / 凯特琳·莱斯](https://aipodcast.jasonlin.tech/pp/katelynlessea/): Head of Engineering, Anthropic — 2 期
 - [Noam Segal / 诺姆·西格尔](https://aipodcast.jasonlin.tech/pp/noamsegal/): Research leader (Airbnb, Meta, Figma); AI builder & coach — 2 期
@@ -165,7 +166,9 @@
 - [Eddie Siegel / 埃迪·西格尔](https://aipodcast.jasonlin.tech/pp/eddiesiegel/): CTO & Co-founder, Ode — 1 期
 - [Sri Kosuri / 斯里·科苏里](https://aipodcast.jasonlin.tech/pp/srikosuri/): Co-founder & CEO, Octant — 1 期
 - [Jared Erondu / 贾里德·埃龙杜](https://aipodcast.jasonlin.tech/pp/jarederondu/): Head of Design, Span — 1 期
+- [Melvin Johnson / 梅尔文·约翰逊](https://aipodcast.jasonlin.tech/pp/melvinjohnson/): Engineer, Google DeepMind — 1 期
 - [Viren Jain / 维伦·贾恩](https://aipodcast.jasonlin.tech/pp/virenjain/): Research Scientist, Google Research — 1 期
+- [Yohei Nakajima / 中岛洋平](https://aipodcast.jasonlin.tech/pp/yoheinakajima/): Creator of BabyAGI, GP at Untapped Capital — 1 期
 - [Gabe Greenberg / 盖布·格林伯格](https://aipodcast.jasonlin.tech/pp/gabegreenberg/): Founder & CEO, G2i — 1 期
 - [Jeff Barg / 杰夫·巴格](https://aipodcast.jasonlin.tech/pp/jeffbarg/): Head of AI, Clay — 1 期
 - [Sherif Mansour / 谢里夫·曼苏尔](https://aipodcast.jasonlin.tech/pp/sherifmansour/): Head of AI and Product Craft, Atlassian — 1 期
@@ -192,7 +195,6 @@
 - [Hector Serrano / 赫克托·塞拉诺](https://aipodcast.jasonlin.tech/pp/hectorserrano/): Head of Content, Wispr Flow — 1 期
 - [Aman Singh / 阿曼·辛格](https://aipodcast.jasonlin.tech/pp/amansingh/): Head of AI, Arca — 1 期
 - [Joseph Kim / 约瑟夫·金](https://aipodcast.jasonlin.tech/pp/josephkim/): Head of Financial Services, OpenAI — 1 期
-- [Paul Copplestone / 保罗·科普尔斯通](https://aipodcast.jasonlin.tech/pp/paulcopplestone/): Co-founder & CEO, Supabase — 1 期
 - [Chase Lochmiller / 蔡斯·洛克米勒](https://aipodcast.jasonlin.tech/pp/chaselochmiller/): CEO and Co-founder, Crusoe — 1 期
 - [James McDonald / 詹姆斯·麦克唐纳](https://aipodcast.jasonlin.tech/pp/jamesmcdonald/): Visual Designer and Creative Developer — 1 期
 - [Uwe Horstmann / 乌韦·霍斯特曼](https://aipodcast.jasonlin.tech/pp/uwehorstmann/): CEO, Stark — 1 期
@@ -392,9 +394,12 @@
 - [Elon Musk on God, AI, and the Future of Humanity](https://aipodcast.jasonlin.tech/e/elon-tabletma-2026/) — Elon Musk, TabletMagazine, 2026-12-01
 - [What Makes a Great Early Stage Designer](https://aipodcast.jasonlin.tech/e/jarederondu-diveclub-2026/) — Jared Erondu, Dive Club, 2026-12-01
 - [The Threat of AI Superintelligence: Daniel Kokotajlo on Escaping AI Agents](https://aipodcast.jasonlin.tech/e/kokotajlo-lexfridm-2026/) — Daniel Kokotajlo, Lex Fridman Podcast, 2026-12-01
+- [How Gemini 4 Put Google DeepMind Back at the Frontier](https://aipodcast.jasonlin.tech/e/melvinjohnson-latentsp-2026/) — Melvin Johnson, Latent Space, 2026-12-01
 - [Your Brain Is Not RAM: Personality Lives in the Wetware](https://aipodcast.jasonlin.tech/e/virenjain-latentsp-2026/) — Viren Jain, Latent Space, 2026-11-30
+- [How to Build the Future: Supabase's AI-Driven Database Revolution](https://aipodcast.jasonlin.tech/e/paulcopplestone-ycombina-2026b/) — Paul Copplestone, Y Combinator, 2026-11-30
 - [Taking On Apple: Carl Pei on Building Nothing's Cult Following](https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/) — Carl Pei, David Senra, 2026-11-29
 - [Coding Is Solved: Now What Do We Do?](https://aipodcast.jasonlin.tech/e/simonwillison-lennyspo-2026b/) — Simon Willison, Lenny's Podcast, 2026-11-29
+- [Qwenputer: Building a Computer Inside an LLM with Yohei Nakajima](https://aipodcast.jasonlin.tech/e/yoheinakajima-latentsp-2026/) — Yohei Nakajima, Latent Space, 2026-11-29
 - [Inside the AI Training Data Market: Gabe Greenberg of G2i](https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/) — Gabe Greenberg, Latent Space, 2026-11-28
 - [An Honest Conversation About What's Happening in AI](https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/) — Daniel Kokotajlo, Dwarkesh Podcast, 2026-11-27
 - [AI's Bitterest Lesson: From ChatGPT to Jev](https://aipodcast.jasonlin.tech/e/diogoalmeida-opendata-2026/) — Diogo Almeida, Open Data Science and AI Conference, 2026-11-26
@@ -419,9 +424,6 @@
 - [Scaling Linear's GTM to $100M+ ARR: Cristina Cordova, COO](https://aipodcast.jasonlin.tech/e/cristinacordova-latentsp-2026/) — Cristina Cordova, Latent Space, 2026-11-19
 - [Should Governments Slow Down Frontier AI?](https://aipodcast.jasonlin.tech/e/jacobcoxon-ycombina-2026/) — Jacob Coxon, Y Combinator, 2026-11-19
 - [Elon Musk on Jensen's Exit: 'Kicking Michael Jordan Off the Team'](https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026b/) — Elon Musk, Matt Pocius on Tesla Stock & Money, 2026-11-19
-- [Why Anthropic Will Succeed in the Public Markets](https://aipodcast.jasonlin.tech/e/aaronlevie-alexkant-2026/) — Aaron Levie, Alex Kantrowitz, 2026-11-19
-- [Elon Musk on Making the Future Worth Living: Starship, Mars, and China](https://aipodcast.jasonlin.tech/e/elon-iconnect-2026/) — Elon Musk, iConnections, 2026-11-19
-- [Inside the Largest Chip Ever Built: Cerebras CEO Andrew Feldman on Fast Tokens, OpenAI, and the Future of Inference](https://aipodcast.jasonlin.tech/e/feldman-iconnect-2026/) — Andrew Feldman, iConnections, 2026-11-19
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml
