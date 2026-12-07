@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://aipodcast.jasonlin.tech/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/elon/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/eddiesiegel/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/laurentan/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/srikosuri/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/elon/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/dylanpatel/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/igorbabuschkin/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/feifei/</loc><lastmod>2026-12-03</lastmod></url>
@@ -376,6 +376,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/hugobarra/</loc><lastmod>2026-08-14</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/albertgu/</loc><lastmod>2026-06-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/abbeel/</loc><lastmod>2026-08-17</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/elon-timpools-2026/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/</loc><lastmod>2026-12-04</lastmod></url>

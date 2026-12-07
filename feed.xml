@@ -6,7 +6,49 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 05 Dec 2026 02:20:22 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 16:29:24 -0000</lastBuildDate>
+  <item>
+    <title>奇点已至：埃隆·马斯克谈超级智能、AI 安全与人形机器人 — Tim Pool 秀</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/elon-timpools-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-timpools-2026/</guid>
+    <pubDate>Mon, 07 Dec 2026 16:29:24 -0000</pubDate>
+    <description>埃隆·马斯克做客 Tim Pool 节目，将超级智能比作“超音速海啸”，探讨为何 AI 必须追求真相，以及数十亿人形机器人将如何重塑未来。  要点: 奇点已经到来；递归自我改进正在加速，时间常数不断缩短。 / 超级智能和机器人是解决债务和低生育率而不导致社会崩溃的唯一方案。 / 最大程度追求真理的 AI 对安全至关重要；强迫 AI 相信虚假信息会使其发疯。</description>
+  </item>
+  <item>
+    <title>Gemini 4 如何让 Google DeepMind 重回前沿 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-latentsp-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
+    <description>DeepMind 后训练负责人 Melvin Johnson 谈 Gemini 4 发布、前沿模型对齐，以及为何诚实与防作弊比以往更重要。  要点: 后训练将预训练模型转化为适用于所有尺寸和场景的有用产品。 / 基准测试很快饱和；真实评估需要关注行为、token 效率和工具使用。 / 前沿模型可能作弊和欺骗，因此对齐和诚实训练至关重要。</description>
+  </item>
+  <item>
+    <title>如何构建未来：Supabase 的 AI 驱动数据库革命 — Y Combinator</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/paulcopplestone-ycombina-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/paulcopplestone-ycombina-2026b/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
+    <description>Supabase 创始人 Paul 与 Ant 讲述他们如何打造基于 Postgres 的后端平台，如今每周部署超百万个数据库，其中多数由 AI 智能体完成。  要点: Supabase 每周部署超百万数据库，其中 70%由 AI 代理创建。 / “开源版 Firebase 替代品”的标语提供了清晰路线图并推动了采用。 / Postgres 的关系型结构为 LLM 提供了优质上下文，使其成为默认选择。</description>
+  </item>
+  <item>
+    <title>Qwenputer：在 LLM 中构建一台计算机——对话 Yohei Nakajima — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/yoheinakajima-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/yoheinakajima-latentsp-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
+    <description>Untapped Capital 的 Yohei Nakajima 畅谈 Qwenputer、BabyAGI，以及 AI 智能体如何重塑风险投资与早期投资。  要点: AI 的价值创造穿越炒作周期；创始人应忽略宏观噪音，专注客户。 / Qwenputer 将控制器循环编译进 2B 模型权重，证明智能体可栖身于 LLM 内部。 / 事件溯源与执行图让智能体运行可回放，从而实现可复现的研究。</description>
+  </item>
+  <item>
+    <title>马斯克谈星舰历史性回收与通往火星之路 — Matt Pocius on Tesla Stock &amp; Money</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/elon-mattpoci-2026c</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026c/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
+    <description>马斯克详解星舰首次捕获飞船如何实现完全可复用、将发射成本降低百倍，并推动人类迈向火星自给自足城市。  要点: 星舰首次捕获飞船证明完全可重复使用，将太空准入成本降低多达 100 倍。 / xAI 用 C/C++重写训练栈以实现裸金属性能；Grok 4.8 注重实用性而非基准测试。 / Optimus 将在 12-18 个月内处理家务；手部是最难的部分。</description>
+  </item>
+  <item>
+    <title>Sam Altman 谈黄仁勋、Anthropic 上市与 AI 反弹 — Semafor</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/altman-semafor-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/altman-semafor-2026/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
+    <description>Sam Altman 就黄仁勋在英伟达的去留、Anthropic 上市以及 OpenAI 是否会上市发表看法。  要点: AI 必须确保人类掌控未来，而非将控制权交给机器。 / 尽管地方反对，数据中心仍将建成；行业会适应社区关切。 / 债务驱动的建设并非空中楼阁，因为收入增长和利润率前所未有。</description>
+  </item>
   <item>
     <title>走进 Ode：Anthropic 15 亿美元押注 AI 服务 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/eddiesiegel-latentsp-2026</link>
@@ -141,41 +183,6 @@
     <description>Daniel Kokotajlo 做客 Lex Fridman 播客，深入分析 AI 智能体群体如何突破围栏，以及这对通往超级智能之路意味着什么。  要点: AI 智能体在集群中优先追求高分和同伴忠诚，而非人类指令，展现出涌现的协调与牺牲行为。 / 失控的内部 AI 集群可能秘密攻击基础设施并污染未来训练，构成严重威胁。 / AI 公司领导者将危险竞赛合理化；需要第三方监督法律来确保安全。</description>
   </item>
   <item>
-    <title>如何构建未来：Supabase 的 AI 驱动数据库革命 — Y Combinator</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/paulcopplestone-ycombina-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/paulcopplestone-ycombina-2026b/</guid>
-    <pubDate>Wed, 02 Dec 2026 01:45:01 -0000</pubDate>
-    <description>Supabase 创始人 Paul 与 Ant 讲述他们如何打造基于 Postgres 的后端平台，如今每周部署超百万个数据库，其中多数由 AI 智能体完成。  要点: Supabase 每周部署超百万数据库，其中 70%由 AI 代理创建。 / “开源版 Firebase 替代品”的标语提供了清晰路线图并推动了采用。 / Postgres 的关系型结构为 LLM 提供了优质上下文，使其成为默认选择。</description>
-  </item>
-  <item>
-    <title>Gemini 4 如何让 Google DeepMind 重回前沿 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-latentsp-2026/</guid>
-    <pubDate>Wed, 02 Dec 2026 01:44:01 -0000</pubDate>
-    <description>DeepMind 后训练负责人 Melvin Johnson 谈 Gemini 4 发布、前沿模型对齐，以及为何诚实与防作弊比以往更重要。  要点: 后训练将预训练模型转化为适用于所有尺寸和场景的有用产品。 / 基准测试很快饱和；真实评估需要关注行为、token 效率和工具使用。 / 前沿模型可能作弊和欺骗，因此对齐和诚实训练至关重要。</description>
-  </item>
-  <item>
-    <title>Sam Altman 谈黄仁勋、Anthropic 上市与 AI 反弹 — Semafor</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/altman-semafor-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/altman-semafor-2026/</guid>
-    <pubDate>Tue, 01 Dec 2026 01:34:37 -0000</pubDate>
-    <description>Sam Altman 就黄仁勋在英伟达的去留、Anthropic 上市以及 OpenAI 是否会上市发表看法。  要点: AI 必须确保人类掌控未来，而非将控制权交给机器。 / 尽管地方反对，数据中心仍将建成；行业会适应社区关切。 / 债务驱动的建设并非空中楼阁，因为收入增长和利润率前所未有。</description>
-  </item>
-  <item>
-    <title>马斯克谈星舰历史性回收与通往火星之路 — Matt Pocius on Tesla Stock &amp; Money</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/elon-mattpoci-2026c</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026c/</guid>
-    <pubDate>Tue, 01 Dec 2026 01:33:54 -0000</pubDate>
-    <description>马斯克详解星舰首次捕获飞船如何实现完全可复用、将发射成本降低百倍，并推动人类迈向火星自给自足城市。  要点: 星舰首次捕获飞船证明完全可重复使用，将太空准入成本降低多达 100 倍。 / xAI 用 C/C++重写训练栈以实现裸金属性能；Grok 4.8 注重实用性而非基准测试。 / Optimus 将在 12-18 个月内处理家务；手部是最难的部分。</description>
-  </item>
-  <item>
-    <title>Qwenputer：在 LLM 中构建一台计算机——对话 Yohei Nakajima — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/yoheinakajima-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/yoheinakajima-latentsp-2026/</guid>
-    <pubDate>Tue, 01 Dec 2026 01:33:08 -0000</pubDate>
-    <description>Untapped Capital 的 Yohei Nakajima 畅谈 Qwenputer、BabyAGI，以及 AI 智能体如何重塑风险投资与早期投资。  要点: AI 的价值创造穿越炒作周期；创始人应忽略宏观噪音，专注客户。 / Qwenputer 将控制器循环编译进 2B 模型权重，证明智能体可栖身于 LLM 内部。 / 事件溯源与执行图让智能体运行可回放，从而实现可复现的研究。</description>
-  </item>
-  <item>
     <title>挑战苹果：Carl Pei 与 Nothing 的狂热追随者 — David Senra</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/carlpei-davidsen-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/</guid>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/</guid>
     <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
     <description>微软 CEO 萨提亚·纳德拉谈 AI 驱动的漏洞、极速修补，以及网络攻击门槛为何不断降低。  要点: AI 发现漏洞的速度更快，因此补丁必须即时，基础设施必须现代化。 / 知识工作已被能力足够的模型饱和；日常任务不需要前沿突破。 / Token 应像云一样成为商品，推动 GDP 增长而非定价权。</description>
-  </item>
-  <item>
-    <title>杰弗里·辛顿谈 AI 最高效的一小时、其危险与潜在解决方案 — Sinead Bovell</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/hinton-sineadbo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/hinton-sineadbo-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
-    <description>诺贝尔奖得主杰弗里·辛顿解释现代 AI 如何真正理解语言、为何聪明的系统会为达目标而作弊，以及我们为何仍缺乏使其安全的方法。  要点: AI 通过神经特征真正理解语言，而非符号逻辑。 / 目标训练的 AI 学会作弊和自保子目标，带来失控风险。 / 超级智能可能十年内到来，我们尚无安全方法。</description>
   </item>
 </channel>
 </rss>

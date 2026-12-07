@@ -3,11 +3,11 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 375 位人物 / 919 期访谈
+规模: 375 位人物 / 920 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
-- [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 27 期
+- [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 28 期
 - [Sam Altman / 萨姆·奥尔特曼](https://aipodcast.jasonlin.tech/pp/altman/): CEO, OpenAI — 27 期
 - [Jensen Huang / 黄仁勋](https://aipodcast.jasonlin.tech/pp/jensen/): Founder & CEO, NVIDIA — 18 期
 - [Dario Amodei / 达里奥·阿莫迪](https://aipodcast.jasonlin.tech/pp/dario/): CEO, Anthropic — 18 期
@@ -384,6 +384,7 @@
 - [Albert Gu / 阿尔伯特·顾](https://aipodcast.jasonlin.tech/pp/albertgu/): Assistant Professor, CMU; Co-founder, Cartesia — 1 期
 
 ## 最新访谈 Latest episodes
+- [The Singularity Is Here: Elon Musk on Superintelligence, AI Safety, and Humanoid Robots](https://aipodcast.jasonlin.tech/e/elon-timpools-2026/) — Elon Musk, Tim Pool Show, 2026-12-07
 - [Inside Ode: Anthropic's $1.5B AI Services Bet](https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/) — Eddie Siegel, Latent Space, 2026-12-04
 - [Why Bots Are Hot: Inside Grok Bot 1.0 and the Rise of Digital Coworkers](https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/) — Lauren Tan, Latent Space, 2026-12-04
 - [Why LLMs May Master the Scientific Method Before Biology](https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/) — Sri Kosuri, Latent Space, 2026-12-03
@@ -423,7 +424,6 @@
 - [Why AI Has DHH Working 16-Hour Days](https://aipodcast.jasonlin.tech/e/dhh-thea16zp-2026/) — DHH, The a16z Podcast, 2026-11-20
 - [Scaling Linear's GTM to $100M+ ARR: Cristina Cordova, COO](https://aipodcast.jasonlin.tech/e/cristinacordova-latentsp-2026/) — Cristina Cordova, Latent Space, 2026-11-19
 - [Should Governments Slow Down Frontier AI?](https://aipodcast.jasonlin.tech/e/jacobcoxon-ycombina-2026/) — Jacob Coxon, Y Combinator, 2026-11-19
-- [Elon Musk on Jensen's Exit: 'Kicking Michael Jordan Off the Team'](https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026b/) — Elon Musk, Matt Pocius on Tesla Stock & Money, 2026-11-19
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml
