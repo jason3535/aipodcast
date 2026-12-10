@@ -6,12 +6,26 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 07 Dec 2026 16:29:24 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 01:55:41 -0000</lastBuildDate>
+  <item>
+    <title>Actuate 26：将物理智能带入现实世界 — Foxglove</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/finn-foxglove-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/finn-foxglove-2026/</guid>
+    <pubDate>Thu, 10 Dec 2026 01:55:41 -0000</pubDate>
+    <description>Chelsea Finn 探讨机器人如何从炫酷演示走向可靠的真实世界部署，并借助可扩展的自我改进实现这一目标。  要点: 可靠而非演示能力，才是实用机器人落地的关键差距。 / 结合干预与学习价值函数的强化学习，让机器人可扩展地自我改进。 / 多样数据与多模态提示，实现开箱即用和组合泛化。</description>
+  </item>
+  <item>
+    <title>Discovery Loop：用 AI 加速科学发现 — Stanford HAI</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jeffdean-stanford-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jeffdean-stanford-2026/</guid>
+    <pubDate>Thu, 10 Dec 2026 01:54:25 -0000</pubDate>
+    <description>Jeff Dean 介绍 Discovery Loop——一家以 AI 自动化实验循环、加速科学与工程突破为使命的公益公司。  要点: 自动化实验循环能大幅加速科学发现。 / AI 将专家生产力提升 20-50 倍，而非取代他们。 / 递归自我改进受限于物理算力和实验迭代时间。</description>
+  </item>
   <item>
     <title>奇点已至：埃隆·马斯克谈超级智能、AI 安全与人形机器人 — Tim Pool 秀</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/elon-timpools-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-timpools-2026/</guid>
-    <pubDate>Mon, 07 Dec 2026 16:29:24 -0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 17:37:57 -0000</pubDate>
     <description>埃隆·马斯克做客 Tim Pool 节目，将超级智能比作“超音速海啸”，探讨为何 AI 必须追求真相，以及数十亿人形机器人将如何重塑未来。  要点: 奇点已经到来；递归自我改进正在加速，时间常数不断缩短。 / 超级智能和机器人是解决债务和低生育率而不导致社会崩溃的唯一方案。 / 最大程度追求真理的 AI 对安全至关重要；强迫 AI 相信虚假信息会使其发疯。</description>
   </item>
   <item>
@@ -202,20 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/</guid>
     <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
     <description>Daniel 与 Ege Erdil 辩论极端超级智能与失控是否可能在数年内发生。  要点: AI 进步快速且具变革性；真正的争论在于概率，而非轨迹。 / 自动化 AI 研究是关键门槛，一旦达到可能大幅加速进展。 / 即使 20%的灾难概率也值得行动；定性风险比精确概率更重要。</description>
-  </item>
-  <item>
-    <title>Snapchat CEO 埃文·斯皮格尔：拒绝 30 亿美元收购、AI 风险与打造十亿美元公司 — Alexander Pärleros</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/evanspiegel-alexande-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/evanspiegel-alexande-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
-    <description>Snapchat 联合创始人兼 CEO 埃文·斯皮格尔讲述从大学创意到全球平台的历程、拒绝马克·扎克伯格 30 亿美元收购的原因，以及他对 AI 风险的担忧。  要点: 创新是可重复的设计流程，而非灵光一现。 / AI 最紧迫的风险是网络安全，同时也能抵消人口下降。 / 眼镜是未来最佳计算机：透明、免手、共享体验。</description>
-  </item>
-  <item>
-    <title>萨提亚·纳德拉谈 AI、网络安全与新算法 — New York Times Podcasts</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/satya-newyorkt-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
-    <description>微软 CEO 萨提亚·纳德拉谈 AI 驱动的漏洞、极速修补，以及网络攻击门槛为何不断降低。  要点: AI 发现漏洞的速度更快，因此补丁必须即时，基础设施必须现代化。 / 知识工作已被能力足够的模型饱和；日常任务不需要前沿突破。 / Token 应像云一样成为商品，推动 GDP 增长而非定价权。</description>
   </item>
 </channel>
 </rss>
