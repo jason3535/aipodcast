@@ -6,20 +6,27 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 10 Dec 2026 01:55:41 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 05:28:30 -0000</lastBuildDate>
   <item>
-    <title>Actuate 26：将物理智能带入现实世界 — Foxglove</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/finn-foxglove-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/finn-foxglove-2026/</guid>
-    <pubDate>Thu, 10 Dec 2026 01:55:41 -0000</pubDate>
-    <description>Chelsea Finn 探讨机器人如何从炫酷演示走向可靠的真实世界部署，并借助可扩展的自我改进实现这一目标。  要点: 可靠而非演示能力，才是实用机器人落地的关键差距。 / 结合干预与学习价值函数的强化学习，让机器人可扩展地自我改进。 / 多样数据与多模态提示，实现开箱即用和组合泛化。</description>
+    <title>达里奥·阿莫迪：TIME 2026 年度人物谈 AI 的下一个前沿 — 时代周刊</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/dario-time-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dario-time-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 05:28:30 -0000</pubDate>
+    <description>达里奥·阿莫迪畅谈 AI 的指数级发展、医学突破的前景，以及安全把控前沿开发节奏的紧迫性。  要点: AI 进步呈指数级；我们必须控制前沿发展速度，让人类能够适应。 / 安全优先：医疗福利是构建 AI 的理由，而非匆忙推进的借口。 / 由于科技行业的过去，公众信任度低；透明度至关重要。</description>
   </item>
   <item>
     <title>Discovery Loop：用 AI 加速科学发现 — Stanford HAI</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/jeffdean-stanford-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jeffdean-stanford-2026/</guid>
-    <pubDate>Thu, 10 Dec 2026 01:54:25 -0000</pubDate>
+    <pubDate>Thu, 10 Dec 2026 02:06:23 -0000</pubDate>
     <description>Jeff Dean 介绍 Discovery Loop——一家以 AI 自动化实验循环、加速科学与工程突破为使命的公益公司。  要点: 自动化实验循环能大幅加速科学发现。 / AI 将专家生产力提升 20-50 倍，而非取代他们。 / 递归自我改进受限于物理算力和实验迭代时间。</description>
+  </item>
+  <item>
+    <title>Actuate 26：将物理智能带入现实世界 — Foxglove</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/finn-foxglove-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/finn-foxglove-2026/</guid>
+    <pubDate>Thu, 10 Dec 2026 02:06:23 -0000</pubDate>
+    <description>Chelsea Finn 探讨机器人如何从炫酷演示走向可靠的真实世界部署，并借助可扩展的自我改进实现这一目标。  要点: 可靠而非演示能力，才是实用机器人落地的关键差距。 / 结合干预与学习价值函数的强化学习，让机器人可扩展地自我改进。 / 多样数据与多模态提示，实现开箱即用和组合泛化。</description>
   </item>
   <item>
     <title>奇点已至：埃隆·马斯克谈超级智能、AI 安全与人形机器人 — Tim Pool 秀</title>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/</guid>
     <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
     <description>G2i 首席执行官 Gabe Greenberg 讲述前沿实验室的人类数据如何从零工式标注转向资深工程师级的多步骤数据集构建，以及这个市场为何持续爆发。  要点: 人类数据需求激增；G2I 在没有风投支持的情况下从 1500 万美元增长到 1 亿美元。 / 实验室为质量买单，而非低价；数据支出可能达到计算预算的 50%。 / 下一个前沿：机器人、3D 世界模型、CAD 和非软件工程数据。</description>
-  </item>
-  <item>
-    <title>关于 AI 现状的坦诚对话 — Dwarkesh Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/kokotajlo-dwarkesh-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
-    <description>Daniel 与 Ege Erdil 辩论极端超级智能与失控是否可能在数年内发生。  要点: AI 进步快速且具变革性；真正的争论在于概率，而非轨迹。 / 自动化 AI 研究是关键门槛，一旦达到可能大幅加速进展。 / 即使 20%的灾难概率也值得行动；定性风险比精确概率更重要。</description>
   </item>
 </channel>
 </rss>
