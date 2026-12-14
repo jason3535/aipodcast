@@ -1138,5 +1138,65 @@
 "t": "The Hidden Role Making Enterprise AI Actually Work | Stephen Potter, Capital One",
 "why": "嘉宾Stephen Potter不在站内名单中，且为Capital One企业AI运营角色访谈，非名单人物。",
 "at": "2026-12-05"
+},
+"4Unch--PmW0|seanlie": {
+"t": "Billionaire's WARNING: The AI Bubble Is A Massive Lie! | Steve Eisman",
+"why": "视频主角是投资人Steve Eisman，并非Cerebras联合创始人兼CTO Sean Lie，属同名/搜名误配，人物身份不符。",
+"at": "2026-12-14"
+},
+"yIUOejRifIQ|danklein": {
+"t": "Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezr",
+"why": "视频是 Ezra Klein 主持、嘉宾为奥巴马的单集，Dan Klein 并非嘉宾，仅姓氏相同，属同名误搜。",
+"at": "2026-12-14"
+},
+"lVKln9f9BHU|dsilver": {
+"t": "Silver's 70% Crash May Be the Buying Opportunity of a Lifetime | David Hunter",
+"why": "视频嘉宾是宏观策略师David Hunter（财经访谈），并非DeepMind的David Silver，同名但身份不符。",
+"at": "2026-12-14"
+},
+"JPt21ArQ8Ec": {
+"t": "Robotics Hype vs. Reality | YC Paper Club",
+"why": "该视频为四位来自学界与产业界讲者的多人圆桌，无单一主嘉宾，不符合收录标准。",
+"at": "2026-12-14"
+},
+"phJuX__-a5Q": {
+"t": "When Can We Trust a Proof the Computer Has Checked? (Jeremy Avigad)",
+"why": "嘉宾Jeremy Avigard不在站内人物名单中，且主题为数学形式化验证，非实质性AI/技术访谈。",
+"at": "2026-12-14"
+},
+"MlasZDbo5YQ": {
+"t": "Why AI Labs Could Become Drug Companies",
+"why": "主嘉宾Nicole Fitzgerald不在名单中；虽为实质性AI访谈，但嘉宾不匹配。",
+"at": "2026-12-14"
+},
+"Hctv7c0tqoc": {
+"t": "What the SpaceX Playbook Could Unlock for American Manufacturing",
+"why": "嘉宾Jai Malik不在名单中；且主题为制造业/航天供应链，非实质性AI技术访谈。",
+"at": "2026-12-14"
+},
+"IoYDAxU1by8": {
+"t": "The Hidden Attention Tax in AI Video Generation",
+"why": "嘉宾Mohsen Ghafoorian不在站内名单中，虽为实质性AI技术访谈但无匹配人物。",
+"at": "2026-12-14"
+},
+"YpNnUfXKhHI": {
+"t": "Factory CRO: How to Close $10M+ Deals in Months & Why AI Sales Salaries Are Insa",
+"why": "嘉宾Marcello Gallo不在站内名单中，且内容偏销售/薪酬话题而非实质性AI技术访谈。",
+"at": "2026-12-14"
+},
+"Ygv9N0p7CL8": {
+"t": "OpenAI Burns $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–Sp",
+"why": "20VC 圆桌新闻讨论，嘉宾为 Jason Lemkin 和 Rory O'Driscoll，均不在名单中，且内容为新闻/市场评论而非实质性 AI 技术访谈。",
+"at": "2026-12-14"
+},
+"PJl4T1vZ-nI": {
+"t": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | ",
+"why": "嘉宾Steve Jurvetson不在站内人物名单中，且内容偏投资/Elon Musk话题，非名单匹配的AI技术访谈。",
+"at": "2026-12-14"
+},
+"gtNnummBg7g": {
+"t": "The Irish Unicorn Solving Enterprise AI's Biggest Unsolved Problem | Eoin Hinchy",
+"why": "Eoin Hinchy 不在站内人物名单中，且该访谈虽为英文实质技术访谈，但主嘉宾未匹配名单。",
+"at": "2026-12-14"
 }
 }

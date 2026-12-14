@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 375 位人物 / 923 期访谈
+规模: 378 位人物 / 929 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -35,6 +35,8 @@
 - [Diogo Almeida / 迪奥戈·阿尔梅达](https://aipodcast.jasonlin.tech/pp/diogoalmeida/): Co-founder & CEO, TypeSafe AI — 7 期
 - [Andrew Feldman / 安德鲁·费尔德曼](https://aipodcast.jasonlin.tech/pp/feldman/): Co-founder & CEO, Cerebras Systems — 7 期
 - [Arthur Mensch / 阿瑟·门施](https://aipodcast.jasonlin.tech/pp/mensch/): Co-founder & CEO, Mistral AI — 7 期
+- [Benedict Evans / 本尼迪克特·埃文斯](https://aipodcast.jasonlin.tech/pp/benedictevans/): Independent technology analyst; former partner at Andreessen Horowitz (a16z) — 6 期
+- [Mark Pincus / 马克·平卡斯](https://aipodcast.jasonlin.tech/pp/pincus/): Founder, Zynga — 6 期
 - [Carl Pei / 裴宇](https://aipodcast.jasonlin.tech/pp/carlpei/): Founder & CEO, Nothing; co-founder of OnePlus — 6 期
 - [Satya Nadella / 萨提亚·纳德拉](https://aipodcast.jasonlin.tech/pp/satya/): Chairman & CEO, Microsoft — 6 期
 - [Jeff Dean / 杰夫·迪恩](https://aipodcast.jasonlin.tech/pp/jeffdean/): Chief Scientist, Google — 6 期
@@ -44,14 +46,13 @@
 - [Aravind Srinivas / 阿拉文德·斯里尼瓦斯](https://aipodcast.jasonlin.tech/pp/aravind/): Co-founder & CEO, Perplexity — 5 期
 - [Amjad Masad / 阿姆贾德·马萨德](https://aipodcast.jasonlin.tech/pp/amjadmasad/): Founder & CEO, Replit — 5 期
 - [Brett Adcock / 布雷特·阿德科克](https://aipodcast.jasonlin.tech/pp/brettadcock/): Founder & CEO, Figure — 5 期
-- [Benedict Evans / 本尼迪克特·埃文斯](https://aipodcast.jasonlin.tech/pp/benedictevans/): Independent technology analyst; former partner at Andreessen Horowitz (a16z) — 5 期
 - [Jerry Tworek / 杰里·特沃雷克](https://aipodcast.jasonlin.tech/pp/tworek/): Co-founder & CEO, Core Automation — 5 期
 - [Marc Andreessen / 马克·安德森](https://aipodcast.jasonlin.tech/pp/andreessen/): Co-founder & General Partner, Andreessen Horowitz (a16z) — 5 期
 - [Joon Sung Park / 朴俊成](https://aipodcast.jasonlin.tech/pp/joonpark/): Co-founder, Simile; creator of Generative Agents (Stanford) — 5 期
-- [Mark Pincus / 马克·平卡斯](https://aipodcast.jasonlin.tech/pp/pincus/): Founder, Zynga — 5 期
 - [Andrew Bosworth / 安德鲁·博斯沃思](https://aipodcast.jasonlin.tech/pp/bosworth/): CTO, Meta Platforms; Head of Reality Labs — 5 期
 - [Ilya Sutskever / 伊利亚·苏茨克维尔](https://aipodcast.jasonlin.tech/pp/ilya/): Co-founder, Safe Superintelligence — 5 期
 - [Sholto Douglas / 肖尔托·道格拉斯](https://aipodcast.jasonlin.tech/pp/sholto/): Researcher, Anthropic — 5 期
+- [Scott Wu / 吴一](https://aipodcast.jasonlin.tech/pp/scottwu/): Co-founder & CEO, Cognition — 4 期
 - [Thariq Shihipar / 塔里克·希希帕尔](https://aipodcast.jasonlin.tech/pp/thariq/): Engineer, Claude Code at Anthropic — 4 期
 - [Paul Christiano / 保罗·克里斯蒂亚诺](https://aipodcast.jasonlin.tech/pp/christiano/): Head of AI Safety, US AI Safety Institute — 4 期
 - [DHH / DHH](https://aipodcast.jasonlin.tech/pp/dhh/): Creator of Ruby on Rails, CTO of 37signals — 4 期
@@ -84,7 +85,6 @@
 - [Travis Kalanick / 特拉维斯·卡兰尼克](https://aipodcast.jasonlin.tech/pp/traviskalanick/): Founder of Uber, CEO of CloudKitchens — 3 期
 - [Peter Steinberger / 彼得·施泰因贝格尔](https://aipodcast.jasonlin.tech/pp/steinberger/): Creator of OpenClaw; founder of PSPDFKit — 3 期
 - [Dan Shipper / 丹·希珀](https://aipodcast.jasonlin.tech/pp/danshipper/): Co-founder & CEO, Every — 3 期
-- [Scott Wu / 吴一](https://aipodcast.jasonlin.tech/pp/scottwu/): Co-founder & CEO, Cognition — 3 期
 - [Qasar Younis / 卡萨尔·尤尼斯](https://aipodcast.jasonlin.tech/pp/qasaryounis/): Co-founder & CEO, Applied Intuition — 3 期
 - [Mark Chen / 马克·陈](https://aipodcast.jasonlin.tech/pp/markchen/): Chief Research Officer, OpenAI — 3 期
 - [John Jumper / 约翰·江珀](https://aipodcast.jasonlin.tech/pp/jumper/): Director, Google DeepMind; Nobel Laureate in Chemistry — 3 期
@@ -163,6 +163,9 @@
 - [Nad Chishtie / 纳德·奇什蒂](https://aipodcast.jasonlin.tech/pp/nadchishtie/): Founding Designer & Head of Design, Lovable — 2 期
 - [Michael Truell / 迈克尔·特鲁埃尔](https://aipodcast.jasonlin.tech/pp/truell/): Co-founder & CEO, Cursor — 2 期
 - [Pieter Abbeel / 彼得·阿贝尔](https://aipodcast.jasonlin.tech/pp/abbeel/): Professor, UC Berkeley — 2 期
+- [Jeff Patton / 杰夫·帕顿](https://aipodcast.jasonlin.tech/pp/jeffpatton/): Product Coach and Author, User Story Mapping — 1 期
+- [Jessy Huang / 杰西·黄](https://aipodcast.jasonlin.tech/pp/jessyhuang/): Founder and Writer, Goodhart — 1 期
+- [Fabian Hedin / 法比安·赫丁](https://aipodcast.jasonlin.tech/pp/fabianhedin/): Cofounder & CTO, Lovable — 1 期
 - [Eddie Siegel / 埃迪·西格尔](https://aipodcast.jasonlin.tech/pp/eddiesiegel/): CTO & Co-founder, Ode — 1 期
 - [Sri Kosuri / 斯里·科苏里](https://aipodcast.jasonlin.tech/pp/srikosuri/): Co-founder & CEO, Octant — 1 期
 - [Jared Erondu / 贾里德·埃龙杜](https://aipodcast.jasonlin.tech/pp/jarederondu/): Head of Design, Span — 1 期
@@ -384,7 +387,13 @@
 - [Albert Gu / 阿尔伯特·顾](https://aipodcast.jasonlin.tech/pp/albertgu/): Assistant Professor, CMU; Co-founder, Cartesia — 1 期
 
 ## 最新访谈 Latest episodes
+- [What AI Is Not Changing: Jeff Patton on the Fundamentals of Great Products](https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/) — Jeff Patton, Lenny’s Podcast, 2026-12-13
+- [Silicon Valley Is Reward Hacking: Decoding Startup Metrics](https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/) — Jessy Huang, Latent Space, 2026-12-13
+- [Cognition CEO Scott Wu on Agentic AI and Devin's $1.3B Rise](https://aipodcast.jasonlin.tech/e/scottwu-nopriors-2026/) — Scott Wu, No Priors, 2026-12-12
+- [The Two Shifts Reshaping AI This Year](https://aipodcast.jasonlin.tech/e/benedictevans-thea16zp-2026b/) — Benedict Evans, The a16z Podcast, 2026-12-11
 - [Dario Amodei: TIME's 2026 Person of the Year on AI's Next Frontier](https://aipodcast.jasonlin.tech/e/dario-time-2026/) — Dario Amodei, TIME, 2026-12-10
+- [Everyone Is Using AI Wrong: Zynga Founder Mark Pincus on Product Signals and Play](https://aipodcast.jasonlin.tech/e/pincus-scottdcl-2026/) — Mark Pincus, Scott D. Clary - Success Story Podcast, 2026-12-10
+- [Inside Lovable: Engineering the $13B Vibe Coding Machine](https://aipodcast.jasonlin.tech/e/fabianhedin-latentsp-2026/) — Fabian Hedin, Latent Space, 2026-12-10
 - [The Singularity Is Here: Elon Musk on Superintelligence, AI Safety, and Humanoid Robots](https://aipodcast.jasonlin.tech/e/elon-timpools-2026/) — Elon Musk, Tim Pool Show, 2026-12-07
 - [Inside Ode: Anthropic's $1.5B AI Services Bet](https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/) — Eddie Siegel, Latent Space, 2026-12-04
 - [Why Bots Are Hot: Inside Grok Bot 1.0 and the Rise of Digital Coworkers](https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/) — Lauren Tan, Latent Space, 2026-12-04
@@ -418,12 +427,6 @@
 - [Satya Nadella on AI, Cyber Risk, and the New Algorithm](https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/) — Satya Nadella, New York Times Podcasts, 2026-11-24
 - [Geoffrey Hinton on AI's Most Productive Hour, Its Dangers, and Potential Solutions](https://aipodcast.jasonlin.tech/e/hinton-sineadbo-2026/) — Geoffrey Hinton, Sinead Bovell, 2026-11-24
 - [Sam Altman and Greg Brockman on the Next Next Thing](https://aipodcast.jasonlin.tech/e/brockman-newyorkt-2026/) — Greg Brockman, New York Times Podcasts, 2026-11-23
-- [Why "Everyone Becoming a Builder" Isn't Working](https://aipodcast.jasonlin.tech/e/sherifmansour-lennyspo-2026/) — Sherif Mansour, Lenny’s Podcast, 2026-11-22
-- [Perplexity CEO Aravind Srinivas on $1B ARR, Perplexity Computer and the Road to IPO](https://aipodcast.jasonlin.tech/e/aravind-iconnect-2026/) — Aravind Srinivas, iConnections, 2026-11-21
-- [Grok Bot Q&A with Lauren Tan](https://aipodcast.jasonlin.tech/e/laurentan-mattpalm-2026/) — Lauren Tan, Matt Palmer, 2026-11-20
-- [Replit's Amjad Masad on Building the Browser IDE and the Future of Programming](https://aipodcast.jasonlin.tech/e/amjadmasad-wearedev-2026/) — Amjad Masad, WeAreDevelopers, 2026-11-20
-- [Why AI Has DHH Working 16-Hour Days](https://aipodcast.jasonlin.tech/e/dhh-thea16zp-2026/) — DHH, The a16z Podcast, 2026-11-20
-- [Scaling Linear's GTM to $100M+ ARR: Cristina Cordova, COO](https://aipodcast.jasonlin.tech/e/cristinacordova-latentsp-2026/) — Cristina Cordova, Latent Space, 2026-11-19
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

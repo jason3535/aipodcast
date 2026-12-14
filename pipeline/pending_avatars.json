@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "pid": "fabianhedin",
+  "en": "Fabian Hedin",
+  "zh": "法比安·赫丁",
+  "tiEn": "Cofounder & CTO, Lovable",
+  "from": "Latent Space",
+  "added": "2026-12-14"
+ },
+ {
+  "pid": "jeffpatton",
+  "en": "Jeff Patton",
+  "zh": "杰夫·帕顿",
+  "tiEn": "Product Coach and Author, User Story Mapping",
+  "from": "Lenny’s Podcast",
+  "added": "2026-12-14",
+  "auto": true
+ },
+ {
+  "pid": "jessyhuang",
+  "en": "Jessy Huang",
+  "zh": "杰西·黄",
+  "tiEn": "Founder and Writer, Goodhart",
+  "from": "Latent Space",
+  "added": "2026-12-14",
+  "auto": true
+ }
+]

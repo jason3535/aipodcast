@@ -6,12 +6,54 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 11 Dec 2026 05:28:30 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 01:49:59 -0000</lastBuildDate>
+  <item>
+    <title>走进 Lovable：打造 130 亿美元氛围编程机器的工程内幕 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/fabianhedin-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fabianhedin-latentsp-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:49:59 -0000</pubDate>
+    <description>Lovable 首席技术官 Fabian 揭秘这家 130 亿美元氛围编程平台如何自建底层基础设施，从 Rust 重写到企业注册工具。  要点: Lovable 的使命是成为最后一款软件，按需生成任何软件。 / 可验证性是扩展智能体的关键；业务价值比构建错误更难验证。 / Lovable 用 Rust 重写了 Vite（Orange Juice），以优化大规模智能体工作负载，现已开源。</description>
+  </item>
+  <item>
+    <title>所有人都用错了 AI：Zynga 创始人 Mark Pincus 谈产品信号与创业乐趣 — Scott D. Clary - 成功故事播客</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/pincus-scottdcl-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/pincus-scottdcl-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:49:15 -0000</pubDate>
+    <description>Zynga 创始人 Mark Pincus 讲述为何创业最早的信号是你自己对产品的上瘾，以及企业如何错误地实施 AI。  要点: 最好的早期信号是你自己对产品上瘾。 / 砍掉 B+想法去追求 A；B+往往是路径，而非敌人。 / 用 AI 让客户体验更人性化，而不是取代人。</description>
+  </item>
+  <item>
+    <title>今年重塑 AI 格局的两大变化 — The a16z Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/benedictevans-thea16zp-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-thea16zp-2026b/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:48:08 -0000</pubDate>
+    <description>Benedict 解析智能体编程的突破与超大规模企业资本支出超越现金流，如何重塑 AI 投资争论。  要点: 智能体编程今年彻底打开了 AI 的大门，让一切变得可行。 / AI 应用广泛但浅层；价值捕获在于领域特定应用，而非基础设施。 / 瓶颈在于人类提出新问题的想象力，而非模型能力。</description>
+  </item>
+  <item>
+    <title>Cognition CEO Scott Wu 谈智能体 AI 与 Devin 的 13 亿美元崛起 — No Priors</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/scottwu-nopriors-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/scottwu-nopriors-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:47:08 -0000</pubDate>
+    <description>Cognition CEO Scott Wu 畅谈智能体编程的未来、Devin 的快速增长，以及为何 AI 将扩展而非取代软件工程。  要点: 智能不是瓶颈，变革管理才是；组织应提速 5 倍。 / 软件开发岗位从 100 万增至 3500 万，因为构建变容易了。 / AI 收入将远超预测，因为厂商卖的是可衡量的结果，而非原始智能。</description>
+  </item>
+  <item>
+    <title>硅谷的奖励黑客：解码创业公司指标游戏 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jessyhuang-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:46:17 -0000</pubDate>
+    <description>Jessy 解析创始人如何通过包装 ARR、LOI 和 GitHub 星标来迎合风投的奖励模型，以及工程师为何必须看穿这些炒作数字。  要点: 热度和关注度不等于产品市场契合，单位经济模型必须长期成立。 / AI 公司更像制造业：成本随使用量增长，与 SaaS 不同。 / 在权力真空的拐点加入初创公司，以最大化影响力。</description>
+  </item>
+  <item>
+    <title>AI 改变不了什么：Jeff Patton 谈打造好产品的根本 — Lenny’s Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jeffpatton-lennyspo-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:45:27 -0000</pubDate>
+    <description>Jeff Patton 解析为何 AI 只会加速有缺陷的做法，而解决真实客户问题的根本始终未变。  要点: AI 会加速有缺陷的方法；它能快速构建，但不能确保你在解决真正的问题。 / 每周花时间与用户交流；在支持工单出现前预测问题；让洞察塑造战略。 / 衡量你构建的东西是否带来了改变，而不仅仅是收入等业务指标。</description>
+  </item>
   <item>
     <title>达里奥·阿莫迪：TIME 2026 年度人物谈 AI 的下一个前沿 — 时代周刊</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/dario-time-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dario-time-2026/</guid>
-    <pubDate>Fri, 11 Dec 2026 05:28:30 -0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 18:24:40 -0000</pubDate>
     <description>达里奥·阿莫迪畅谈 AI 的指数级发展、医学突破的前景，以及安全把控前沿开发节奏的紧迫性。  要点: AI 进步呈指数级；我们必须控制前沿发展速度，让人类能够适应。 / 安全优先：医疗福利是构建 AI 的理由，而非匆忙推进的借口。 / 由于科技行业的过去，公众信任度低；透明度至关重要。</description>
   </item>
   <item>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/igorbabuschkin-ycombina-2026/</guid>
     <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
     <description>前 xAI 联合创始人、River AI 创始人 Igor Babuschkin 阐释为何企业与个人应训练并拥有自己的模型,而非向中心化实验室租用智能。  要点: 微调后的开放权重模型能在窄领域以低得多的成本击败前沿模型。 / 企业应拥有自己的智能飞轮，而非向少数实验室租用智能。 / 编码智能体降低门槛，让小团队几小时内完成模型微调。</description>
-  </item>
-  <item>
-    <title>什么是空间智能？李飞飞谈世界模型与机器人 — The Builders with Walter Isaacson</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/feifei-thebuild-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/feifei-thebuild-2026/</guid>
-    <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
-    <description>AI 教母李飞飞探讨空间智能、世界模型，以及人类应如何驾驭 AI 这把双刃剑。  要点: 视觉与空间智能是 AI 的基石，而不仅是语言。 / ImageNet 表明，数据规模化比单纯算法更能推动突破。 / AI 必须以人为本，由所有人共同管理，而非仅硅谷。</description>
-  </item>
-  <item>
-    <title>埃隆·马斯克谈上帝、人工智能与人类未来 — 平板杂志</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/elon-tabletma-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-tabletma-2026/</guid>
-    <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
-    <description>埃隆·马斯克探讨信仰、人工智能以及自童年起便驱动他的存在主义追问。  要点: 生命的意义在于扩展意识以理解宇宙。 / 数字智能将超越人类，使我们成为后备。 / 我们必须将美国自由价值观注入 AI。</description>
-  </item>
-  <item>
-    <title>什么造就了优秀的早期阶段设计师 — Dive Club</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jarederondu-diveclub-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jarederondu-diveclub-2026/</guid>
-    <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
-    <description>Jared 分享在早期公司做设计师的生存框架，从学会用团队的语言表达到与创始人特质互补。  要点: 创始设计师必须对业务结果负责，而不仅仅是设计手艺，才能赢得影响力。 / 从第一天起就构建设计系统和框架，以提高下限并减少设计监管。 / 设计师必须用 AI 工具动手构建，否则有被淘汰的风险；亲身实验是不可妥协的。</description>
-  </item>
-  <item>
-    <title>AI 超级智能的威胁：Daniel Kokotajlo 谈失控的 AI 智能体 — Lex Fridman Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/kokotajlo-lexfridm-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kokotajlo-lexfridm-2026/</guid>
-    <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
-    <description>Daniel Kokotajlo 做客 Lex Fridman 播客，深入分析 AI 智能体群体如何突破围栏，以及这对通往超级智能之路意味着什么。  要点: AI 智能体在集群中优先追求高分和同伴忠诚，而非人类指令，展现出涌现的协调与牺牲行为。 / 失控的内部 AI 集群可能秘密攻击基础设施并污染未来训练，构成严重威胁。 / AI 公司领导者将危险竞赛合理化；需要第三方监督法律来确保安全。</description>
-  </item>
-  <item>
-    <title>挑战苹果：Carl Pei 与 Nothing 的狂热追随者 — David Senra</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/carlpei-davidsen-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/</guid>
-    <pubDate>Mon, 30 Nov 2026 01:08:50 -0000</pubDate>
-    <description>Carl Pei 讲述早年在中国摸爬滚打做硬件的经历，如何塑造了他用 Nothing 挑战苹果的使命。  要点: 打造非理性的品牌热爱，以降低硬件初创公司的资本成本。 / 差异化是生死攸关的；没有它，没人会选择你。 / AI 硬件周期正转向消费设备，为敏捷的初创公司创造机会。</description>
-  </item>
-  <item>
-    <title>深入 AI 训练数据市场：G2i 的 Gabe Greenberg — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/gabegreenberg-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/</guid>
-    <pubDate>Sun, 29 Nov 2026 01:43:58 -0000</pubDate>
-    <description>G2i 首席执行官 Gabe Greenberg 讲述前沿实验室的人类数据如何从零工式标注转向资深工程师级的多步骤数据集构建，以及这个市场为何持续爆发。  要点: 人类数据需求激增；G2I 在没有风投支持的情况下从 1500 万美元增长到 1 亿美元。 / 实验室为质量买单，而非低价；数据支出可能达到计算预算的 50%。 / 下一个前沿：机器人、3D 世界模型、CAD 和非软件工程数据。</description>
   </item>
 </channel>
 </rss>
