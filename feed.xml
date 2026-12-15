@@ -6,48 +6,55 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 14 Dec 2026 01:49:59 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 02:04:18 -0000</lastBuildDate>
   <item>
-    <title>走进 Lovable：打造 130 亿美元氛围编程机器的工程内幕 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/fabianhedin-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fabianhedin-latentsp-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:49:59 -0000</pubDate>
-    <description>Lovable 首席技术官 Fabian 揭秘这家 130 亿美元氛围编程平台如何自建底层基础设施，从 Rust 重写到企业注册工具。  要点: Lovable 的使命是成为最后一款软件，按需生成任何软件。 / 可验证性是扩展智能体的关键；业务价值比构建错误更难验证。 / Lovable 用 Rust 重写了 Vite（Orange Juice），以优化大规模智能体工作负载，现已开源。</description>
-  </item>
-  <item>
-    <title>所有人都用错了 AI：Zynga 创始人 Mark Pincus 谈产品信号与创业乐趣 — Scott D. Clary - 成功故事播客</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/pincus-scottdcl-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/pincus-scottdcl-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:49:15 -0000</pubDate>
-    <description>Zynga 创始人 Mark Pincus 讲述为何创业最早的信号是你自己对产品的上瘾，以及企业如何错误地实施 AI。  要点: 最好的早期信号是你自己对产品上瘾。 / 砍掉 B+想法去追求 A；B+往往是路径，而非敌人。 / 用 AI 让客户体验更人性化，而不是取代人。</description>
-  </item>
-  <item>
-    <title>今年重塑 AI 格局的两大变化 — The a16z Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/benedictevans-thea16zp-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-thea16zp-2026b/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:48:08 -0000</pubDate>
-    <description>Benedict 解析智能体编程的突破与超大规模企业资本支出超越现金流，如何重塑 AI 投资争论。  要点: 智能体编程今年彻底打开了 AI 的大门，让一切变得可行。 / AI 应用广泛但浅层；价值捕获在于领域特定应用，而非基础设施。 / 瓶颈在于人类提出新问题的想象力，而非模型能力。</description>
-  </item>
-  <item>
-    <title>Cognition CEO Scott Wu 谈智能体 AI 与 Devin 的 13 亿美元崛起 — No Priors</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/scottwu-nopriors-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/scottwu-nopriors-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:47:08 -0000</pubDate>
-    <description>Cognition CEO Scott Wu 畅谈智能体编程的未来、Devin 的快速增长，以及为何 AI 将扩展而非取代软件工程。  要点: 智能不是瓶颈，变革管理才是；组织应提速 5 倍。 / 软件开发岗位从 100 万增至 3500 万，因为构建变容易了。 / AI 收入将远超预测，因为厂商卖的是可衡量的结果，而非原始智能。</description>
-  </item>
-  <item>
-    <title>硅谷的奖励黑客：解码创业公司指标游戏 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jessyhuang-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:46:17 -0000</pubDate>
-    <description>Jessy 解析创始人如何通过包装 ARR、LOI 和 GitHub 星标来迎合风投的奖励模型，以及工程师为何必须看穿这些炒作数字。  要点: 热度和关注度不等于产品市场契合，单位经济模型必须长期成立。 / AI 公司更像制造业：成本随使用量增长，与 SaaS 不同。 / 在权力真空的拐点加入初创公司，以最大化影响力。</description>
+    <title>Meta 的 Muse 能取代 iPhone 吗？Alan Dye 与 Boz 谈 Meta 硬件未来 — Power On</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/bosworth-poweron-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/bosworth-poweron-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 02:04:18 -0000</pubDate>
+    <description>Meta 首席技术官 Andrew Bosworth 与首席设计官 Alan Dye 做客 Mark Gurman 节目，探讨 Muse 能否取代 iPhone、Meta 的硬件布局，以及公司与苹果关系的回暖。  要点: Muse 是 Meta 的智能体平台，硬件只是围绕它的形态。 / Meta 十个月造出新品，押注智能体取代以应用为中心的操作系统。 / 隐私与功能并不对立，加密与可信执行可兼得。</description>
   </item>
   <item>
     <title>AI 改变不了什么：Jeff Patton 谈打造好产品的根本 — Lenny’s Podcast</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/jeffpatton-lennyspo-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:45:27 -0000</pubDate>
+    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
     <description>Jeff Patton 解析为何 AI 只会加速有缺陷的做法，而解决真实客户问题的根本始终未变。  要点: AI 会加速有缺陷的方法；它能快速构建，但不能确保你在解决真正的问题。 / 每周花时间与用户交流；在支持工单出现前预测问题；让洞察塑造战略。 / 衡量你构建的东西是否带来了改变，而不仅仅是收入等业务指标。</description>
+  </item>
+  <item>
+    <title>硅谷的奖励黑客：解码创业公司指标游戏 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jessyhuang-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
+    <description>Jessy 解析创始人如何通过包装 ARR、LOI 和 GitHub 星标来迎合风投的奖励模型，以及工程师为何必须看穿这些炒作数字。  要点: 热度和关注度不等于产品市场契合，单位经济模型必须长期成立。 / AI 公司更像制造业：成本随使用量增长，与 SaaS 不同。 / 在权力真空的拐点加入初创公司，以最大化影响力。</description>
+  </item>
+  <item>
+    <title>Cognition CEO Scott Wu 谈智能体 AI 与 Devin 的 13 亿美元崛起 — No Priors</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/scottwu-nopriors-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/scottwu-nopriors-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
+    <description>Cognition CEO Scott Wu 畅谈智能体编程的未来、Devin 的快速增长，以及为何 AI 将扩展而非取代软件工程。  要点: 智能不是瓶颈，变革管理才是；组织应提速 5 倍。 / 软件开发岗位从 100 万增至 3500 万，因为构建变容易了。 / AI 收入将远超预测，因为厂商卖的是可衡量的结果，而非原始智能。</description>
+  </item>
+  <item>
+    <title>今年重塑 AI 格局的两大变化 — The a16z Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/benedictevans-thea16zp-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-thea16zp-2026b/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
+    <description>Benedict 解析智能体编程的突破与超大规模企业资本支出超越现金流，如何重塑 AI 投资争论。  要点: 智能体编程今年彻底打开了 AI 的大门，让一切变得可行。 / AI 应用广泛但浅层；价值捕获在于领域特定应用，而非基础设施。 / 瓶颈在于人类提出新问题的想象力，而非模型能力。</description>
+  </item>
+  <item>
+    <title>所有人都用错了 AI：Zynga 创始人 Mark Pincus 谈产品信号与创业乐趣 — Scott D. Clary - 成功故事播客</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/pincus-scottdcl-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/pincus-scottdcl-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
+    <description>Zynga 创始人 Mark Pincus 讲述为何创业最早的信号是你自己对产品的上瘾，以及企业如何错误地实施 AI。  要点: 最好的早期信号是你自己对产品上瘾。 / 砍掉 B+想法去追求 A；B+往往是路径，而非敌人。 / 用 AI 让客户体验更人性化，而不是取代人。</description>
+  </item>
+  <item>
+    <title>走进 Lovable：打造 130 亿美元氛围编程机器的工程内幕 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/fabianhedin-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fabianhedin-latentsp-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
+    <description>Lovable 首席技术官 Fabian 揭秘这家 130 亿美元氛围编程平台如何自建底层基础设施，从 Rust 重写到企业注册工具。  要点: Lovable 的使命是成为最后一款软件，按需生成任何软件。 / 可验证性是扩展智能体的关键；业务价值比构建错误更难验证。 / Lovable 用 Rust 重写了 Vite（Orange Juice），以优化大规模智能体工作负载，现已开源。</description>
   </item>
   <item>
     <title>达里奥·阿莫迪：TIME 2026 年度人物谈 AI 的下一个前沿 — 时代周刊</title>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/</guid>
     <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
     <description>Dylan Patel 解析为何传统数据中心法则在 AI 时代已不再适用。  要点: AI 不是泡沫，它将像过去的通用技术一样大幅提升经济丰裕度。 / 随着 AI 编程简化其他芯片的编程，英伟达的 CUDA 护城河正在被侵蚀。 / 数据中心运营商必须向上和向下延伸堆栈，从土地到令牌。</description>
-  </item>
-  <item>
-    <title>他参与打造了 Grok,如今却押注对抗大模型实验室 — Y Combinator</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/igorbabuschkin-ycombina-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/igorbabuschkin-ycombina-2026/</guid>
-    <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
-    <description>前 xAI 联合创始人、River AI 创始人 Igor Babuschkin 阐释为何企业与个人应训练并拥有自己的模型,而非向中心化实验室租用智能。  要点: 微调后的开放权重模型能在窄领域以低得多的成本击败前沿模型。 / 企业应拥有自己的智能飞轮，而非向少数实验室租用智能。 / 编码智能体降低门槛，让小团队几小时内完成模型微调。</description>
   </item>
 </channel>
 </rss>

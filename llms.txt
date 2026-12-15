@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 378 位人物 / 929 期访谈
+规模: 378 位人物 / 930 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -37,6 +37,7 @@
 - [Arthur Mensch / 阿瑟·门施](https://aipodcast.jasonlin.tech/pp/mensch/): Co-founder & CEO, Mistral AI — 7 期
 - [Benedict Evans / 本尼迪克特·埃文斯](https://aipodcast.jasonlin.tech/pp/benedictevans/): Independent technology analyst; former partner at Andreessen Horowitz (a16z) — 6 期
 - [Mark Pincus / 马克·平卡斯](https://aipodcast.jasonlin.tech/pp/pincus/): Founder, Zynga — 6 期
+- [Andrew Bosworth / 安德鲁·博斯沃思](https://aipodcast.jasonlin.tech/pp/bosworth/): CTO, Meta Platforms; Head of Reality Labs — 6 期
 - [Carl Pei / 裴宇](https://aipodcast.jasonlin.tech/pp/carlpei/): Founder & CEO, Nothing; co-founder of OnePlus — 6 期
 - [Satya Nadella / 萨提亚·纳德拉](https://aipodcast.jasonlin.tech/pp/satya/): Chairman & CEO, Microsoft — 6 期
 - [Jeff Dean / 杰夫·迪恩](https://aipodcast.jasonlin.tech/pp/jeffdean/): Chief Scientist, Google — 6 期
@@ -49,7 +50,6 @@
 - [Jerry Tworek / 杰里·特沃雷克](https://aipodcast.jasonlin.tech/pp/tworek/): Co-founder & CEO, Core Automation — 5 期
 - [Marc Andreessen / 马克·安德森](https://aipodcast.jasonlin.tech/pp/andreessen/): Co-founder & General Partner, Andreessen Horowitz (a16z) — 5 期
 - [Joon Sung Park / 朴俊成](https://aipodcast.jasonlin.tech/pp/joonpark/): Co-founder, Simile; creator of Generative Agents (Stanford) — 5 期
-- [Andrew Bosworth / 安德鲁·博斯沃思](https://aipodcast.jasonlin.tech/pp/bosworth/): CTO, Meta Platforms; Head of Reality Labs — 5 期
 - [Ilya Sutskever / 伊利亚·苏茨克维尔](https://aipodcast.jasonlin.tech/pp/ilya/): Co-founder, Safe Superintelligence — 5 期
 - [Sholto Douglas / 肖尔托·道格拉斯](https://aipodcast.jasonlin.tech/pp/sholto/): Researcher, Anthropic — 5 期
 - [Scott Wu / 吴一](https://aipodcast.jasonlin.tech/pp/scottwu/): Co-founder & CEO, Cognition — 4 期
@@ -399,6 +399,7 @@
 - [Why Bots Are Hot: Inside Grok Bot 1.0 and the Rise of Digital Coworkers](https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/) — Lauren Tan, Latent Space, 2026-12-04
 - [Why LLMs May Master the Scientific Method Before Biology](https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/) — Sri Kosuri, Latent Space, 2026-12-03
 - [Tesla 2026 Annual Shareholder Meeting: Amazing Abundance, Optimus, Cybercab, and FSD](https://aipodcast.jasonlin.tech/e/elon-teslaann-2026/) — Elon Musk, Tesla Annual Shareholder Meeting, 2026-12-03
+- [Can Meta's Muse Replace the iPhone? Alan Dye and Boz on Meta's Hardware Future](https://aipodcast.jasonlin.tech/e/bosworth-poweron-2026/) — Andrew Bosworth, Power On, 2026-12-03
 - [Why the Old Data Center Playbook Has to Change](https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/) — Dylan Patel, The QTS Experience Podcast, 2026-12-02
 - [He Helped Build Grok, Now He's Betting Against the Labs](https://aipodcast.jasonlin.tech/e/igorbabuschkin-ycombina-2026/) — Igor Babuschkin, Y Combinator, 2026-12-02
 - [What Is Spatial Intelligence? Fei-Fei Li on World Models and Robotics](https://aipodcast.jasonlin.tech/e/feifei-thebuild-2026/) — Fei-Fei Li, The Builders with Walter Isaacson, 2026-12-01
@@ -426,7 +427,6 @@
 - [AI Whistleblower: No One Is Ready For What's Coming](https://aipodcast.jasonlin.tech/e/kokotajlo-theroman-2026/) — Daniel Kokotajlo, The Roman Forum with Roman Yampolskiy, 2026-11-24
 - [Satya Nadella on AI, Cyber Risk, and the New Algorithm](https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/) — Satya Nadella, New York Times Podcasts, 2026-11-24
 - [Geoffrey Hinton on AI's Most Productive Hour, Its Dangers, and Potential Solutions](https://aipodcast.jasonlin.tech/e/hinton-sineadbo-2026/) — Geoffrey Hinton, Sinead Bovell, 2026-11-24
-- [Sam Altman and Greg Brockman on the Next Next Thing](https://aipodcast.jasonlin.tech/e/brockman-newyorkt-2026/) — Greg Brockman, New York Times Podcasts, 2026-11-23
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

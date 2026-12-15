@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aipodcast.jasonlin.tech/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/jeffpatton/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/jessyhuang/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/scottwu/</loc><lastmod>2026-12-14</lastmod></url>
@@ -12,6 +12,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/eddiesiegel/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/laurentan/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/srikosuri/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/bosworth/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/dylanpatel/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/igorbabuschkin/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/feifei/</loc><lastmod>2026-12-03</lastmod></url>
@@ -245,7 +246,6 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/akshatbubna/</loc><lastmod>2026-07-19</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/meaghanchoi/</loc><lastmod>2026-07-15</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/wiltschko/</loc><lastmod>2026-07-12</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/bosworth/</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/lamismukta/</loc><lastmod>2026-07-20</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/kellerrinaudocliffto/</loc><lastmod>2026-08-09</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/ilya/</loc><lastmod>2026-10-24</lastmod></url>
@@ -391,6 +391,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/elon-teslaann-2026/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/bosworth-poweron-2026/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/igorbabuschkin-ycombina-2026/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/feifei-thebuild-2026/</loc><lastmod>2026-12-03</lastmod></url>
