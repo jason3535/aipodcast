@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 378 位人物 / 930 期访谈
+规模: 378 位人物 / 931 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -96,6 +96,7 @@
 - [Yejin Choi / 崔艺珍](https://aipodcast.jasonlin.tech/pp/yejin/): Professor, Stanford (prev. NVIDIA, AI2); commonsense reasoning — 3 期
 - [Noam Shazeer / 诺姆·沙泽尔](https://aipodcast.jasonlin.tech/pp/shazeer/): Co-lead, Google Gemini — 3 期
 - [Jan Leike / 扬·莱克](https://aipodcast.jasonlin.tech/pp/leike/): Alignment Lead, Anthropic — 3 期
+- [John Ternus / 约翰·特努斯](https://aipodcast.jasonlin.tech/pp/johnternus/): CEO, Apple — 2 期
 - [Igor Babuschkin / 伊戈尔·巴布什金](https://aipodcast.jasonlin.tech/pp/igorbabuschkin/): Co-founder, River AI; former Co-founder, xAI — 2 期
 - [Paul Copplestone / 保罗·科普尔斯通](https://aipodcast.jasonlin.tech/pp/paulcopplestone/): Co-founder & CEO, Supabase — 2 期
 - [Simon Willison / 西蒙·威利森](https://aipodcast.jasonlin.tech/pp/simonwillison/): Independent software developer and AI blogger (simonwillison.net); creator of Datasette and the LLM CLI — 2 期
@@ -194,7 +195,6 @@
 - [Zach Lloyd / 扎克·劳埃德](https://aipodcast.jasonlin.tech/pp/zachlloyd/): Founder and CEO, Warp — 1 期
 - [Jacob Lauritzen / 雅各布·劳里岑](https://aipodcast.jasonlin.tech/pp/jacoblauritzen/): CTO, Legora — 1 期
 - [Danila Shtan / 丹尼拉·什坦](https://aipodcast.jasonlin.tech/pp/danilashtan/): CTO, Nebius — 1 期
-- [John Ternus / 约翰·特努斯](https://aipodcast.jasonlin.tech/pp/johnternus/): CEO, Apple — 1 期
 - [Hector Serrano / 赫克托·塞拉诺](https://aipodcast.jasonlin.tech/pp/hectorserrano/): Head of Content, Wispr Flow — 1 期
 - [Aman Singh / 阿曼·辛格](https://aipodcast.jasonlin.tech/pp/amansingh/): Head of AI, Arca — 1 期
 - [Joseph Kim / 约瑟夫·金](https://aipodcast.jasonlin.tech/pp/josephkim/): Head of Financial Services, OpenAI — 1 期
@@ -389,6 +389,7 @@
 ## 最新访谈 Latest episodes
 - [What AI Is Not Changing: Jeff Patton on the Fundamentals of Great Products](https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/) — Jeff Patton, Lenny’s Podcast, 2026-12-13
 - [Silicon Valley Is Reward Hacking: Decoding Startup Metrics](https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/) — Jessy Huang, Latent Space, 2026-12-13
+- [Apple CEO John Ternus on AI Strategy: Not Passive, Just Product-First](https://aipodcast.jasonlin.tech/e/johnternus-omrpodca-2026/) — John Ternus, OMR Podcast, 2026-12-13
 - [Cognition CEO Scott Wu on Agentic AI and Devin's $1.3B Rise](https://aipodcast.jasonlin.tech/e/scottwu-nopriors-2026/) — Scott Wu, No Priors, 2026-12-12
 - [The Two Shifts Reshaping AI This Year](https://aipodcast.jasonlin.tech/e/benedictevans-thea16zp-2026b/) — Benedict Evans, The a16z Podcast, 2026-12-11
 - [Dario Amodei: TIME's 2026 Person of the Year on AI's Next Frontier](https://aipodcast.jasonlin.tech/e/dario-time-2026/) — Dario Amodei, TIME, 2026-12-10
@@ -426,7 +427,6 @@
 - [OpenAI's Noam Brown: From Poker and Game Theory to General Reasoning](https://aipodcast.jasonlin.tech/e/noambrown-training-2026/) — Noam Brown, Training Data, 2026-11-24
 - [AI Whistleblower: No One Is Ready For What's Coming](https://aipodcast.jasonlin.tech/e/kokotajlo-theroman-2026/) — Daniel Kokotajlo, The Roman Forum with Roman Yampolskiy, 2026-11-24
 - [Satya Nadella on AI, Cyber Risk, and the New Algorithm](https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/) — Satya Nadella, New York Times Podcasts, 2026-11-24
-- [Geoffrey Hinton on AI's Most Productive Hour, Its Dangers, and Potential Solutions](https://aipodcast.jasonlin.tech/e/hinton-sineadbo-2026/) — Geoffrey Hinton, Sinead Bovell, 2026-11-24
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

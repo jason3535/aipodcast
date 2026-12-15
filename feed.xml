@@ -6,12 +6,19 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 15 Dec 2026 02:04:18 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 09:55:11 -0000</lastBuildDate>
+  <item>
+    <title>苹果 CEO 特努斯谈 AI 战略：并非被动，而是产品优先 — OMR 播客</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/johnternus-omrpodca-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/johnternus-omrpodca-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:55:11 -0000</pubDate>
+    <description>特努斯在柏林接受 OMR 专访，回应苹果 AI 是否被动的质疑，谈日常使用 Siri AI，以及公司最大的内部风险。  要点: 苹果在 AI 上并不被动，它优先做产品整合，而非技术竞赛。 / 小创意对用户体验的变革力，不亚于大创意。 / 苹果最大的威胁，是失去对用户和最佳产品的专注。</description>
+  </item>
   <item>
     <title>Meta 的 Muse 能取代 iPhone 吗？Alan Dye 与 Boz 谈 Meta 硬件未来 — Power On</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/bosworth-poweron-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/bosworth-poweron-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 02:04:18 -0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 02:32:53 -0000</pubDate>
     <description>Meta 首席技术官 Andrew Bosworth 与首席设计官 Alan Dye 做客 Mark Gurman 节目，探讨 Muse 能否取代 iPhone、Meta 的硬件布局，以及公司与苹果关系的回暖。  要点: Muse 是 Meta 的智能体平台，硬件只是围绕它的形态。 / Meta 十个月造出新品，押注智能体取代以应用为中心的操作系统。 / 隐私与功能并不对立，加密与可信执行可兼得。</description>
   </item>
   <item>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carinahong-stanford-2026/</guid>
     <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
     <description>Axiom 首席执行官 Carina Hong 讲述离开斯坦福创办 AI 数学家公司的历程，以及形式化史上最长数学证明的突破。  要点: 形式化数学推理为可信的 AI 生成代码提供了验证层。 / 设定年度目标而非季度目标，以跟上 AI 的快速演进。 / 人才密度定义了 Neolab；人员管理是 CEO 的核心工作。</description>
-  </item>
-  <item>
-    <title>为何旧的数据中心法则必须改变 — The QTS Experience Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/dylanpatel-theqtsex-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/</guid>
-    <pubDate>Thu, 03 Dec 2026 02:02:02 -0000</pubDate>
-    <description>Dylan Patel 解析为何传统数据中心法则在 AI 时代已不再适用。  要点: AI 不是泡沫，它将像过去的通用技术一样大幅提升经济丰裕度。 / 随着 AI 编程简化其他芯片的编程，英伟达的 CUDA 护城河正在被侵蚀。 / 数据中心运营商必须向上和向下延伸堆栈，从土地到令牌。</description>
   </item>
 </channel>
 </rss>
