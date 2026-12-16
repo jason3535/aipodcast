@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 378 位人物 / 931 期访谈
+规模: 379 位人物 / 932 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -164,6 +164,7 @@
 - [Nad Chishtie / 纳德·奇什蒂](https://aipodcast.jasonlin.tech/pp/nadchishtie/): Founding Designer & Head of Design, Lovable — 2 期
 - [Michael Truell / 迈克尔·特鲁埃尔](https://aipodcast.jasonlin.tech/pp/truell/): Co-founder & CEO, Cursor — 2 期
 - [Pieter Abbeel / 彼得·阿贝尔](https://aipodcast.jasonlin.tech/pp/abbeel/): Professor, UC Berkeley — 2 期
+- [Jack Clark / 杰克·克拉克](https://aipodcast.jasonlin.tech/pp/jackclark/): Co-founder & Head of Policy, Anthropic — 1 期
 - [Jeff Patton / 杰夫·帕顿](https://aipodcast.jasonlin.tech/pp/jeffpatton/): Product Coach and Author, User Story Mapping — 1 期
 - [Jessy Huang / 杰西·黄](https://aipodcast.jasonlin.tech/pp/jessyhuang/): Founder and Writer, Goodhart — 1 期
 - [Fabian Hedin / 法比安·赫丁](https://aipodcast.jasonlin.tech/pp/fabianhedin/): Cofounder & CTO, Lovable — 1 期
@@ -387,6 +388,7 @@
 - [Albert Gu / 阿尔伯特·顾](https://aipodcast.jasonlin.tech/pp/albertgu/): Assistant Professor, CMU; Co-founder, Cartesia — 1 期
 
 ## 最新访谈 Latest episodes
+- [Get Some Sleep: Anthropic Co-founder Jack Clark on What is Coming Next in AI](https://aipodcast.jasonlin.tech/e/jackclark-skynews-2026/) — Jack Clark, Sky News, 2026-12-15
 - [What AI Is Not Changing: Jeff Patton on the Fundamentals of Great Products](https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/) — Jeff Patton, Lenny’s Podcast, 2026-12-13
 - [Silicon Valley Is Reward Hacking: Decoding Startup Metrics](https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/) — Jessy Huang, Latent Space, 2026-12-13
 - [Apple CEO John Ternus on AI Strategy: Not Passive, Just Product-First](https://aipodcast.jasonlin.tech/e/johnternus-omrpodca-2026/) — John Ternus, OMR Podcast, 2026-12-13
@@ -426,7 +428,6 @@
 - [The Strongest Objections to Recursive Self-Improvement](https://aipodcast.jasonlin.tech/e/christiano-dwarkesh-2026b/) — Paul Christiano, Dwarkesh Podcast, 2026-11-24
 - [OpenAI's Noam Brown: From Poker and Game Theory to General Reasoning](https://aipodcast.jasonlin.tech/e/noambrown-training-2026/) — Noam Brown, Training Data, 2026-11-24
 - [AI Whistleblower: No One Is Ready For What's Coming](https://aipodcast.jasonlin.tech/e/kokotajlo-theroman-2026/) — Daniel Kokotajlo, The Roman Forum with Roman Yampolskiy, 2026-11-24
-- [Satya Nadella on AI, Cyber Risk, and the New Algorithm](https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/) — Satya Nadella, New York Times Podcasts, 2026-11-24
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

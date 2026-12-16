@@ -6,12 +6,19 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 15 Dec 2026 09:55:11 -0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 06:12:02 -0000</lastBuildDate>
+  <item>
+    <title>先去睡一觉：Anthropic 联合创始人杰克·克拉克谈 AI 下一步 — 天空新闻</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jackclark-skynews-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackclark-skynews-2026/</guid>
+    <pubDate>Wed, 16 Dec 2026 06:12:02 -0000</pubDate>
+    <description>Anthropic 联合创始人 Jack Clark 表示，AI 即将像改变编程一样改变科学与机器人领域，递归自我改进最早可能在 2027 年成为可能，并强调政府必须介入以确保人类保持对技术的控制。  要点: AI 将推动科学工业化，递归自我改进或于 2027 年前在技术上成为可能。 / 政府必须制定规则并保持掌控，仅靠公司无法定义 AI 的未来。 / 安全与能力必须同步推进，第三方测试和发布前政府评估正成为必要标准。</description>
+  </item>
   <item>
     <title>苹果 CEO 特努斯谈 AI 战略：并非被动，而是产品优先 — OMR 播客</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/johnternus-omrpodca-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/johnternus-omrpodca-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 09:55:11 -0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 10:27:47 -0000</pubDate>
     <description>特努斯在柏林接受 OMR 专访，回应苹果 AI 是否被动的质疑，谈日常使用 Siri AI，以及公司最大的内部风险。  要点: 苹果在 AI 上并不被动，它优先做产品整合，而非技术竞赛。 / 小创意对用户体验的变革力，不亚于大创意。 / 苹果最大的威胁，是失去对用户和最佳产品的专注。</description>
   </item>
   <item>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-lightspe-2026/</guid>
     <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
     <description>Benedict Evans 梳理从个人电脑、移动互联网到 AI 的技术周期规律，并解释为何 AI 的影响力规模至今仍无法确定。  要点: AI 的物理极限未知，因此其发展轨迹无法像过去平台变革那样被建模。 / 聊天机器人是糟糕的界面；GUI 为表达意图提供了必要的脚手架。 / 工作更多是变化而非消失；任务自动化了，但职位名称依然存在。</description>
-  </item>
-  <item>
-    <title>Carina Hong 谈创办 Axiom：面向形式化数学推理的 AI — Stanford eCorner</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/carinahong-stanford-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/carinahong-stanford-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
-    <description>Axiom 首席执行官 Carina Hong 讲述离开斯坦福创办 AI 数学家公司的历程，以及形式化史上最长数学证明的突破。  要点: 形式化数学推理为可信的 AI 生成代码提供了验证层。 / 设定年度目标而非季度目标，以跟上 AI 的快速演进。 / 人才密度定义了 Neolab；人员管理是 CEO 的核心工作。</description>
   </item>
 </channel>
 </rss>
