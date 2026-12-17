@@ -1,0 +1,7 @@
+aipodcast ok
+ai-paper-prototype ok
+/Users/jason/ai-scholar-graph no app.js
+missing /Users/jason/CascadeProjects/aipaper
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'PIL'

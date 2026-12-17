@@ -1,0 +1,23 @@
+TRY_PY python3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from PIL import Image; print("PIL OK", Image.__version__)
+    ^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'PIL'
+TRY_PY /opt/homebrew/bin/python3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from PIL import Image; print("PIL OK", Image.__version__)
+    ^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'PIL'
+TRY_PY /usr/bin/python3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'PIL'
+USING NONE
+-rw-r--r--@ 1 jason  staff  294680 Dec 16 14:10 _agent_tmp/jack_clark_src.jpg
+/Users/jason/CascadeProjects/aipodcast/_agent_tmp/jack_clark_src.jpg
+  pixelWidth: 1200
+  pixelHeight: 1600
+-rw-r--r--@ 1 jason  staff  17103 Dec 16 14:10 assets/people/jackclark.jpg
+/Users/jason/CascadeProjects/aipodcast/_agent_tmp/setup_jackclark2.sh:46: redirection with no command

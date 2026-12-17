@@ -6,12 +6,54 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 16 Dec 2026 06:12:02 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 01:49:36 -0000</lastBuildDate>
+  <item>
+    <title>Harbor 如何成为 AI 智能体评测的事实标准 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/alexshaw-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexshaw-latentsp-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 01:49:36 -0000</pubDate>
+    <description>Manifest 的 Alex Shaw 讲述 Harbor 如何从 Terminal Bench 发展为智能体评测的事实标准，如今每周处理超过 600 万亿 token。  要点: Harbor 已成为智能体评测与强化学习环境的事实标准。 / 评测驱动开发正成为 AI 公司的核心竞争优势。 / 智能体负责自动爬坡迭代，人类负责设定目标与评判质量。</description>
+  </item>
+  <item>
+    <title>谷歌如何跨越创新者窘境：Gemini 新 AI 战略内幕 — Lenny’s Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-lennyspo-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-lennyspo-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 01:48:29 -0000</pubDate>
+    <description>Gemini 后训练负责人 Melvin 讲述谷歌如何重拾快速迭代节奏、以品味优先于能力，并将 Neon 打造成爆款模型。  要点: 后训练迭代速度是竞争优势，快速连续迭代胜过慢节奏。 / 后训练把主观品味转化为客观指标，行为体验常比原始能力更重要。 / 对齐问题可解：用模型自身能力来监控和校准自己。</description>
+  </item>
+  <item>
+    <title>与 Legora CTO Jacob Lauritzen 共谈打造精英级 AI 原生工程团队 — ICONIQ</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jacoblauritzen-iconiq-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jacoblauritzen-iconiq-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 01:47:08 -0000</pubDate>
+    <description>Legora CTO Jacob Lauritzen 分享两次创业经历如何塑造其 AI 原生工程团队建设、创始人招聘与每周迭代模型的实践。  要点: 打造你自己愿意加入的公司；人才密度比流程更重要。 / AI 原生组织应由工程驱动，从技术出发，而非市场导向。 / 假设模型会越来越便宜，让软件自动受益。</description>
+  </item>
+  <item>
+    <title>Alex Cornell：从原型到 Muse 的诞生 — Dive Club</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/alexcornell-diveclub-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexcornell-diveclub-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 01:45:55 -0000</pubDate>
+    <description>Alex Cornell 在 Figma 画布中讲述他如何用 AI 编程工具做出个人原型，并最终演变为 Meta 全新 AI 应用 Muse。  要点: 把智能体当作一个实体而非工具，新能力才会显得直观。 / 对智能体应用来说，单一主聊天线程胜过分支对话。 / 这位设计师已用 Xcode 原生原型取代 Figma 和 Origami。</description>
+  </item>
+  <item>
+    <title>Arthur Mensch：谁将掌控欧洲的人工智能？ — 挪威银行投资管理</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/mensch-norgesba-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-norgesba-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 01:44:49 -0000</pubDate>
+    <description>Mistral 首席执行官 Arthur Mensch 谈打造欧洲前沿 AI 实验室、开放权重模型、主权 AI，以及如何缩小与美国的算力差距。  要点: 开放权重模型让各国按需改造 AI，打破垄断。 / 开源与闭源前沿模型的性能差距仅四到六个月。 / AI 目前对 GDP 的贡献近乎为零，瓶颈拖慢了回报。</description>
+  </item>
+  <item>
+    <title>Patrick 与 John Collison 谈 OpenRouter 与 Stripe 的未来 — Sources Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/collison-sourcesp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/collison-sourcesp-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 01:43:44 -0000</pubDate>
+    <description>Stripe 创始人探讨奇点、递归自我改进，以及为何 AI 的未来仍取决于人类的选择。  要点: 奇点不是宿命而是选择，我们仍对 AI 的未来握有集体能动性。 / OpenRouter 普通用户已平均使用 12 个模型，说明智能必然是多极的。 / 智能体商务将淘汰网页表单与高利润，应围绕体验而非租金来构建。</description>
+  </item>
   <item>
     <title>先去睡一觉：Anthropic 联合创始人杰克·克拉克谈 AI 下一步 — 天空新闻</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/jackclark-skynews-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackclark-skynews-2026/</guid>
-    <pubDate>Wed, 16 Dec 2026 06:12:02 -0000</pubDate>
+    <pubDate>Wed, 16 Dec 2026 06:28:55 -0000</pubDate>
     <description>Anthropic 联合创始人 Jack Clark 表示，AI 即将像改变编程一样改变科学与机器人领域，递归自我改进最早可能在 2027 年成为可能，并强调政府必须介入以确保人类保持对技术的控制。  要点: AI 将推动科学工业化，递归自我改进或于 2027 年前在技术上成为可能。 / 政府必须制定规则并保持掌控，仅靠公司无法定义 AI 的未来。 / 安全与能力必须同步推进，第三方测试和发布前政府评估正成为必要标准。</description>
   </item>
   <item>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jasonyuan-firstofk-2026/</guid>
     <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
     <description>High-Fi 创始人 Jason Yuan 谈表演、编剧，以及为何设计师是构建世界的失意音乐人。  要点: 真相来自不同视角的交叉检验，而非孤立的事实。 / 身份是共同书写的；被他人深刻了解是人生最大的奖赏。 / 社交 AI 需要原则而非规则，并应懂得何时保持沉默。</description>
-  </item>
-  <item>
-    <title>特斯拉 2026 年度股东大会：惊人富足、Optimus、Cybercab 与 FSD — 特斯拉年度股东大会</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/elon-teslaann-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-teslaann-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 02:09:07 -0000</pubDate>
-    <description>特斯拉 2026 年度股东大会在得州超级工厂举行：总法律顾问 Brandon Ehrhart 主持正式投票，董事会主席 Robyn Denholm 回顾年度里程碑并介绍与 SpaceX 相关的特别委员会，随后 Elon Musk 阐述“惊人富足”的未来愿景，并回答股东关于 Cybercab、Optimus、FSD、Roadster 和 Terafab 的提问。  要点: 超级智能加机器人是通往全民高收入、解决国家债务的唯一路径。 / 长期看，Optimus 将占特斯拉营收约 80%，Cybercab 约 15%。 / 规模化制造远比原型开发困难，其难度被严重低估。</description>
-  </item>
-  <item>
-    <title>为何大语言模型可能先掌握科学方法，再理解生物学 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/srikosuri-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
-    <description>Octant 的 Sri Kosuri 认为，大语言模型或许会先精通科学方法，之后才能真正理解生物学的复杂性。  要点: 药物发现失败是因为我们对生物学的模型太差，而不是因为人蠢。 / LLM 可能在真正理解生物学之前就先掌握科学方法。 / 像 OpenADMET 这样的盲测竞赛是衡量安全性预测进展的最佳方式。</description>
-  </item>
-  <item>
-    <title>你的大脑不是内存：人格存在于湿件之中 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/virenjain-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/virenjain-latentsp-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
-    <description>Google Research 的 Viren Jain 解释为何大脑的物理结构而非瞬时电活动编码了我们的本质，以及真正模拟大脑需要什么。  要点: 连接组学旨在绘制神经回路以约束理论，而非直接模拟大脑。 / 果蝇连接组首次让行为追踪到单个细胞和突触成为可能。 / 大脑状态主要编码在物理结构中，而非短暂的脑电活动。</description>
-  </item>
-  <item>
-    <title>编程已被解决：我们接下来该做什么？ — Lenny's Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/simonwillison-lennyspo-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/simonwillison-lennyspo-2026b/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
-    <description>西蒙·威利森谈 AI 智能体如何重塑软件工程、50 倍生产力带来的存在主义焦虑，以及为何能动性仍属于人类。  要点: AI 智能体自动化了构建-测试-迭代循环，让工程工作更具挑战性，而非更轻松。 / 工程师的专业能力被放大，只有敲代码在消退，工作转向判断和管理。 / 递归自我改进已以弱形式发生，智能体为训练模型编写代码。</description>
-  </item>
-  <item>
-    <title>探秘史上最大芯片：Cerebras CEO Andrew Feldman 谈快速 Token、OpenAI 与推理未来 — iConnections</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/feldman-iconnect-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/feldman-iconnect-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
-    <description>Cerebras CEO Andrew Feldman 解析为何前沿模型上的快速 Token 是 AI 中最赚钱的 Token，以及史上最大芯片如何为其提供动力。  要点: 前沿模型上的快速 token 是最赚钱的 token，毛利率最高。 / 采用晶圆级芯片的解耦推理可实现 5 倍吞吐量和 10-30 倍加速。 / 三年内，智能体将从根本上改变企业运营和组织模式。</description>
-  </item>
-  <item>
-    <title>Benedict Evans：为何无人知晓 AI 将变得多庞大 — Lightspeed India and Southeast Asia</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/benedictevans-lightspe-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-lightspe-2026/</guid>
-    <pubDate>Fri, 04 Dec 2026 01:44:54 -0000</pubDate>
-    <description>Benedict Evans 梳理从个人电脑、移动互联网到 AI 的技术周期规律，并解释为何 AI 的影响力规模至今仍无法确定。  要点: AI 的物理极限未知，因此其发展轨迹无法像过去平台变革那样被建模。 / 聊天机器人是糟糕的界面；GUI 为表达意图提供了必要的脚手架。 / 工作更多是变化而非消失；任务自动化了，但职位名称依然存在。</description>
   </item>
 </channel>
 </rss>

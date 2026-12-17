@@ -1,0 +1,5 @@
+split_extra: 抽出 1 集 → data/ep-extra.json (3239KB) | app.js 1026KB
+  ⚠️ 疑似错标[嘉宾在提问] jackclark-skynews-2026 sec13[3] (Open-weight models and safety) Jack: 说清楚一点，我认为每个人都会拥有某种程度的开放可及 AI，包括在你自己的设备上、你自己的电脑上，完全私密，让你想做什么就做什么，不需要和任何
+  ⚠️ 疑似合并/延续 jackclark-skynews-2026 sec13[0-1] 同 spk 前问后续: 这样一个时刻，某些能力一旦通过 API 或开放权重模型普遍可用，就会造成不稳定？
+  → jackclark-skynews-2026 共 2 处疑似,按 diarization-check skill 用中文原文人工复核(独有 tell/嘉宾事实核对),确认才改
+  提示:跑 `node pipeline/build_mcp_data.js` 刷新 MCP 检索索引,然后 git add mcp-data && push

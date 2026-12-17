@@ -1198,5 +1198,70 @@
 "t": "The Irish Unicorn Solving Enterprise AI's Biggest Unsolved Problem | Eoin Hinchy",
 "why": "Eoin Hinchy 不在站内人物名单中，且该访谈虽为英文实质技术访谈，但主嘉宾未匹配名单。",
 "at": "2026-12-14"
+},
+"jqqFdn_EB6E|jacobcoxon": {
+"t": "Daniela Amodei on Jacob Coxon, Jensen Huang, and Where She Differs From Dario",
+"why": "标题与简介显示主讲嘉宾是 Anthropic CEO Daniela Amodei，Jacob Coxon 只是被提及的话题人物，并非本集主要嘉宾。",
+"at": "2026-12-16"
+},
+"su7u4Ign1H8|jacobcoxon": {
+"t": "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)",
+"why": "Jubilee 的「20 People Ask ... Anything」是多人轮流提问的综艺式问答节目，非围绕该人物的深度 AI 访谈；且简介无实质内容，无法",
+"at": "2026-12-16"
+},
+"obu0O05sbfo|mylespalmer": {
+"t": "Watch Palmer Luckey Destroy False Elon Musk Narrative",
+"why": "视频主角是 Palmer Luckey（Oculus/Anduril 创始人），与档案中的 Metalab 设计总监 Myles Palmer 仅姓氏相同，属同",
+"at": "2026-12-16"
+},
+"SW48d7w_1RI|patrickmorgan": {
+"t": "Morgan Fairchild on The Patrick LabyorSheaux with Patrick Lbyorteaux",
+"why": "视频嘉宾是演员 Morgan Fairchild，主持人是 Patrick Labyorteaux，与档案中的 Sublime Security 设计工程师 P",
+"at": "2026-12-16"
+},
+"nskCXMm49i0|patrickmorgan": {
+"t": "\"Ethically GROTESQUE!\" Piers Morgan vs Sam Harris On Israel-Gaza, Joe Rogan, AI ",
+"why": "视频是 Piers Morgan 与 Sam Harris 的访谈，与档案中的设计工程师 Patrick Morgan（Sublime Security）无关，",
+"at": "2026-12-16"
+},
+"lclQ2oOmc5M|mjordan": {
+"t": "Michael B. Jordan on Being Loved Isn't Enough to Make It Work",
+"why": "视频里是演员 Michael B. Jordan（Jay Shetty 播客谈成长与成功），与 UC Berkeley 机器学习教授 Michael I. Jo",
+"at": "2026-12-16"
+},
+"1VSE7szTivg": {
+"t": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
+"why": "主嘉宾 Alan Waxman 不在站内人物名单中，且内容偏资本/基础设施投资讨论，非名单人物主讲的技术访谈。",
+"at": "2026-12-16"
+},
+"-UcrbIE1Mu0": {
+"t": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+"why": "Reid Hoffman 不在站内人物名单中，且该期由 Erik Torenberg 与 Josh Elman 主持，属于多人对谈而非名单人物的主嘉宾访谈。",
+"at": "2026-12-16"
+},
+"6j05Rs-XxrA": {
+"t": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Crean",
+"why": "嘉宾Peter Specht不在站内人物名单中，且内容为VC投资话题访谈，非实质性AI/技术访谈。",
+"at": "2026-12-16"
+},
+"y4x4lp1HgnE|danklein": {
+"t": "Ezra Klein on Bottlenecks and the AI Boom | Odd Lots",
+"why": "视频嘉宾是《纽约时报》专栏作家 Ezra Klein，与档案中的 UC Berkeley NLP 教授 Dan Klein 同名但并非同一人，属于同名误配。",
+"at": "2026-12-17"
+},
+"2PffKnEEY-E|danklein": {
+"t": "The Next China Shock Is Here  | The Ezra Klein Show",
+"why": "视频嘉宾是 Brad Setser（贸易/中国议题），主持人 Ezra Klein 与档案中的 UC Berkeley NLP 教授 Dan Klein 仅姓氏",
+"at": "2026-12-17"
+},
+"O_00ysamInM|mjordan": {
+"t": "Michael Jordan's Coach Says Discipline Isn't Your Problem (But This Is) | Tim Gr",
+"why": "视频中的 Michael Jordan 是篮球运动员（Tim Grover 是其训练师），与站内 UC Berkeley 机器学习教授 Michael I. J",
+"at": "2026-12-17"
+},
+"MDt55IioqXA": {
+"t": "How Self-Improving AI Bends the Cost-Quality Curve",
+"why": "嘉宾 Carlos Guestrin 不在站内人物名单中，虽为实质性 AI 技术访谈但无匹配 pid。",
+"at": "2026-12-17"
 }
 }

@@ -1,0 +1,87 @@
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /Users/jason/CascadeProjects/aipodcast/_agent_tmp/pyvenv/bin/python3.15 -m pip install --upgrade pip
+USING _agent_tmp/pyvenv/bin/python
+gen_og_cards[aipodcast]: 新生成 4 张,已有跳过 1307 张 → /Users/jason/CascadeProjects/aipodcast/og/
+-rw-r--r--@ 1 jason  staff  60941 Dec 16 14:28 og/e/jackclark-skynews-2026.jpg
+-rw-r--r--@ 1 jason  staff  58584 Dec 16 14:28 og/pp/jackclark.jpg
+push_notify lines [(42, 'python3 pipeline/push_notify.py --site aipodcast --ids "${ids[@]}" || echo "  ⚠ 推送环节失败(不阻断,内容照常可提交)"')]
+postingest clean
+==== git status ====
+## master...origin/master
+ M app.js
+ M data/ep-extra.json
+ M data/topics.json
+ M data/views.json
+ M feed.xml
+ M index.html
+ M kindle/api/channels
+ M kindle/api/entries
+ M llms.txt
+ M mcp-data/index.json
+ M mcp-data/people.json
+ M pipeline/gate_rejected.json
+ M push-latest.json
+ M sitemap.xml
+?? _agent_tmp/
+?? assets/people/jackclark.jpg
+?? assets/people/jackclark.webp
+?? e/jackclark-skynews-2026/
+?? kindle/api/sources/jackclark/
+?? mcp-data/ep/jackclark-skynews-2026.json
+?? og/e/bosworth-poweron-2026.jpg
+?? og/e/jackclark-skynews-2026.jpg
+?? og/e/johnternus-omrpodca-2026.jpg
+?? og/pp/jackclark.jpg
+?? pipeline/transcripts/ep_4JYEDaWYfY0.json
+?? pp/jackclark/
+_agent_tmp not ignored
+## master...origin/master
+M  app.js
+A  assets/people/jackclark.jpg
+A  assets/people/jackclark.webp
+M  data/ep-extra.json
+M  data/topics.json
+M  data/views.json
+A  e/jackclark-skynews-2026/index.html
+M  feed.xml
+M  index.html
+M  kindle/api/channels
+M  kindle/api/entries
+M  llms.txt
+A  mcp-data/ep/jackclark-skynews-2026.json
+M  mcp-data/index.json
+M  mcp-data/people.json
+A  og/e/jackclark-skynews-2026.jpg
+A  og/pp/jackclark.jpg
+ M pipeline/gate_rejected.json
+A  pipeline/transcripts/ep_4JYEDaWYfY0.json
+A  pp/jackclark/index.html
+M  push-latest.json
+M  sitemap.xml
+?? _agent_tmp/
+?? kindle/api/sources/jackclark/
+?? og/e/bosworth-poweron-2026.jpg
+?? og/e/johnternus-omrpodca-2026.jpg
+ app.js                                   |  19 +++++--
+ assets/people/jackclark.jpg              | Bin 0 -> 17103 bytes
+ assets/people/jackclark.webp             | Bin 0 -> 8560 bytes
+ data/ep-extra.json                       |   2 +-
+ data/topics.json                         |   2 +-
+ data/views.json                          |   2 +-
+ e/jackclark-skynews-2026/index.html      |  95 +++++++++++++++++++++++++++++++
+ feed.xml                                 |  18 +++---
+ index.html                               |   8 +--
+ kindle/api/channels                      |   2 +-
+ kindle/api/entries                       |   2 +-
+ llms.txt                                 |   5 +-
+ mcp-data/ep/jackclark-skynews-2026.json  |   1 +
+ mcp-data/index.json                      |   2 +-
+ mcp-data/people.json                     |   2 +-
+ og/e/jackclark-skynews-2026.jpg          | Bin 0 -> 60941 bytes
+ og/pp/jackclark.jpg                      | Bin 0 -> 58584 bytes
+ pipeline/transcripts/ep_4JYEDaWYfY0.json |   1 +
+ pp/jackclark/index.html                  |  77 +++++++++++++++++++++++++
+ push-latest.json                         |   2 +-
+ sitemap.xml                              |   4 +-
+ 21 files changed, 215 insertions(+), 29 deletions(-)

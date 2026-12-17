@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "pid": "alexcornell",
+  "en": "Alex Cornell",
+  "zh": "亚历克斯·康奈尔",
+  "tiEn": "Product Designer, Meta",
+  "from": "Dive Club",
+  "added": "2026-12-17",
+  "auto": true
+ },
+ {
+  "pid": "alexshaw",
+  "en": "Alex Shaw",
+  "zh": "亚历克斯·肖",
+  "tiEn": "Cofounder, Manifest",
+  "from": "Latent Space",
+  "added": "2026-12-17",
+  "auto": true
+ }
+]

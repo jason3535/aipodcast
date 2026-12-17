@@ -1,0 +1,7 @@
+inserted PEOPLE entry
+inserted PHOTOS jackclark
+done
+'jackclark':{en:'Jack Clark',zh:'杰克·克拉克',init:'JC',tiEn:'Co-founder & Head of Policy, Anthropic',tiZh:'Anthropic 联合创始人兼政策负责人',fields:['safety','nlp'],
+    bioEn:'Co-founder of Anthropic and Head of Policy; previously Policy Director at OpenAI. Author of the Import AI newsletter and a leading voice on AI governance and societal impact.',
+    bioZh:'Anthropic 联合创始人兼政策负责人；前 OpenAI 政策总监。《Import AI》通讯作者，AI 治理与社会影响领域的重要声音。'},
+  'fabianhedin':{en:'Fabia

@@ -1,0 +1,289 @@
+── 1/11 公司归属(build_person_org,供 Browse 页按公司筛选)
+build_person_org: 159/377 人识别到公司 | OpenAI(31), Anthropic(30), Google DeepMind(18), Google(10), NVIDIA(4), Cursor(4), xAI(4), Perplexity(4)
+── 2/11 观点演变(gen_views)
+≥2 期的人物: 157 位 → ['johnternus', 'scottwu', 'benedictevans', 'dario', 'pincus', 'elon', 'laurentan', 'bosworth', 'dylanpatel', 'igorbabuschkin', 'feifei', 'kokotajlo', 'paulcopplestone', 'carlpei', 'simonwillison', 'diogoalmeida', 'katelynlessea', 'thariq', 'evanspiegel', 'noamsegal', 'philipjohnston', 'christiano', 'noambrown', 'satya', 'hinton', 'brockman', 'aravind', 'amjadmasad', 'dhh', 'aaronlevie', 'feldman', 'suleyman', 'altman', 'chrispedregal', 'lecun', 'brettadcock', 'nateparrott', 'jaderberg', 'jensen', 'brendanfoody', 'paragagrawal', 'mensch', 'vladtenev', 'andyfang', 'shawnwang', 'jeffdean', 'richardsocher', 'carinahong', 'garrytan', 'erikbernhardsson', 'tworek', 'sutton', 'ethanmollick', 'jeetupatel', 'jasonyuan', 'sundarpichai', 'marvinschwaibold', 'ariweinstein', 'robsnyder', 'andreessen', 'joonpark', 'andrewng', 'dylanfield', 'harrisonchase', 'arvindjain', 'antonoglou', 'lambert', 'dsilver', 'awang', 'kohli', 'laskin', 'fedus', 'cristianoamon', 'tibosottiaux', 'linqiao', 'samstephenson', 'fadell', 'alexatallah', 'taraseshan', 'mikekrieger', 'grantsanderson', 'zuckerberg', 'ryangreenblatt', 'maxjunestrand', 'hasani', 'ermon', 'alighodsi', 'gabepereyra', 'berntbornich', 'zvi', 'finn', 'johnbai', 'demis', 'schulman', 'joellewenstein', 'schmidhuber', 'animaanandkumar', 'roshansadanani', 'tommcgrath', 'justinjohnson', 'maxwelling', 'slevine', 'michaelkratsios', 'maxhodak', 'felixrieseberg', 'iansilber', 'traviskalanick', 'lipbutan', 'steinberger', 'thomaswolf', 'brettaylor', 'philipkiely', 'karina', 'danshipper', 'mengto', 'logankilpatrick', 'boris', 'diannepenn', 'derya', 'qasaryounis', 'danklein', 'catwu', 'clairevo', 'danbiderman', 'ilya', 'naval', 'ajambrosino', 'markchen', 'bengio', 'kolter', 'jumper', 'fiona', 'ivyross', 'gustav', 'murati', 'kaiser', 'jonyive', 'reinerpope', 'oriol', 'jennywen', 'karpathy', 'pathak', 'askell', 'kendall', 'pachocki', 'edwinchen', 'turley', 'nando', 'jimfan', 'sholto', 'yejin', 'henrymodisett', 'nadchishtie', 'truell', 'shazeer', 'leike', 'abbeel']
+  johnternus ✓ 4 条
+  pincus ✓ 5 条
+  elon ✓ 5 条
+  scottwu ✓ 5 条
+  dario ✓ 5 条
+  benedictevans ✓ 5 条
+  bosworth ✓ 5 条
+  laurentan ✓ 5 条
+  dylanpatel ✓ 5 条
+  igorbabuschkin ✓ 5 条
+  feifei ✓ 5 条
+  kokotajlo ✓ 5 条
+  paulcopplestone ✓ 5 条
+  katelynlessea ✓ 5 条
+  carlpei ✓ 5 条
+  simonwillison ✓ 6 条
+  diogoalmeida ✓ 5 条
+  philipjohnston ✓ 5 条
+  evanspiegel ✓ 5 条
+  noamsegal ✓ 4 条
+  thariq ✓ 4 条
+  christiano ✓ 4 条
+  noambrown ✓ 5 条
+  aravind ✓ 5 条
+  satya ✓ 5 条
+  hinton ✓ 5 条
+  brockman ✓ 5 条
+  dhh ✓ 5 条
+  amjadmasad ✓ 5 条
+  aaronlevie ✓ 5 条
+  feldman ✓ 5 条
+  chrispedregal ✓ 5 条
+  lecun ✓ 5 条
+  suleyman ✓ 5 条
+  altman ✓ 5 条
+  brettadcock ✓ 5 条
+  paragagrawal ✓ 5 条
+  jaderberg ✓ 5 条
+  nateparrott ✓ 5 条
+  jensen ✓ 5 条
+  brendanfoody ✓ 5 条
+  vladtenev ✓ 5 条
+  mensch ✓ 5 条
+  andyfang ✓ 7 条
+  shawnwang ✓ 5 条
+  jeffdean ✓ 5 条
+  richardsocher ✓ 5 条
+  carinahong ✓ 5 条
+  erikbernhardsson ✓ 6 条
+  garrytan ✓ 5 条
+  tworek ✓ 5 条
+  jeetupatel ✓ 5 条
+  sutton ✓ 5 条
+  ethanmollick ✓ 6 条
+  jasonyuan ✓ 5 条
+  sundarpichai ✓ 5 条
+  ariweinstein ✓ 6 条
+  marvinschwaibold ✓ 5 条
+  robsnyder ✓ 5 条
+  joonpark ✓ 5 条
+  andreessen ✓ 5 条
+  dylanfield ✓ 4 条
+  andrewng ✓ 5 条
+  arvindjain ✓ 5 条
+  harrisonchase ✓ 5 条
+  antonoglou ✓ 5 条
+  laskin ✓ 5 条
+  dsilver ✓ 6 条
+  lambert ✓ 5 条
+  kohli ✓ 5 条
+  awang ✓ 6 条
+  fedus ✓ 5 条
+  linqiao ✓ 5 条
+  cristianoamon ✓ 5 条
+  tibosottiaux ✓ 5 条
+  alexatallah ✓ 5 条
+  samstephenson ✓ 4 条
+  fadell ✓ 5 条
+  taraseshan ✓ 5 条
+  mikekrieger ✓ 5 条
+  grantsanderson ✓ 5 条
+  ryangreenblatt ✓ 5 条
+  zuckerberg ✓ 5 条
+  maxjunestrand ✓ 5 条
+  alighodsi ✓ 5 条
+  ermon ✓ 3 条
+  hasani ✓ 5 条
+  gabepereyra ✓ 7 条
+  berntbornich ✓ 5 条
+  johnbai ✓ 5 条
+  zvi ✓ 7 条
+  finn ✓ 5 条
+  schulman ✓ 5 条
+  joellewenstein ✓ 5 条
+  roshansadanani ✓ 5 条
+  demis ✓ 5 条
+  animaanandkumar ✓ 5 条
+  justinjohnson ✓ 5 条
+  schmidhuber ✓ 5 条
+  maxwelling ✓ 5 条
+  tommcgrath ✓ 5 条
+  slevine ✓ 5 条
+  michaelkratsios ✓ 5 条
+  iansilber ✓ 5 条
+  traviskalanick ✓ 5 条
+  maxhodak ✓ 5 条
+  felixrieseberg ✓ 5 条
+  lipbutan ✓ 5 条
+  brettaylor ✓ 5 条
+  thomaswolf ✓ 5 条
+  karina ✓ 5 条
+  steinberger ✓ 5 条
+  philipkiely ✓ 5 条
+  danshipper ✓ 4 条
+  mengto ✓ 5 条
+  boris ✓ 5 条
+  diannepenn ✓ 5 条
+  logankilpatrick ✓ 8 条
+  derya ✓ 5 条
+  qasaryounis ✓ 9 条
+  clairevo ✓ 5 条
+  danklein ✓ 6 条
+  ilya ✓ 5 条
+  danbiderman ✓ 5 条
+  catwu ✓ 9 条
+  naval ✓ 5 条
+  ajambrosino ✓ 5 条
+  markchen ✓ 6 条
+  bengio ✓ 5 条
+  kolter ✓ 5 条
+  fiona ✓ 5 条
+  ivyross ✓ 5 条
+  jumper ✓ 5 条
+  gustav ✓ 5 条
+  murati ✓ 5 条
+  kaiser ✓ 5 条
+  jonyive ✓ 5 条
+  reinerpope ✓ 5 条
+  oriol ✓ 5 条
+  jennywen ✓ 5 条
+  karpathy ✓ 5 条
+  askell ✓ 5 条
+  pachocki ✓ 5 条
+  pathak ✓ 5 条
+  kendall ✓ 5 条
+  edwinchen ✓ 6 条
+  turley ✓ 5 条
+  nando ✓ 5 条
+  sholto ✓ 5 条
+  jimfan ✓ 5 条
+  nadchishtie ✓ 5 条
+  henrymodisett ✓ 5 条
+  yejin ✓ 6 条
+  truell ✓ 5 条
+  abbeel ✓ 4 条
+  shazeer ✓ 5 条
+  leike ✓ 5 条
+注入 VIEWS: 157 位
+── 3/11 议题(gen_topics)
+  分类 20/932
+  分类 40/932
+  分类 60/932
+  分类 80/932
+  分类 100/932
+  分类 120/932
+  分类 140/932
+  分类 160/932
+  分类 180/932
+  分类 200/932
+  分类 220/932
+  分类 240/932
+  分类 260/932
+  分类 280/932
+  分类 300/932
+  分类 320/932
+  分类 340/932
+  分类 360/932
+  分类 380/932
+  分类 400/932
+  分类 420/932
+  分类 440/932
+  分类 460/932
+  分类 480/932
+  分类 500/932
+  分类 520/932
+  分类 540/932
+  分类 560/932
+  分类 580/932
+  分类 600/932
+  分类 620/932
+  分类 640/932
+  分类 660/932
+  分类 680/932
+  分类 700/932
+  分类 720/932
+  分类 740/932
+  分类 760/932
+  分类 780/932
+  分类 800/932
+  分类 820/932
+  分类 840/932
+  分类 860/932
+  分类 880/932
+  分类 900/932
+  分类 920/932
+  self-improvement: 128 条 (来自 72 人)
+  agi-timeline: 193 条 (来自 103 人)
+  scaling: 338 条 (来自 155 人)
+  rl: 181 条 (来自 86 人)
+  alignment: 395 条 (来自 177 人)
+  open-closed: 213 条 (来自 103 人)
+  agents: 530 条 (来自 237 人)
+  economy-jobs: 347 条 (来自 166 人)
+  architecture: 497 条 (来自 209 人)
+注入 TOPICS: 9 议题, 共 2822 条
+── 4/11 首页速览(gen_brief)
+待生成速览:1 / 932 期
+注入 brief: 1 期
+split_extra: 抽出 932 集 → data/ep-extra.json (3240KB) | app.js 1922KB
+── 5/11 章节标题(gen_sectitles)
+待补中文章节标题:1 / 932 期
+完成:1 期补了 secZh
+── 5.5/11 赞助段标记(mark_ads,供「去广告」跳过;只处理没 ads 字段的新期)
+mark_ads: 待标 1 / 932 期
+mark_ads 完成:1 期标好,0 期失败,模型调用 0 次
+── 6/11 盘古之白(fix_spacing,必须在分享页之前)
+fix_spacing 完成 | app.js 残留 481(含 EN 内正常情形,仅供参考)
+── 7/11 术语归一(fix_terms)
+fix_terms: 已修 0 处 / 0 个文件
+── 8/11 首屏拆分(split_data)
+split_data: VIEWS 157 人物 → data/views.json (229KB) | 议题引文标注出处 2764/2822 条 | TOPICS 9 议题 → data/topics.json (811KB) | 内联留 defs+counts+REL 695 集 | 导语移出 2 条 → data/ep-extra.json(内联留最新 3 期) | app.js 1026KB
+── 9/11 MCP 数据(build_mcp_data)
+mcp-data: 932 期索引 + 379 人 | ep 补写 0 (其余沿用已有全文) | 补 insights/brief 1
+── 9.2/11 Kindle 插件接口(gen_kindle_api,读 mcp-data)
+kindle api: 200 latest / 379 people / 874 KB
+── 9.5/11 每页分享卡(gen_og_cards,新增的才生成)
+Traceback (most recent call last):
+  File "/Users/jason/CascadeProjects/aipodcast/pipeline/gen_og_cards.py", line 16, in <module>
+    from PIL import Image, ImageDraw, ImageFont, ImageOps
+ModuleNotFoundError: No module named 'PIL'
+── 10/11 分享页+sitemap(build_share_pages)
+分享页 932 期 + 人物 hub 379 个 + sitemap 1312 条 + llms.txt + app.js?v=88cb0cdd55
+需要 Pillow
+── 10.5/11 站群闭环(互链 map 补全 + 图谱分享页)
+
+共 补写 2 条
+⚠ 改动落在多个仓库的工作区,记得各自提交部署
+  ai: 213 节点,分享页齐
+  hw: 215 节点,分享页齐
+  inv: 96 节点,分享页齐
+  design: 180 节点,分享页齐
+  ai      映射 PODCAST 148 / PAPER 63
+  hw      映射 PODCAST 28 / PAPER 0
+  inv     映射 PODCAST 7 / PAPER 0
+  design  映射 PODCAST 27 / PAPER 0
+共 230 页有映射, 写入 1 页
+  ai      213 人,已是最新
+  hw      215 人,已是最新
+  inv     96 人,已是最新
+  design  180 人,已是最新
+  ai      纯英文未译 0
+  hw      纯英文未译 0
+  inv     纯英文未译 0
+  design  纯英文未译 0
+  ai      缺中文条目 0
+  hw      缺中文条目 0
+  inv     缺中文条目 0
+  design  缺中文条目 0
+── 10.6/11 RSS(gen_feed)
+feed.xml: 30 条(按收录时间)
+── 10.7/11 更新提醒(push-latest.json + 浏览器推送)
+push-latest.json: 10 条(本轮新收 1,其余为最新内容回填)
+--dry-run:跳过发送。
+── 10.8/11 主动推给搜索引擎(IndexNow)
+  aipodcast  aipodcast.jasonlin.tech      1 条 → HTTP 200
+── 10.9/11 重跑分享页(10.5 的 build_crosslinks --apply 会改 app.js,必须让 index.html 的 app.js?v= 跟上,否则版本号门禁必红)
+分享页 932 期 + 人物 hub 379 个 + sitemap 1312 条 + llms.txt + app.js?v=5558999f2d
+── 11/11 门禁
+  app.js 语法 OK
+fix_terms: 待修 0 处 / 0 个文件
+ES 兼容门禁:app.js 无 ES2020+ 语法
+嘉宾名检查:932 期,发现 0 期可疑
+  index/ep 一致性:932 期元数据两处一致,逐字稿齐全
+  ✗ 1 人只有 jpg 没有 webp(前端每次先 404):jackclark
+    → 跑 python3 pipeline/webp_avatars.py

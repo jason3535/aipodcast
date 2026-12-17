@@ -1,0 +1,99 @@
+431:    # 已有缓存就直接复用。2026-08-28:NVIDIA 那期正因 --fields 未登记被拦,翻译白烧一次。
+432:    cache = TRANS / f"ep_{vid}.json"
+433:    cached = None
+434:    if cache.exists():
+435:        try:
+436:            c = json.load(open(cache, encoding="utf-8"))
+437:            if c.get("ts") and c.get("insights"):
+438:                # 缓存里的说话人标签必须覆盖本次要求的每一位嘉宾。2026-09-15 kokotajlo-mts-2026
+439:                # 用 --guest "Daniel,Thomas" 重收,直接复用了单嘉宾时代的缓存,多嘉宾提示词根本没跑。
+440:                have = {t.get("spk") for sec in c["ts"] for t in sec.get("turns", [])}
+441:                lack = [g for g in guest_labels(a.guest) if g not in have]
+442:                if lack:
+443:                    print(f"[2/5] 缓存 {cache.name} 缺说话人标签 {lack},弃用重翻", file=sys.stderr)
+444:                else:
+445:                    cached = c
+446:        except Exception:
+447:            pass
+448:    if cached:
+449:        print(f"[2/5] 复用已有翻译缓存 {cache.name}({len(cached['ts'])} 节)", file=sys.stderr)
+450:        ts, ins = cached["ts"], cached["insights"]
+451:    else:
+452:        print(f"[2/5] 翻译({len(text)} 字符)", file=sys.stderr)
+453:        ts = translate(text, a.guest, scripted=scripted)
+454:        print(f"[3/5] 共识/反共识", file=sys.stderr)
+455:        ins = insights(text)
+456:    json.dump({"ts": ts, "insights": ins}, open(TRANS / f"ep_{vid}.json", "w"), ensure_ascii=False)  # 先落盘:下面 meta 抛错也不丢翻译
+457:
+458:    tEn, tZh, sEn, sZh = a.title_en, a.title_zh, a.sub_en, a.sub_zh
+459:    if not (tEn and tZh and sEn and sZh):
+460:        print(f"[3.5] 自动标题/导语", file=sys.stderr)
+461:        m = meta(text, a.guest, ytitle)
+462:        tEn = tEn or m["tEn"]; tZh = tZh or m["tZh"]
+463:        sEn = sEn or m["sEn"]; sZh = sZh or m["sZh"]
+464:
+465:    eid = f"{a.pid}-{re.sub(r'[^a-z0-9]+','',a.pod_en.lower())[:8]}-{(a.date or (ydate[:4] if ydate else ''))[:4]}"
+466:    # 同人同播客同年会撞 id;撞了自动加后缀 b/c/d…,绝不静默替换旧集(2026-07 naval 曾因此丢过一期)
+467:    _existing = HTML.read_text(encoding="utf-8")
+468:    if f'"id": "{eid}"' in _existing:
+469:        for suf in "bcdefgh":
+470:            if f'"id": "{eid}{suf}"' not in _existing:
+471:                eid += suf
+472:                print(f"  id 撞车,改用:{eid}", file=sys.stderr)
+473:                break
+474:        else:
+475:            sys.exit(f"id {eid} 后缀 b-h 全被占用,请手工指定")
+476:    edate = a.date or (f"{ydate[:4]}-{ydate[4:6]}-{ydate[6:]}" if ydate else "")
+477:    # yt_meta 被限流时 ydate/ymin 会是空:日期空会让这期排到列表最底、id 变成 `xxx-` 尾巴,必须显式补
+478:    if not edate:
+479:        sys.exit("日期为空(yt_meta 被限流且未传 --date),请补 --date YYYY-MM-DD 后重跑")
+480:    emin = a.min or ymin or SUB_END_MIN   # 限流拿不到时长时,用字幕末尾时间戳推算(误差通常 <1 分钟)
+481:    if not emin:
+482:        sys.exit("时长为空(yt_meta 被限流、未传 --min,且字幕没有可用时间轴),请补 --min <分钟> 后重跑")
+483:    if not (a.min or ymin):
+484:        print(f"  ⚠️ yt_meta 无时长,按字幕末尾时间轴推算为 {emin} 分钟", file=sys.stderr)
+485:    pod = {"en": a.pod_en, "zh": a.pod_zh}
+486:    fields = [f.strip() for f in a.fields.split(",") if f.strip()]
+487:    # 领域必须是站内已登记的 key,否则前端 fdot 渲染会挂(2026-07-02 曾因 efficiency 白屏)
+488:    valid_fields = set(re.findall(r"'([a-z-]+)':\{en:", re.search(r"const FIELDS = \{(.*?)\n\};", open(BASE.parent / "app.js", encoding="utf-8").read(), re.S).group(1)))
+489:    bad = [f for f in fields if f not in valid_fields]
+490:    if bad:
+491:        sys.exit(f"--fields 含未登记领域 {bad},可用: {sorted(valid_fields)}")
+492:    # 速记稿模式没有视频 id(vid 是 pid+台名拼的),来源必须用 --url,否则会生成不存在的 youtu.be 链接
+493:    src = a.url if scripted else f"https://youtu.be/{vid}"
+494:
+495:    # 逐字稿权威源:写 mcp-data/ep/<id>.json(网页懒加载 + MCP 都用它);内联只存元数据,首屏才不臃肿
+496:    epdir = BASE.parent / "mcp-data" / "ep"; epdir.mkdir(parents=True, exist_ok=True)
+497:    json.dump({"id": eid, "pid": a.pid, "podEn": a.pod_en, "podZh": a.pod_zh,
+498:               "date": edate, "min": emin, "fields": fields, "tEn": tEn, "tZh": tZh, "sEn": sEn, "sZh": sZh,
+499:               "src": src, "insights": ins, "transcript": ts},
+500:              open(epdir / f"{eid}.json", "w"), ensure_ascii=False)
+501:
+502:    # 内联 EPISODES 只存元数据 + insights(不含 ts),保持 index.html 轻量
+503:    ep = {"id": eid, "pid": a.pid, "pod": pod, "date": edate, "min": emin,
+504:          "fields": fields, "src": src, "tEn": tEn, "tZh": tZh, "sEn": sEn, "sZh": sZh, "insights": ins,
+505:          "addedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}   # 收录时间戳(UTC,精确到秒;最近上新按此精确排序)
+506:
+507:    print(f"[4/5] 写入 app.js(元数据)+ mcp-data/ep(全文)", file=sys.stderr)
+508:    html = HTML.read_text(encoding="utf-8")
+509:    if a.pid not in html:
+510:        print(f"  ⚠️ 提醒:PEOPLE 里似乎没有 '{a.pid}',请先用 add_person.py 新增人物+照片。", file=sys.stderr)
+511:    eps, ai, bi = load_episodes(html)
+512:    eps = [e for e in eps if e.get("id") != ep["id"]] + [ep]
+513:    eps.sort(key=lambda e: e.get("date", ""), reverse=True)
+514:    html = html[:ai] + "const EPISODES = " + json.dumps(eps, ensure_ascii=False) + ";\n\n" + html[bi:]
+515:    HTML.write_text(html, encoding="utf-8")
+516:    try:  # 保持首页轻量:把 insights/brief 抽到 data/ep-extra.json(首屏后前端非阻塞回填)
+517:        subprocess.run(["python3", str(Path(__file__).parent / "split_extra.py")], check=False)
+518:    except Exception as _e:
+519:        print(f"  ⚠️ split_extra 未跑:{_e}", file=sys.stderr)
+520:    try:  # 说话人错标质检(只报告不改;见 diarization-check skill)
+521:        subprocess.run(["python3", str(Path(__file__).parent / "check_diarization.py"), eid], check=False)
+522:    except Exception as _e:
+523:        print(f"  ⚠️ check_diarization 未跑:{_e}", file=sys.stderr)
+524:    print(f"[5/5] 完成:{eid} | {len(ts)} 章 + 共识{len(ins.get('consensus',[]))}/反{len(ins.get('contrarian',[]))}", file=sys.stderr)
+525:    print(f"  提示:跑 `node pipeline/build_mcp_data.js` 刷新 MCP 检索索引,然后 git add mcp-data && push")
+526:
+527:
+528:if __name__ == "__main__":
+529:    main()

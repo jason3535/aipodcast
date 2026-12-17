@@ -1,0 +1,75 @@
+search py
+/opt/homebrew/bin/python3
+/usr/bin/python3
+/opt/homebrew/bin/python3
+/opt/homebrew/bin/cwebp
+/opt/homebrew/bin/magick
+/opt/homebrew/bin/convert
+PIL_PY=
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try brew install
+    xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a Python library that isn't in Homebrew,
+    use a virtual environment:
+    
+    python3 -m venv path/to/venv
+    source path/to/venv/bin/activate
+    python3 -m pip install xyz
+    
+    If you wish to install a Python application that isn't in Homebrew,
+    it may be easiest to use 'pipx install xyz', which will manage a
+    virtual environment for you. You can install pipx with
+    
+    brew install pipx
+    
+    You may restore the old behavior of pip by passing
+    the '--break-system-packages' flag to pip, or by adding
+    'break-system-packages = true' to your pip.conf file. The latter
+    will permanently disable this error.
+    
+    If you disable this error, we STRONGLY recommend that you additionally
+    pass the '--user' flag to pip, or set 'user = true' in your pip.conf
+    file. Failure to do this can result in a broken Homebrew installation.
+    
+    Read more about this behavior here: <https://peps.python.org/pep-0668/>
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+FINAL_PY=
+Saving file 'assets/people/jackclark.webp'
+File:      assets/people/jackclark.jpg
+Dimension: 256 x 256
+Output:    8560 bytes Y-U-V-All-PSNR 42.67 47.84 47.17   43.77 dB
+           (1.04 bpp)
+block count:  intra4:        204  (79.69%)
+              intra16:        52  (20.31%)
+              skipped:         9  (3.52%)
+bytes used:  header:             89  (1.0%)
+             mode-partition:   1113  (13.0%)
+ Residuals bytes  |segment 1|segment 2|segment 3|segment 4|  total
+    macroblocks:  |       0%|      16%|      48%|      36%|     256
+      quantizer:  |      20 |      17 |      14 |      11 |
+   filter level:  |       7 |       3 |       2 |       0 |
+ls: og/e/jackclark-skynews-2026.jpg: No such file or directory
+ls: og/pp/jackclark.jpg: No such file or directory
+-rw-r--r--@ 1 jason  staff  17103 Dec 16 14:10 assets/people/jackclark.jpg
+-rw-r--r--@ 1 jason  staff   8560 Dec 16 14:24 assets/people/jackclark.webp
+restored postingest (removed --dry-run)
+42:python3 pipeline/push_notify.py --site aipodcast --ids "${ids[@]}" || echo "  ⚠ 推送环节失败(不阻断,内容照常可提交)"
+分享页 932 期 + 人物 hub 379 个 + sitemap 1312 条 + llms.txt + app.js?v=5558999f2d
+app.js syntax OK
+fix_terms: 待修 0 处 / 0 个文件
+ES 兼容门禁:app.js 无 ES2020+ 语法
+嘉宾名检查:932 期,发现 0 期可疑
+  index/ep 一致性:932 期元数据两处一致,逐字稿齐全
+  头像完备:377 位人物全部有 webp 头像且已登记
+  产物抽查:静态页 12 期速览/description 完整 | feed 30 条含要点 | mcp-data 导语完整 | 首页大卡片导语在位
+  app.js 版本号与内容一致(5558999f2d)
+审计 1 期 | 严重 0 | 警告 0 | 正常 1
+
+✓ 全部通过
+GATES_DONE

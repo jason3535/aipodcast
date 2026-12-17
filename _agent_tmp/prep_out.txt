@@ -1,0 +1,27 @@
+Sky News in POD_INFO? False
+registered Sky News POD_INFO
+EP {
+  "id": "jackclark-skynews-2026",
+  "pid": "jackclark",
+  "date": "2026-12-15",
+  "min": 25,
+  "tEn": "Get Some Sleep: Anthropic Co-founder Jack Clark on What is Coming Next in AI",
+  "tZh": "先去睡一觉：Anthropic 联合创始人杰克·克拉克谈 AI 下一步",
+  "sEn": "Anthropic co-founder Jack Clark says AI is about to transform science and robotics the way it transformed coding, warns recursive self-improvement may become possible as soon as 2027, and argues governments must keep humans in control.",
+  "sZh": "Anthropic 联合创始人 Jack Clark 表示，AI 即将像改变编程一样改变科学与机器人领域，递归自我改进最早可能在 2027 年成为可能，并强调政府必须介入以确保人类保持对技术的控制。",
+  "src": "https://youtu.be/4JYEDaWYfY0",
+  "pod": {
+    "en": "Sky News",
+    "zh": "天空新闻"
+  }
+}
+sections 16
+turns 117 missing_zh 0
+--- sec13 context ---
+title None
+0 Host 在宏观哲学层面上，你觉得是否存在一种选择，介于受控、更安全但有集中化风险，
+1 Jack 我
+2 Host 以及开放、风险更高但可能更具创新性之间？
+3 Jack 是的，这是个大选择，但并不是那么二元。我认为最好几乎把它看作分层，今天你有什么？嗯，最强大的系统，包括在网络和生物领域，甚至不是普遍可用的。它们通过各种访问计划提供给有限的人群。然后在你获得经验后，它们变得普遍可用，但通过专有公司的 API。然后，通常有一些延迟，它们扩散到开放权
+patched push_notify --dry-run
+42:python3 pipeline/push_notify.py --site aipodcast --ids "${ids[@]}" --dry-run || echo "  ⚠ 推送环节失败(不阻断,内容照常可提交)"
