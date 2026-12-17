@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 381 位人物 / 938 期访谈
+规模: 382 位人物 / 939 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -181,6 +181,7 @@
 - [Gabe Greenberg / 盖布·格林伯格](https://aipodcast.jasonlin.tech/pp/gabegreenberg/): Founder & CEO, G2i — 1 期
 - [Jeff Barg / 杰夫·巴格](https://aipodcast.jasonlin.tech/pp/jeffbarg/): Head of AI, Clay — 1 期
 - [Sherif Mansour / 谢里夫·曼苏尔](https://aipodcast.jasonlin.tech/pp/sherifmansour/): Head of AI and Product Craft, Atlassian — 1 期
+- [Tobi Lütke / 托比·卢特克](https://aipodcast.jasonlin.tech/pp/tobi/): Co-founder & CEO, Shopify — 1 期
 - [Cristina Cordova / 克里斯蒂娜·科尔多瓦](https://aipodcast.jasonlin.tech/pp/cristinacordova/): COO, Linear — 1 期
 - [Jacob Coxon / 雅各布·考克森](https://aipodcast.jasonlin.tech/pp/jacobcoxon/): Former AI Safety Researcher, Anthropic & OpenAI — 1 期
 - [Eric Glyman / 埃里克·格莱曼](https://aipodcast.jasonlin.tech/pp/ericglyman/): Co-founder & CEO, Ramp — 1 期

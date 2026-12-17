@@ -6,48 +6,55 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 17 Dec 2026 01:49:36 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 08:40:11 -0000</lastBuildDate>
   <item>
-    <title>Harbor 如何成为 AI 智能体评测的事实标准 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/alexshaw-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexshaw-latentsp-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 01:49:36 -0000</pubDate>
-    <description>Manifest 的 Alex Shaw 讲述 Harbor 如何从 Terminal Bench 发展为智能体评测的事实标准，如今每周处理超过 600 万亿 token。  要点: Harbor 已成为智能体评测与强化学习环境的事实标准。 / 评测驱动开发正成为 AI 公司的核心竞争优势。 / 智能体负责自动爬坡迭代，人类负责设定目标与评判质量。</description>
-  </item>
-  <item>
-    <title>谷歌如何跨越创新者窘境：Gemini 新 AI 战略内幕 — Lenny’s Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-lennyspo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-lennyspo-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 01:48:29 -0000</pubDate>
-    <description>Gemini 后训练负责人 Melvin 讲述谷歌如何重拾快速迭代节奏、以品味优先于能力，并将 Neon 打造成爆款模型。  要点: 后训练迭代速度是竞争优势，快速连续迭代胜过慢节奏。 / 后训练把主观品味转化为客观指标，行为体验常比原始能力更重要。 / 对齐问题可解：用模型自身能力来监控和校准自己。</description>
-  </item>
-  <item>
-    <title>与 Legora CTO Jacob Lauritzen 共谈打造精英级 AI 原生工程团队 — ICONIQ</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jacoblauritzen-iconiq-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jacoblauritzen-iconiq-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 01:47:08 -0000</pubDate>
-    <description>Legora CTO Jacob Lauritzen 分享两次创业经历如何塑造其 AI 原生工程团队建设、创始人招聘与每周迭代模型的实践。  要点: 打造你自己愿意加入的公司；人才密度比流程更重要。 / AI 原生组织应由工程驱动，从技术出发，而非市场导向。 / 假设模型会越来越便宜，让软件自动受益。</description>
-  </item>
-  <item>
-    <title>Alex Cornell：从原型到 Muse 的诞生 — Dive Club</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/alexcornell-diveclub-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexcornell-diveclub-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 01:45:55 -0000</pubDate>
-    <description>Alex Cornell 在 Figma 画布中讲述他如何用 AI 编程工具做出个人原型，并最终演变为 Meta 全新 AI 应用 Muse。  要点: 把智能体当作一个实体而非工具，新能力才会显得直观。 / 对智能体应用来说，单一主聊天线程胜过分支对话。 / 这位设计师已用 Xcode 原生原型取代 Figma 和 Origami。</description>
-  </item>
-  <item>
-    <title>Arthur Mensch：谁将掌控欧洲的人工智能？ — 挪威银行投资管理</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/mensch-norgesba-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-norgesba-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 01:44:49 -0000</pubDate>
-    <description>Mistral 首席执行官 Arthur Mensch 谈打造欧洲前沿 AI 实验室、开放权重模型、主权 AI，以及如何缩小与美国的算力差距。  要点: 开放权重模型让各国按需改造 AI，打破垄断。 / 开源与闭源前沿模型的性能差距仅四到六个月。 / AI 目前对 GDP 的贡献近乎为零，瓶颈拖慢了回报。</description>
+    <title>黄仁勋、AI 与为何创始人不可替代 | Shopify 的 Tobi Lütke — David Senra</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/tobi-davidsen-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 08:40:11 -0000</pubDate>
+    <description>Tobi Lütke 谈为何像黄仁勋这样的创始人不可替代，以及用守成者取代他们可能拖慢其所点燃的进步。  要点: 创始人不可替代，创始人主导的公司不存在真正的接班。 / AI 是乐器，要雄心勃勃地演奏，而不只是加速任务。 / 企业家把潜力变成产品从而创造货币，应当被颂扬。</description>
   </item>
   <item>
     <title>Patrick 与 John Collison 谈 OpenRouter 与 Stripe 的未来 — Sources Podcast</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/collison-sourcesp-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/collison-sourcesp-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 01:43:44 -0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
     <description>Stripe 创始人探讨奇点、递归自我改进，以及为何 AI 的未来仍取决于人类的选择。  要点: 奇点不是宿命而是选择，我们仍对 AI 的未来握有集体能动性。 / OpenRouter 普通用户已平均使用 12 个模型，说明智能必然是多极的。 / 智能体商务将淘汰网页表单与高利润，应围绕体验而非租金来构建。</description>
+  </item>
+  <item>
+    <title>Arthur Mensch：谁将掌控欧洲的人工智能？ — 挪威银行投资管理</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/mensch-norgesba-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-norgesba-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
+    <description>Mistral 首席执行官 Arthur Mensch 谈打造欧洲前沿 AI 实验室、开放权重模型、主权 AI，以及如何缩小与美国的算力差距。  要点: 开放权重模型让各国按需改造 AI，打破垄断。 / 开源与闭源前沿模型的性能差距仅四到六个月。 / AI 目前对 GDP 的贡献近乎为零，瓶颈拖慢了回报。</description>
+  </item>
+  <item>
+    <title>Alex Cornell：从原型到 Muse 的诞生 — Dive Club</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/alexcornell-diveclub-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexcornell-diveclub-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
+    <description>Alex Cornell 在 Figma 画布中讲述他如何用 AI 编程工具做出个人原型，并最终演变为 Meta 全新 AI 应用 Muse。  要点: 把智能体当作一个实体而非工具，新能力才会显得直观。 / 对智能体应用来说，单一主聊天线程胜过分支对话。 / 这位设计师已用 Xcode 原生原型取代 Figma 和 Origami。</description>
+  </item>
+  <item>
+    <title>与 Legora CTO Jacob Lauritzen 共谈打造精英级 AI 原生工程团队 — ICONIQ</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jacoblauritzen-iconiq-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jacoblauritzen-iconiq-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
+    <description>Legora CTO Jacob Lauritzen 分享两次创业经历如何塑造其 AI 原生工程团队建设、创始人招聘与每周迭代模型的实践。  要点: 打造你自己愿意加入的公司；人才密度比流程更重要。 / AI 原生组织应由工程驱动，从技术出发，而非市场导向。 / 假设模型会越来越便宜，让软件自动受益。</description>
+  </item>
+  <item>
+    <title>谷歌如何跨越创新者窘境：Gemini 新 AI 战略内幕 — Lenny’s Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-lennyspo-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-lennyspo-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
+    <description>Gemini 后训练负责人 Melvin 讲述谷歌如何重拾快速迭代节奏、以品味优先于能力，并将 Neon 打造成爆款模型。  要点: 后训练迭代速度是竞争优势，快速连续迭代胜过慢节奏。 / 后训练把主观品味转化为客观指标，行为体验常比原始能力更重要。 / 对齐问题可解：用模型自身能力来监控和校准自己。</description>
+  </item>
+  <item>
+    <title>Harbor 如何成为 AI 智能体评测的事实标准 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/alexshaw-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexshaw-latentsp-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
+    <description>Manifest 的 Alex Shaw 讲述 Harbor 如何从 Terminal Bench 发展为智能体评测的事实标准，如今每周处理超过 600 万亿 token。  要点: Harbor 已成为智能体评测与强化学习环境的事实标准。 / 评测驱动开发正成为 AI 公司的核心竞争优势。 / 智能体负责自动爬坡迭代，人类负责设定目标与评判质量。</description>
   </item>
   <item>
     <title>先去睡一觉：Anthropic 联合创始人杰克·克拉克谈 AI 下一步 — 天空新闻</title>
@@ -209,13 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/sutton-radicalv-2026/</guid>
     <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
     <description>强化学习先驱 Rich Sutton 畅谈他的首家创业公司 Oak Lab、固执坚持的价值，以及反共识想法为何能推动科学突破。  要点: 终身学习是智能的核心，而当前 AI 在预训练后冻结权重。 / 苦涩的教训青睐随算力扩展的方法，而非人类知识。 / 小而对齐的团队与开放加速进展；基准并非必要。</description>
-  </item>
-  <item>
-    <title>Jason Yuan：为故事而活 — First of Kind</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jasonyuan-firstofk-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jasonyuan-firstofk-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
-    <description>High-Fi 创始人 Jason Yuan 谈表演、编剧，以及为何设计师是构建世界的失意音乐人。  要点: 真相来自不同视角的交叉检验，而非孤立的事实。 / 身份是共同书写的；被他人深刻了解是人生最大的奖赏。 / 社交 AI 需要原则而非规则，并应懂得何时保持沉默。</description>
   </item>
 </channel>
 </rss>
