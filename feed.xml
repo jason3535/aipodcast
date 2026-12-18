@@ -6,12 +6,54 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 17 Dec 2026 08:40:11 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:47:28 -0000</lastBuildDate>
+  <item>
+    <title>AI 如何攻陷其创造者的大脑 — On with Kara Swisher</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/suleyman-onwithka-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/suleyman-onwithka-2026/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:47:28 -0000</pubDate>
+    <description>微软 AI 首席执行官穆斯塔法·苏莱曼谈 AI 发展的失控速度、监管的缺位，以及他为何仍警告这些系统既可能是人类最伟大的发明，也可能是最大的危险。  要点: AI 以周为单位迭代，远超我们对齐与适应的速度。 / 先隔离：证明虚拟盒子可行，再对齐，最后控制。 / 人本 AI 坚持人类掌控，目标是医疗、能源与教育的丰裕。</description>
+  </item>
+  <item>
+    <title>Demis Hassabis 对话 MIT 校长 Sally Kornbluth — 麦戈文研究所</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/demis-mcgovern-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/demis-mcgovern-2026/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:44:52 -0000</pubDate>
+    <description>DeepMind 创始人 Demis Hassabis 与 MIT 校长 Sally Kornbluth 对话，探讨 AI 在科学发现、教育与人类健康中日益扩大的作用。  要点: AI 的重要性堪比火与电，但主要风险在于滥用与失准。 / AI 应首先用于改善人类健康，尤其是药物研发；可验证领域进展最快。 / 在 AI 时代，人际连接与社群将变得更加重要，而非更不重要。</description>
+  </item>
+  <item>
+    <title>软件的未来与个人力量 — David Senra</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/tobi-davidsen-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026b/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:42:43 -0000</pubDate>
+    <description>DHH 与 Tobi Lütke 回顾 Web 2.0 的兴衰，并阐释为何 AI 标志着那个时代的终结与新时代的开启。  要点: AI 时代像 Web 2.0 初期：战场重置、迷雾重重，赢家未知。 / AI 智能体把委派变成 PDI：给个直觉，拿回超乎想象的成果。 / 真诚的乐观是更值得下的注；悲观者能帮我们看清风险，但不该主导。</description>
+  </item>
+  <item>
+    <title>AI 训练数据的下一步：合成数据、强化学习与自建模型 — Unsupervised Learning</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/arimorcos-unsuperv-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/arimorcos-unsuperv-2026b/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:41:22 -0000</pubDate>
+    <description>Datology 的 Ari 做客节目，畅谈合成数据的适用边界、优质强化学习环境的要素，以及企业何时该训练自己的模型。  要点: 自监督学习打破了数据瓶颈，数据策展成为模型构建的关键杠杆。 / 合成数据在改写真实数据时最有效，而非凭空生成。 / 数据墙被夸大了：我们不是用尽了公开互联网，而是过滤过度了。</description>
+  </item>
+  <item>
+    <title>深度访谈：Anthropic CEO Dario Amodei — 60 Minutes</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/dario-60minute-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dario-60minute-2026/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:39:06 -0000</pubDate>
+    <description>Anthropic CEO Dario Amodei 讲述自己从痴迷数学的旧金山童年、物理学博士到投身人工智能的历程，父亲的病痛让他深刻体会到医学进步的速度关乎生死。  要点: 规模定律让强大 AI 不可避免，但如何构建取决于我们的选择。 / AI 能将数十年的医学进展压缩到几年，治愈罕见病。 / 我们需要一个断路器，将递归自我改进放慢到人类速度。</description>
+  </item>
+  <item>
+    <title>智能体工程现状 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/harrisonchase-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/harrisonchase-latentsp-2026/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:38:03 -0000</pubDate>
+    <description>LangChain 的 Harrison Chase 与 Julia Schottenstein 探讨智能体工程现状、轨迹模型以及智能体实验室的未来。  要点: Agent 的质量来自「观察—修复—评估」的紧密闭环，而非一次性提示词。 / Agent 正从单次任务转向持久、目标导向、主动的系统。 / 企业必须掌握 Agent 的行为、上下文与轨迹，才能积累复利优势。</description>
+  </item>
   <item>
     <title>黄仁勋、AI 与为何创始人不可替代 | Shopify 的 Tobi Lütke — David Senra</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/tobi-davidsen-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 08:40:11 -0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 08:57:51 -0000</pubDate>
     <description>Tobi Lütke 谈为何像黄仁勋这样的创始人不可替代，以及用守成者取代他们可能拖慢其所点燃的进步。  要点: 创始人不可替代，创始人主导的公司不存在真正的接班。 / AI 是乐器，要雄心勃勃地演奏，而不只是加速任务。 / 企业家把潜力变成产品从而创造货币，应当被颂扬。</description>
   </item>
   <item>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026c/</guid>
     <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
     <description>马斯克详解星舰首次捕获飞船如何实现完全可复用、将发射成本降低百倍，并推动人类迈向火星自给自足城市。  要点: 星舰首次捕获飞船证明完全可重复使用，将太空准入成本降低多达 100 倍。 / xAI 用 C/C++重写训练栈以实现裸金属性能；Grok 4.8 注重实用性而非基准测试。 / Optimus 将在 12-18 个月内处理家务；手部是最难的部分。</description>
-  </item>
-  <item>
-    <title>Sam Altman 谈黄仁勋、Anthropic 上市与 AI 反弹 — Semafor</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/altman-semafor-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/altman-semafor-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
-    <description>Sam Altman 就黄仁勋在英伟达的去留、Anthropic 上市以及 OpenAI 是否会上市发表看法。  要点: AI 必须确保人类掌控未来，而非将控制权交给机器。 / 尽管地方反对，数据中心仍将建成；行业会适应社区关切。 / 债务驱动的建设并非空中楼阁，因为收入增长和利润率前所未有。</description>
-  </item>
-  <item>
-    <title>走进 Ode：Anthropic 15 亿美元押注 AI 服务 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/eddiesiegel-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
-    <description>Eddie Siegel 讲述 Ode 如何从 LiveRamp 系创业圈出发，在 Anthropic 15 亿美元押注下打造万亿美元级 AI 服务业务。  要点: Ode 获 Anthropic 和黑石支持，派遣精英工程团队帮助传统企业释放 AI 价值。 / AI 普及的瓶颈是人才和交付，而非模型能力。 / 超额交付和基于成果的定价能建立声誉并比传统服务捕获更多价值。</description>
-  </item>
-  <item>
-    <title>机器人为何火热：深入 Grok Bot 1.0 与数字同事的崛起 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/laurentan-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
-    <description>SpaceX AI 的 Lauren 做客节目，解读 Grok Bot 1.0、从智能体到机器人的转变，以及打造顶级消费级编程智能体的背后故事。  要点: 机器人正从被动代理演变为活跃在 Slack 中的主动型数字同事。 / 通过连接器获取上下文是提升机器人实用性的最大杠杆。 / 技能只是模型缺陷的临时补丁，可能随模型进步而消失。</description>
-  </item>
-  <item>
-    <title>Andy Fang：从宿舍创业到 AI 驱动的 DoorDash 物流帝国 — Mercor</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-mercor-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-mercor-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
-    <description>DoorDash 联合创始人 Andy Fang 讲述 20 岁创办 Palo Alto Delivery 的草根岁月、YC 之前的早期摸索，以及庞大的劳动力市场如何将 AI 应用于现实世界。  要点: DoorDash 赋能本地经济的使命如今延伸至智能体商务与物理 AI。 / 今年推理支出激增 20 倍，但关键指标是投资回报率，而非 token 数量。 / 自动驾驶很可能增加对人类配送员的需求，用于车队管理和远程操作。</description>
-  </item>
-  <item>
-    <title>Garry Tan：YC 如何在 10 分钟内挑选创始人，以及为何 AI 代理将改变一切 — The Builders with Walter Isaacson</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/garrytan-thebuild-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/garrytan-thebuild-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
-    <description>Y Combinator CEO Garry Tan 揭秘不到 1%录取率背后的 10 分钟创始人筛选法，并阐释为何 AI 代理将在两年内重塑一切。  要点: YC 的 10 分钟面试旨在发现真正理解用户问题的创始人。 / AI 代理是拥有巨大工作记忆的新操作系统，而不仅是聊天机器人。 / 我们需要更多亿万富翁和开放的 AI 竞争，以避免反乌托邦式的权力集中。</description>
-  </item>
-  <item>
-    <title>Rich Sutton 谈创立 Oak Lab：坚持、反共识科学与苦涩的教训 — Radical Ventures</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/sutton-radicalv-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/sutton-radicalv-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 02:20:22 -0000</pubDate>
-    <description>强化学习先驱 Rich Sutton 畅谈他的首家创业公司 Oak Lab、固执坚持的价值，以及反共识想法为何能推动科学突破。  要点: 终身学习是智能的核心，而当前 AI 在预训练后冻结权重。 / 苦涩的教训青睐随算力扩展的方法，而非人类知识。 / 小而对齐的团队与开放加速进展；基准并非必要。</description>
   </item>
 </channel>
 </rss>
