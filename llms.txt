@@ -3,12 +3,12 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 382 位人物 / 945 期访谈
+规模: 384 位人物 / 948 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
 - [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 28 期
-- [Sam Altman / 萨姆·奥尔特曼](https://aipodcast.jasonlin.tech/pp/altman/): CEO, OpenAI — 27 期
+- [Sam Altman / 萨姆·奥尔特曼](https://aipodcast.jasonlin.tech/pp/altman/): CEO, OpenAI — 28 期
 - [Dario Amodei / 达里奥·阿莫迪](https://aipodcast.jasonlin.tech/pp/dario/): CEO, Anthropic — 20 期
 - [Jensen Huang / 黄仁勋](https://aipodcast.jasonlin.tech/pp/jensen/): Founder & CEO, NVIDIA — 18 期
 - [Greg Brockman / 格雷格·布罗克曼](https://aipodcast.jasonlin.tech/pp/brockman/): President & Co-founder, OpenAI — 15 期
@@ -175,6 +175,8 @@
 - [Jeff Patton / 杰夫·帕顿](https://aipodcast.jasonlin.tech/pp/jeffpatton/): Product Coach and Author, User Story Mapping — 1 期
 - [Jessy Huang / 杰西·黄](https://aipodcast.jasonlin.tech/pp/jessyhuang/): Founder and Writer, Goodhart — 1 期
 - [Fabian Hedin / 法比安·赫丁](https://aipodcast.jasonlin.tech/pp/fabianhedin/): Cofounder & CTO, Lovable — 1 期
+- [Fred Parietti / 弗雷德·帕里埃蒂](https://aipodcast.jasonlin.tech/pp/fredparietti/): Cofounder & CEO, Multiply Labs — 1 期
+- [Jack Gaul / 杰克·高尔](https://aipodcast.jasonlin.tech/pp/jackgaul/): Lead Deployed Software Engineer, Serval — 1 期
 - [Eddie Siegel / 埃迪·西格尔](https://aipodcast.jasonlin.tech/pp/eddiesiegel/): CTO & Co-founder, Ode — 1 期
 - [Sri Kosuri / 斯里·科苏里](https://aipodcast.jasonlin.tech/pp/srikosuri/): Co-founder & CEO, Octant — 1 期
 - [Jared Erondu / 贾里德·埃龙杜](https://aipodcast.jasonlin.tech/pp/jarederondu/): Head of Design, Span — 1 期
@@ -413,6 +415,9 @@
 - [Demis Hassabis in Conversation with MIT President Sally Kornbluth](https://aipodcast.jasonlin.tech/e/demis-mcgovern-2026/) — Demis Hassabis, McGovern Institute, 2026-12-08
 - [How AI Hacked the Mind of Its Creators](https://aipodcast.jasonlin.tech/e/suleyman-onwithka-2026/) — Mustafa Suleyman, On with Kara Swisher, 2026-12-08
 - [The Singularity Is Here: Elon Musk on Superintelligence, AI Safety, and Humanoid Robots](https://aipodcast.jasonlin.tech/e/elon-timpools-2026/) — Elon Musk, Tim Pool Show, 2026-12-07
+- [How to Build a Factory for One Patient: Fred Parietti, Multiply Labs](https://aipodcast.jasonlin.tech/e/fredparietti-latentsp-2026/) — Fred Parietti, Latent Space, 2026-12-07
+- [Inside Forward Deployed Engineering: The Fastest-Growing Role in Tech](https://aipodcast.jasonlin.tech/e/jackgaul-lennyspo-2026/) — Jack Gaul, Lenny’s Podcast, 2026-12-06
+- [OpenAI CEO Sam Altman on the Singularity, Post-Quantum Encryption, and Where AI Takes Us Next](https://aipodcast.jasonlin.tech/e/altman-thea16zp-2026/) — Sam Altman, The a16z Podcast, 2026-12-06
 - [Inside Ode: Anthropic's $1.5B AI Services Bet](https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/) — Eddie Siegel, Latent Space, 2026-12-04
 - [Why Bots Are Hot: Inside Grok Bot 1.0 and the Rise of Digital Coworkers](https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/) — Lauren Tan, Latent Space, 2026-12-04
 - [Why LLMs May Master the Scientific Method Before Biology](https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/) — Sri Kosuri, Latent Space, 2026-12-03
@@ -428,9 +433,6 @@
 - [Your Brain Is Not RAM: Personality Lives in the Wetware](https://aipodcast.jasonlin.tech/e/virenjain-latentsp-2026/) — Viren Jain, Latent Space, 2026-11-30
 - [How to Build the Future: Supabase's AI-Driven Database Revolution](https://aipodcast.jasonlin.tech/e/paulcopplestone-ycombina-2026b/) — Paul Copplestone, Y Combinator, 2026-11-30
 - [Taking On Apple: Carl Pei on Building Nothing's Cult Following](https://aipodcast.jasonlin.tech/e/carlpei-davidsen-2026/) — Carl Pei, David Senra, 2026-11-29
-- [Coding Is Solved: Now What Do We Do?](https://aipodcast.jasonlin.tech/e/simonwillison-lennyspo-2026b/) — Simon Willison, Lenny's Podcast, 2026-11-29
-- [Qwenputer: Building a Computer Inside an LLM with Yohei Nakajima](https://aipodcast.jasonlin.tech/e/yoheinakajima-latentsp-2026/) — Yohei Nakajima, Latent Space, 2026-11-29
-- [Inside the AI Training Data Market: Gabe Greenberg of G2i](https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/) — Gabe Greenberg, Latent Space, 2026-11-28
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

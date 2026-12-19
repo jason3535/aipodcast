@@ -1199,6 +1199,16 @@
 "why": "Eoin Hinchy 不在站内人物名单中，且该访谈虽为英文实质技术访谈，但主嘉宾未匹配名单。",
 "at": "2026-12-14"
 },
+"lclQ2oOmc5M|mjordan": {
+"t": "Michael B. Jordan on Being Loved Isn't Enough to Make It Work",
+"why": "视频里是演员 Michael B. Jordan（Jay Shetty 播客谈成长与成功），与 UC Berkeley 机器学习教授 Michael I. Jo",
+"at": "2026-12-16"
+},
+"w-qJVSKI0zk": {
+"t": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+"why": "多人圆桌（alphaXiv 三人 + 两位主持人），无单一主嘉宾，不符合收录标准",
+"at": "2026-12-15"
+},
 "jqqFdn_EB6E|jacobcoxon": {
 "t": "Daniela Amodei on Jacob Coxon, Jensen Huang, and Where She Differs From Dario",
 "why": "标题与简介显示主讲嘉宾是 Anthropic CEO Daniela Amodei，Jacob Coxon 只是被提及的话题人物，并非本集主要嘉宾。",
@@ -1222,11 +1232,6 @@
 "nskCXMm49i0|patrickmorgan": {
 "t": "\"Ethically GROTESQUE!\" Piers Morgan vs Sam Harris On Israel-Gaza, Joe Rogan, AI ",
 "why": "视频是 Piers Morgan 与 Sam Harris 的访谈，与档案中的设计工程师 Patrick Morgan（Sublime Security）无关，",
-"at": "2026-12-16"
-},
-"lclQ2oOmc5M|mjordan": {
-"t": "Michael B. Jordan on Being Loved Isn't Enough to Make It Work",
-"why": "视频里是演员 Michael B. Jordan（Jay Shetty 播客谈成长与成功），与 UC Berkeley 机器学习教授 Michael I. Jo",
 "at": "2026-12-16"
 },
 "1VSE7szTivg": {

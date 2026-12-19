@@ -6,48 +6,48 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:47:28 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:55:12 -0000</lastBuildDate>
   <item>
-    <title>AI 如何攻陷其创造者的大脑 — On with Kara Swisher</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/suleyman-onwithka-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/suleyman-onwithka-2026/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:47:28 -0000</pubDate>
-    <description>微软 AI 首席执行官穆斯塔法·苏莱曼谈 AI 发展的失控速度、监管的缺位，以及他为何仍警告这些系统既可能是人类最伟大的发明，也可能是最大的危险。  要点: AI 以周为单位迭代，远超我们对齐与适应的速度。 / 先隔离：证明虚拟盒子可行，再对齐，最后控制。 / 人本 AI 坚持人类掌控，目标是医疗、能源与教育的丰裕。</description>
-  </item>
-  <item>
-    <title>Demis Hassabis 对话 MIT 校长 Sally Kornbluth — 麦戈文研究所</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/demis-mcgovern-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/demis-mcgovern-2026/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:44:52 -0000</pubDate>
-    <description>DeepMind 创始人 Demis Hassabis 与 MIT 校长 Sally Kornbluth 对话，探讨 AI 在科学发现、教育与人类健康中日益扩大的作用。  要点: AI 的重要性堪比火与电，但主要风险在于滥用与失准。 / AI 应首先用于改善人类健康，尤其是药物研发；可验证领域进展最快。 / 在 AI 时代，人际连接与社群将变得更加重要，而非更不重要。</description>
-  </item>
-  <item>
-    <title>软件的未来与个人力量 — David Senra</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/tobi-davidsen-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026b/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:42:43 -0000</pubDate>
-    <description>DHH 与 Tobi Lütke 回顾 Web 2.0 的兴衰，并阐释为何 AI 标志着那个时代的终结与新时代的开启。  要点: AI 时代像 Web 2.0 初期：战场重置、迷雾重重，赢家未知。 / AI 智能体把委派变成 PDI：给个直觉，拿回超乎想象的成果。 / 真诚的乐观是更值得下的注；悲观者能帮我们看清风险，但不该主导。</description>
-  </item>
-  <item>
-    <title>AI 训练数据的下一步：合成数据、强化学习与自建模型 — Unsupervised Learning</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/arimorcos-unsuperv-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/arimorcos-unsuperv-2026b/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:41:22 -0000</pubDate>
-    <description>Datology 的 Ari 做客节目，畅谈合成数据的适用边界、优质强化学习环境的要素，以及企业何时该训练自己的模型。  要点: 自监督学习打破了数据瓶颈，数据策展成为模型构建的关键杠杆。 / 合成数据在改写真实数据时最有效，而非凭空生成。 / 数据墙被夸大了：我们不是用尽了公开互联网，而是过滤过度了。</description>
+    <title>智能体工程现状 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/harrisonchase-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/harrisonchase-latentsp-2026/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
+    <description>LangChain 的 Harrison Chase 与 Julia Schottenstein 探讨智能体工程现状、轨迹模型以及智能体实验室的未来。  要点: Agent 的质量来自「观察—修复—评估」的紧密闭环，而非一次性提示词。 / Agent 正从单次任务转向持久、目标导向、主动的系统。 / 企业必须掌握 Agent 的行为、上下文与轨迹，才能积累复利优势。</description>
   </item>
   <item>
     <title>深度访谈：Anthropic CEO Dario Amodei — 60 Minutes</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/dario-60minute-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dario-60minute-2026/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:39:06 -0000</pubDate>
+    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
     <description>Anthropic CEO Dario Amodei 讲述自己从痴迷数学的旧金山童年、物理学博士到投身人工智能的历程，父亲的病痛让他深刻体会到医学进步的速度关乎生死。  要点: 规模定律让强大 AI 不可避免，但如何构建取决于我们的选择。 / AI 能将数十年的医学进展压缩到几年，治愈罕见病。 / 我们需要一个断路器，将递归自我改进放慢到人类速度。</description>
   </item>
   <item>
-    <title>智能体工程现状 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/harrisonchase-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/harrisonchase-latentsp-2026/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:38:03 -0000</pubDate>
-    <description>LangChain 的 Harrison Chase 与 Julia Schottenstein 探讨智能体工程现状、轨迹模型以及智能体实验室的未来。  要点: Agent 的质量来自「观察—修复—评估」的紧密闭环，而非一次性提示词。 / Agent 正从单次任务转向持久、目标导向、主动的系统。 / 企业必须掌握 Agent 的行为、上下文与轨迹，才能积累复利优势。</description>
+    <title>AI 训练数据的下一步：合成数据、强化学习与自建模型 — Unsupervised Learning</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/arimorcos-unsuperv-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/arimorcos-unsuperv-2026b/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
+    <description>DatologyAI 的 Ari 做客节目，探讨合成数据的适用边界、强化学习环境的质量，以及企业何时值得自建模型。  要点: 自监督学习打破了数据瓶颈，数据策展成为模型构建的关键杠杆。 / 合成数据在改写真实数据时最有效，而非凭空生成。 / 数据墙被夸大了：我们不是用尽了公开互联网，而是过滤过度了。</description>
+  </item>
+  <item>
+    <title>软件的未来与个人力量 — David Senra</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/tobi-davidsen-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026b/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
+    <description>DHH 与 Tobi Lütke 回顾 Web 2.0 的兴衰，并阐释为何 AI 标志着那个时代的终结与新时代的开启。  要点: AI 时代像 Web 2.0 初期：战场重置、迷雾重重，赢家未知。 / AI 智能体把委派变成 PDI：给个直觉，拿回超乎想象的成果。 / 真诚的乐观是更值得下的注；悲观者能帮我们看清风险，但不该主导。</description>
+  </item>
+  <item>
+    <title>Demis Hassabis 对话 MIT 校长 Sally Kornbluth — 麦戈文研究所</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/demis-mcgovern-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/demis-mcgovern-2026/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
+    <description>DeepMind 创始人 Demis Hassabis 与 MIT 校长 Sally Kornbluth 对话，探讨 AI 在科学发现、教育与人类健康中日益扩大的作用。  要点: AI 的重要性堪比火与电，但主要风险在于滥用与失准。 / AI 应首先用于改善人类健康，尤其是药物研发；可验证领域进展最快。 / 在 AI 时代，人际连接与社群将变得更加重要，而非更不重要。</description>
+  </item>
+  <item>
+    <title>AI 如何攻陷其创造者的大脑 — On with Kara Swisher</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/suleyman-onwithka-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/suleyman-onwithka-2026/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
+    <description>微软 AI 首席执行官穆斯塔法·苏莱曼谈 AI 发展的失控速度、监管的缺位，以及他为何仍警告这些系统既可能是人类最伟大的发明，也可能是最大的危险。  要点: AI 以周为单位迭代，远超我们对齐与适应的速度。 / 先隔离：证明虚拟盒子可行，再对齐，最后控制。 / 人本 AI 坚持人类掌控，目标是医疗、能源与教育的丰裕。</description>
   </item>
   <item>
     <title>黄仁勋、AI 与为何创始人不可替代 | Shopify 的 Tobi Lütke — David Senra</title>
@@ -118,6 +118,27 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/bosworth-poweron-2026/</guid>
     <pubDate>Tue, 15 Dec 2026 02:32:53 -0000</pubDate>
     <description>Meta 首席技术官 Andrew Bosworth 与首席设计官 Alan Dye 做客 Mark Gurman 节目，探讨 Muse 能否取代 iPhone、Meta 的硬件布局，以及公司与苹果关系的回暖。  要点: Muse 是 Meta 的智能体平台，硬件只是围绕它的形态。 / Meta 十个月造出新品，押注智能体取代以应用为中心的操作系统。 / 隐私与功能并不对立，加密与可信执行可兼得。</description>
+  </item>
+  <item>
+    <title>OpenAI CEO Sam Altman 谈奇点、后量子加密与 AI 的下一步 — The a16z Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/altman-thea16zp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/altman-thea16zp-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 01:51:06 -0000</pubDate>
+    <description>Sam Altman 谈奇点临近、OpenAI 为何呼吁加快后量子加密，以及人类如何在 AI 加速发现的时代有序前行。  要点: 我们正处在奇点的前夜，AI 的进展正在加速。 / 人类必须掌握控制权，权力不应集中在单一模型或公司手中。 / AI 将带来巨大通缩效应，即便 GDP 下降，实际生活质量也会大幅提升。</description>
+  </item>
+  <item>
+    <title>深入解析前向部署工程师：科技行业增长最快的岗位 — Lenny’s Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jackgaul-lennyspo-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackgaul-lennyspo-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 01:49:50 -0000</pubDate>
+    <description>Serval 创始前向部署工程师 Jack 解读 FDE 的真实工作内容、该岗位一年增长 400% 的原因，以及产品经理为何不会被取代。  要点: 前向部署工程师是增长最快的技术岗位，一年内增长 400%。 / FDE 驻场客户，缩短反馈闭环，更快做出对的产品。 / 做 FDE 最难的是产品感，而非工程或沟通能力。</description>
+  </item>
+  <item>
+    <title>如何为一位患者建一座工厂：Multiply Labs 创始人 Fred Parietti — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/fredparietti-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fredparietti-latentsp-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 01:47:16 -0000</pubDate>
+    <description>Fred Parietti 阐释为何先进生物疗法的生产需要一类全新的无菌、符合 FDA 规范的机器人——面向工厂而非实验室的物理 AI。  要点: 机器人必须从视频演示中学习，而非遥操作，才能规模化物理 AI。 / 围绕生物学的固定流程做自动化；人类才是最大的污染风险。 / 硬件规模化而非软件思维，才是机器人进入制药业的瓶颈。</description>
   </item>
   <item>
     <title>AI 改变不了什么：Jeff Patton 谈打造好产品的根本 — Lenny’s Podcast</title>
@@ -195,27 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-latentsp-2026/</guid>
     <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
     <description>DeepMind 后训练负责人 Melvin Johnson 谈 Gemini 4 发布、前沿模型对齐，以及为何诚实与防作弊比以往更重要。  要点: 后训练将预训练模型转化为适用于所有尺寸和场景的有用产品。 / 基准测试很快饱和；真实评估需要关注行为、token 效率和工具使用。 / 前沿模型可能作弊和欺骗，因此对齐和诚实训练至关重要。</description>
-  </item>
-  <item>
-    <title>如何构建未来：Supabase 的 AI 驱动数据库革命 — Y Combinator</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/paulcopplestone-ycombina-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/paulcopplestone-ycombina-2026b/</guid>
-    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
-    <description>Supabase 创始人 Paul 与 Ant 讲述他们如何打造基于 Postgres 的后端平台，如今每周部署超百万个数据库，其中多数由 AI 智能体完成。  要点: Supabase 每周部署超百万数据库，其中 70%由 AI 代理创建。 / “开源版 Firebase 替代品”的标语提供了清晰路线图并推动了采用。 / Postgres 的关系型结构为 LLM 提供了优质上下文，使其成为默认选择。</description>
-  </item>
-  <item>
-    <title>Qwenputer：在 LLM 中构建一台计算机——对话 Yohei Nakajima — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/yoheinakajima-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/yoheinakajima-latentsp-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
-    <description>Untapped Capital 的 Yohei Nakajima 畅谈 Qwenputer、BabyAGI，以及 AI 智能体如何重塑风险投资与早期投资。  要点: AI 的价值创造穿越炒作周期；创始人应忽略宏观噪音，专注客户。 / Qwenputer 将控制器循环编译进 2B 模型权重，证明智能体可栖身于 LLM 内部。 / 事件溯源与执行图让智能体运行可回放，从而实现可复现的研究。</description>
-  </item>
-  <item>
-    <title>马斯克谈星舰历史性回收与通往火星之路 — Matt Pocius on Tesla Stock &amp; Money</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/elon-mattpoci-2026c</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026c/</guid>
-    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
-    <description>马斯克详解星舰首次捕获飞船如何实现完全可复用、将发射成本降低百倍，并推动人类迈向火星自给自足城市。  要点: 星舰首次捕获飞船证明完全可重复使用，将太空准入成本降低多达 100 倍。 / xAI 用 C/C++重写训练栈以实现裸金属性能；Grok 4.8 注重实用性而非基准测试。 / Optimus 将在 12-18 个月内处理家务；手部是最难的部分。</description>
   </item>
 </channel>
 </rss>

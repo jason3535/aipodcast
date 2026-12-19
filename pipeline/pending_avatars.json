@@ -16,5 +16,23 @@
   "from": "Latent Space",
   "added": "2026-12-17",
   "auto": true
+ },
+ {
+  "pid": "fredparietti",
+  "en": "Fred Parietti",
+  "zh": "弗雷德·帕里埃蒂",
+  "tiEn": "Cofounder & CEO, Multiply Labs",
+  "from": "Latent Space",
+  "added": "2026-12-15",
+  "auto": true
+ },
+ {
+  "pid": "jackgaul",
+  "en": "Jack Gaul",
+  "zh": "杰克·高尔",
+  "tiEn": "Lead Deployed Software Engineer, Serval",
+  "from": "Lenny’s Podcast",
+  "added": "2026-12-15",
+  "auto": true
  }
 ]
