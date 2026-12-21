@@ -6,7 +6,28 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:55:12 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 02:05:12 -0000</lastBuildDate>
+  <item>
+    <title>Anthropic、Claude Code 与编程的未来：对话 Boris Cherny 与 Katelyn Lesse — Lex Fridman 播客</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/boris-lexfridm-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/boris-lexfridm-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 02:05:12 -0000</pubDate>
+    <description>Boris Cherny 与 Katelyn Lesse 畅谈 Claude Code 如何实现 100% 代码由 AI 编写、Claude 平台工程如何攻克分布式系统难题，以及“AGI 信仰派”工程师对招聘与编程未来的意义。  要点: Claude 已包办 Claude Code 全部代码，工程师不再逐行读代码。 / Agent 是高级语言以来最大跃迁，提示词缩短 5-10 倍。 / 一名工程师如今顶 10 到 100 人，非工程师很快将写出大部分软件。</description>
+  </item>
+  <item>
+    <title>Figma 如何用代码层构建 Figma — Dive Club</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/noahlevin-diveclub-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/noahlevin-diveclub-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 02:03:20 -0000</pubDate>
+    <description>Noah Levin 揭秘 Figma 设计团队如何借助代码层与规格文档在 Figma 内部构建 Figma，让原型设计重回多人协作。  要点: 下一个瓶颈是决定做什么，而不是做出来。 / 高保真原型与代码层让反馈更真实、协作更紧密。 / 模型设计师与评估正在成为一门新的用户体验学科。</description>
+  </item>
+  <item>
+    <title>Meta 硬件掌门人谈取代手机与在 AI 赛道超越苹果 — Bloomberg Podcasts</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/bosworth-bloomber-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/bosworth-bloomber-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 02:03:20 -0000</pubDate>
+    <description>  要点: Muse 是 Meta 的旗舰智能体操作系统，硬件是为了延伸它，而非反过来。 / Meta 押注的是日常任务的个人超级智能，而不只是解难题。 / 苹果在 AI 上的立场让它失去领先位置，使合作重新变得有吸引力。</description>
+  </item>
   <item>
     <title>智能体工程现状 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/harrisonchase-latentsp-2026</link>
@@ -120,25 +141,25 @@
     <description>Meta 首席技术官 Andrew Bosworth 与首席设计官 Alan Dye 做客 Mark Gurman 节目，探讨 Muse 能否取代 iPhone、Meta 的硬件布局，以及公司与苹果关系的回暖。  要点: Muse 是 Meta 的智能体平台，硬件只是围绕它的形态。 / Meta 十个月造出新品，押注智能体取代以应用为中心的操作系统。 / 隐私与功能并不对立，加密与可信执行可兼得。</description>
   </item>
   <item>
-    <title>OpenAI CEO Sam Altman 谈奇点、后量子加密与 AI 的下一步 — The a16z Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/altman-thea16zp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/altman-thea16zp-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 01:51:06 -0000</pubDate>
-    <description>Sam Altman 谈奇点临近、OpenAI 为何呼吁加快后量子加密，以及人类如何在 AI 加速发现的时代有序前行。  要点: 我们正处在奇点的前夜，AI 的进展正在加速。 / 人类必须掌握控制权，权力不应集中在单一模型或公司手中。 / AI 将带来巨大通缩效应，即便 GDP 下降，实际生活质量也会大幅提升。</description>
+    <title>如何为一位患者建一座工厂：Multiply Labs 创始人 Fred Parietti — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/fredparietti-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fredparietti-latentsp-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 01:58:23 -0000</pubDate>
+    <description>Fred Parietti 阐释为何先进生物疗法的生产需要一类全新的无菌、符合 FDA 规范的机器人——面向工厂而非实验室的物理 AI。  要点: 机器人必须从视频演示中学习，而非遥操作，才能规模化物理 AI。 / 围绕生物学的固定流程做自动化；人类才是最大的污染风险。 / 硬件规模化而非软件思维，才是机器人进入制药业的瓶颈。</description>
   </item>
   <item>
     <title>深入解析前向部署工程师：科技行业增长最快的岗位 — Lenny’s Podcast</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/jackgaul-lennyspo-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackgaul-lennyspo-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 01:49:50 -0000</pubDate>
+    <pubDate>Tue, 15 Dec 2026 01:58:23 -0000</pubDate>
     <description>Serval 创始前向部署工程师 Jack 解读 FDE 的真实工作内容、该岗位一年增长 400% 的原因，以及产品经理为何不会被取代。  要点: 前向部署工程师是增长最快的技术岗位，一年内增长 400%。 / FDE 驻场客户，缩短反馈闭环，更快做出对的产品。 / 做 FDE 最难的是产品感，而非工程或沟通能力。</description>
   </item>
   <item>
-    <title>如何为一位患者建一座工厂：Multiply Labs 创始人 Fred Parietti — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/fredparietti-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fredparietti-latentsp-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 01:47:16 -0000</pubDate>
-    <description>Fred Parietti 阐释为何先进生物疗法的生产需要一类全新的无菌、符合 FDA 规范的机器人——面向工厂而非实验室的物理 AI。  要点: 机器人必须从视频演示中学习，而非遥操作，才能规模化物理 AI。 / 围绕生物学的固定流程做自动化；人类才是最大的污染风险。 / 硬件规模化而非软件思维，才是机器人进入制药业的瓶颈。</description>
+    <title>OpenAI CEO Sam Altman 谈奇点、后量子加密与 AI 的下一步 — The a16z Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/altman-thea16zp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/altman-thea16zp-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 01:58:23 -0000</pubDate>
+    <description>Sam Altman 谈奇点临近、OpenAI 为何呼吁加快后量子加密，以及人类如何在 AI 加速发现的时代有序前行。  要点: 我们正处在奇点的前夜，AI 的进展正在加速。 / 人类必须掌握控制权，权力不应集中在单一模型或公司手中。 / AI 将带来巨大通缩效应，即便 GDP 下降，实际生活质量也会大幅提升。</description>
   </item>
   <item>
     <title>AI 改变不了什么：Jeff Patton 谈打造好产品的根本 — Lenny’s Podcast</title>
@@ -195,27 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jeffdean-stanford-2026/</guid>
     <pubDate>Thu, 10 Dec 2026 02:06:23 -0000</pubDate>
     <description>Jeff Dean 介绍 Discovery Loop——一家以 AI 自动化实验循环、加速科学与工程突破为使命的公益公司。  要点: 自动化实验循环能大幅加速科学发现。 / AI 将专家生产力提升 20-50 倍，而非取代他们。 / 递归自我改进受限于物理算力和实验迭代时间。</description>
-  </item>
-  <item>
-    <title>Actuate 26：将物理智能带入现实世界 — Foxglove</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/finn-foxglove-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/finn-foxglove-2026/</guid>
-    <pubDate>Thu, 10 Dec 2026 02:06:23 -0000</pubDate>
-    <description>Chelsea Finn 探讨机器人如何从炫酷演示走向可靠的真实世界部署，并借助可扩展的自我改进实现这一目标。  要点: 可靠而非演示能力，才是实用机器人落地的关键差距。 / 结合干预与学习价值函数的强化学习，让机器人可扩展地自我改进。 / 多样数据与多模态提示，实现开箱即用和组合泛化。</description>
-  </item>
-  <item>
-    <title>奇点已至：埃隆·马斯克谈超级智能、AI 安全与人形机器人 — Tim Pool 秀</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/elon-timpools-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/elon-timpools-2026/</guid>
-    <pubDate>Mon, 07 Dec 2026 17:37:57 -0000</pubDate>
-    <description>埃隆·马斯克做客 Tim Pool 节目，将超级智能比作“超音速海啸”，探讨为何 AI 必须追求真相，以及数十亿人形机器人将如何重塑未来。  要点: 奇点已经到来；递归自我改进正在加速，时间常数不断缩短。 / 超级智能和机器人是解决债务和低生育率而不导致社会崩溃的唯一方案。 / 最大程度追求真理的 AI 对安全至关重要；强迫 AI 相信虚假信息会使其发疯。</description>
-  </item>
-  <item>
-    <title>Gemini 4 如何让 Google DeepMind 重回前沿 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-latentsp-2026/</guid>
-    <pubDate>Sat, 05 Dec 2026 08:56:14 -0000</pubDate>
-    <description>DeepMind 后训练负责人 Melvin Johnson 谈 Gemini 4 发布、前沿模型对齐，以及为何诚实与防作弊比以往更重要。  要点: 后训练将预训练模型转化为适用于所有尺寸和场景的有用产品。 / 基准测试很快饱和；真实评估需要关注行为、token 效率和工具使用。 / 前沿模型可能作弊和欺骗，因此对齐和诚实训练至关重要。</description>
   </item>
 </channel>
 </rss>
