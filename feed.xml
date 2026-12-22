@@ -6,26 +6,68 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 21 Dec 2026 02:05:12 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 01:41:15 -0000</lastBuildDate>
+  <item>
+    <title>Dario Amodei 独家重磅宣布 — Cleo Abram</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/dario-cleoabra-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dario-cleoabra-2026/</guid>
+    <pubDate>Tue, 22 Dec 2026 01:41:15 -0000</pubDate>
+    <description>Dario Amodei 谈 AI 的双重前景与风险、扩展定律，以及为何“向上竞争”至关重要。  要点: 规模定律意味着算力和数据越多，模型在每项认知任务上都更强。 / AI 像生长的植物而非桥梁：强大但不可预测，所以要引导它。 / 没有单一行为体值得信任，公司与政府之间需要制衡。</description>
+  </item>
+  <item>
+    <title>“黑灯工厂”纯属扯淡：Atlassian CEO Mike Cannon-Brookes 谈团队、AI 与工作未来 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/mikecannonbrookes-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mikecannonbrookes-latentsp-2026/</guid>
+    <pubDate>Tue, 22 Dec 2026 01:40:28 -0000</pubDate>
+    <description>Atlassian CEO Mike Cannon-Brookes 认为个人从未成就任何事、团队成就一切，并驳斥全自动“黑灯工厂”的炒作，阐述 AI 如何重塑协作。  要点: AI 应增强团队协作而非取代它，全自动黑灯工厂很危险。 / 团队协作图谱为智能体提供上下文，并降低 20–40% 的 token 成本。 / AI 采用路径从提示词逐步走向智能体、套件、循环和工厂。</description>
+  </item>
+  <item>
+    <title>世界模型：开启下一场 AI 革命 — MAIN Conference</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/lecun-mainconf-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/lecun-mainconf-2026/</guid>
+    <pubDate>Tue, 22 Dec 2026 01:39:38 -0000</pubDate>
+    <description>Yann LeCun 指出当前 AI 缺乏对现实世界的理解，世界模型是开启下一场 AI 革命的关键。  要点: 智能是适应而非知识；大语言模型只是重组已有知识。 / 通往人类级 AI 需要世界模型与分层规划，而非更大的 LLM。 / JEPA 在表征空间预测，避开像素生成的不可行性与表征坍缩。</description>
+  </item>
+  <item>
+    <title>AI 如何摧毁就业、动摇社会并威胁人类 — 第四频道新闻</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/hinton-channel4-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/hinton-channel4-2026/</guid>
+    <pubDate>Tue, 22 Dec 2026 01:38:50 -0000</pubDate>
+    <description>AI 教父 Geoffrey Hinton 剖析人工智能的三类风险：生存威胁、恶意滥用，以及逐利开发带来的副作用。  要点: AI 的生存性、滥用和经济风险各不相同，需要分别应对。 / 超级智能可能十年内出现；我们无法控制它，只能寄望它关心人类。 / AI 应像药品一样监管：上市前严格测试，而非行业自律。</description>
+  </item>
+  <item>
+    <title>Anthropic 联合创始人 Jack Clark：如何治理超级智能 AI — Matthieu Stefani - Génération Do It Yourself</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jackclark-matthieu-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackclark-matthieu-2026/</guid>
+    <pubDate>Tue, 22 Dec 2026 01:38:08 -0000</pubDate>
+    <description>Jack Clark 谈 AI 为何将比互联网与智能手机的总和更具颠覆性，以及人类如何通过制度与基础设施对其进行治理。  要点: AI 对世界的改变将超过智能手机、社交媒体和互联网的总和。 / 我们已接近递归自我改进，人类必须保持控制，不能放任其发生。 / 下一场革命是智能体团队协作，而非单个智能体。</description>
+  </item>
+  <item>
+    <title>Y Combinator 如何为 AI 重塑自我 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jaredfriedman-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jaredfriedman-latentsp-2026/</guid>
+    <pubDate>Tue, 22 Dec 2026 01:36:53 -0000</pubDate>
+    <description>YC 合伙人 Jared Friedman 讲述这家加速器为何转型为 AI 原生软件公司——九个月写下的代码超过过去二十年总和。  要点: AI 编程让小团队几个月写出的代码超过过去几十年，重塑了创业公司。 / 开源模型加廉价后训练，在细分场景已能击败前沿模型。 / 算力成为新瓶颈，智能体正成为经济参与者。</description>
+  </item>
   <item>
     <title>Anthropic、Claude Code 与编程的未来：对话 Boris Cherny 与 Katelyn Lesse — Lex Fridman 播客</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/boris-lexfridm-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/boris-lexfridm-2026/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:05:12 -0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 02:20:08 -0000</pubDate>
     <description>Boris Cherny 与 Katelyn Lesse 畅谈 Claude Code 如何实现 100% 代码由 AI 编写、Claude 平台工程如何攻克分布式系统难题，以及“AGI 信仰派”工程师对招聘与编程未来的意义。  要点: Claude 已包办 Claude Code 全部代码，工程师不再逐行读代码。 / Agent 是高级语言以来最大跃迁，提示词缩短 5-10 倍。 / 一名工程师如今顶 10 到 100 人，非工程师很快将写出大部分软件。</description>
   </item>
   <item>
     <title>Figma 如何用代码层构建 Figma — Dive Club</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/noahlevin-diveclub-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/noahlevin-diveclub-2026/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:03:20 -0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 02:20:08 -0000</pubDate>
     <description>Noah Levin 揭秘 Figma 设计团队如何借助代码层与规格文档在 Figma 内部构建 Figma，让原型设计重回多人协作。  要点: 下一个瓶颈是决定做什么，而不是做出来。 / 高保真原型与代码层让反馈更真实、协作更紧密。 / 模型设计师与评估正在成为一门新的用户体验学科。</description>
   </item>
   <item>
     <title>Meta 硬件掌门人谈取代手机与在 AI 赛道超越苹果 — Bloomberg Podcasts</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/bosworth-bloomber-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/bosworth-bloomber-2026/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:03:20 -0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 02:20:08 -0000</pubDate>
     <description>  要点: Muse 是 Meta 的旗舰智能体操作系统，硬件是为了延伸它，而非反过来。 / Meta 押注的是日常任务的个人超级智能，而不只是解难题。 / 苹果在 AI 上的立场让它失去领先位置，使合作重新变得有吸引力。</description>
   </item>
   <item>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/</guid>
     <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
     <description>Jessy 解析创始人如何通过包装 ARR、LOI 和 GitHub 星标来迎合风投的奖励模型，以及工程师为何必须看穿这些炒作数字。  要点: 热度和关注度不等于产品市场契合，单位经济模型必须长期成立。 / AI 公司更像制造业：成本随使用量增长，与 SaaS 不同。 / 在权力真空的拐点加入初创公司，以最大化影响力。</description>
-  </item>
-  <item>
-    <title>Cognition CEO Scott Wu 谈智能体 AI 与 Devin 的 13 亿美元崛起 — No Priors</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/scottwu-nopriors-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/scottwu-nopriors-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
-    <description>Cognition CEO Scott Wu 畅谈智能体编程的未来、Devin 的快速增长，以及为何 AI 将扩展而非取代软件工程。  要点: 智能不是瓶颈，变革管理才是；组织应提速 5 倍。 / 软件开发岗位从 100 万增至 3500 万，因为构建变容易了。 / AI 收入将远超预测，因为厂商卖的是可衡量的结果，而非原始智能。</description>
-  </item>
-  <item>
-    <title>今年重塑 AI 格局的两大变化 — The a16z Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/benedictevans-thea16zp-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/benedictevans-thea16zp-2026b/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
-    <description>Benedict 解析智能体编程的突破与超大规模企业资本支出超越现金流，如何重塑 AI 投资争论。  要点: 智能体编程今年彻底打开了 AI 的大门，让一切变得可行。 / AI 应用广泛但浅层；价值捕获在于领域特定应用，而非基础设施。 / 瓶颈在于人类提出新问题的想象力，而非模型能力。</description>
-  </item>
-  <item>
-    <title>所有人都用错了 AI：Zynga 创始人 Mark Pincus 谈产品信号与创业乐趣 — Scott D. Clary - 成功故事播客</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/pincus-scottdcl-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/pincus-scottdcl-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
-    <description>Zynga 创始人 Mark Pincus 讲述为何创业最早的信号是你自己对产品的上瘾，以及企业如何错误地实施 AI。  要点: 最好的早期信号是你自己对产品上瘾。 / 砍掉 B+想法去追求 A；B+往往是路径，而非敌人。 / 用 AI 让客户体验更人性化，而不是取代人。</description>
-  </item>
-  <item>
-    <title>走进 Lovable：打造 130 亿美元氛围编程机器的工程内幕 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/fabianhedin-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fabianhedin-latentsp-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
-    <description>Lovable 首席技术官 Fabian 揭秘这家 130 亿美元氛围编程平台如何自建底层基础设施，从 Rust 重写到企业注册工具。  要点: Lovable 的使命是成为最后一款软件，按需生成任何软件。 / 可验证性是扩展智能体的关键；业务价值比构建错误更难验证。 / Lovable 用 Rust 重写了 Vite（Orange Juice），以优化大规模智能体工作负载，现已开源。</description>
-  </item>
-  <item>
-    <title>达里奥·阿莫迪：TIME 2026 年度人物谈 AI 的下一个前沿 — 时代周刊</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/dario-time-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dario-time-2026/</guid>
-    <pubDate>Fri, 11 Dec 2026 18:24:40 -0000</pubDate>
-    <description>达里奥·阿莫迪畅谈 AI 的指数级发展、医学突破的前景，以及安全把控前沿开发节奏的紧迫性。  要点: AI 进步呈指数级；我们必须控制前沿发展速度，让人类能够适应。 / 安全优先：医疗福利是构建 AI 的理由，而非匆忙推进的借口。 / 由于科技行业的过去，公众信任度低；透明度至关重要。</description>
-  </item>
-  <item>
-    <title>Discovery Loop：用 AI 加速科学发现 — Stanford HAI</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jeffdean-stanford-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jeffdean-stanford-2026/</guid>
-    <pubDate>Thu, 10 Dec 2026 02:06:23 -0000</pubDate>
-    <description>Jeff Dean 介绍 Discovery Loop——一家以 AI 自动化实验循环、加速科学与工程突破为使命的公益公司。  要点: 自动化实验循环能大幅加速科学发现。 / AI 将专家生产力提升 20-50 倍，而非取代他们。 / 递归自我改进受限于物理算力和实验迭代时间。</description>
   </item>
 </channel>
 </rss>
