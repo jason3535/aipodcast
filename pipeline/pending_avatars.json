@@ -34,22 +34,5 @@
   "from": "Lenny’s Podcast",
   "added": "2026-12-15",
   "auto": true
- },
- {
-  "pid": "mikecannonbrookes",
-  "en": "Mike Cannon-Brookes",
-  "zh": "迈克·坎农-布鲁克斯",
-  "tiEn": "Co-CEO, Atlassian",
-  "from": "Latent Space",
-  "added": "2026-12-22"
- },
- {
-  "pid": "jaredfriedman",
-  "en": "Jared Friedman",
-  "zh": "贾里德·弗里德曼",
-  "tiEn": "Partner, Y Combinator",
-  "from": "Latent Space",
-  "added": "2026-12-22",
-  "auto": true
  }
 ]
