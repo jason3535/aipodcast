@@ -19,6 +19,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from io import BytesIO
 from pathlib import Path
+from collections import Counter as _Counter
 
 def _pick(r):
     """取 choices[0] 的 JSON 内容。finish_reason=="length" 说明被 max_tokens 截断,
@@ -34,6 +35,10 @@ BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
 HTML = ROOT / "app.js"  # 2026-07-25 起:数据/逻辑已从 index.html 拆到独立 app.js(首屏瘦身,外链 defer 加载)
 LOG = BASE / "auto_refresh.log"
+sys.path.insert(0, str(BASE))
+import ytauth   # YouTube 登录态(2026-12-24),说明见 pipeline/ytauth.py
+# meta() 失败统计:2026-12-23/24 详情抓取全挂却只报「没有新内容」,现在失败要被看见
+META_STATS = _Counter()
 KEY = os.environ.get("DEEPSEEK_API_KEY")
 DS_URL = "https://api.deepseek.com/chat/completions"
 HDR = {"User-Agent": "Mozilla/5.0"}
@@ -130,7 +135,7 @@ def load_state():
 # ---- yt-dlp ----
 def flat(q):
     try:
-        d = json.loads(subprocess.run(["yt-dlp", "--skip-download", "--no-warnings", "--flat-playlist",
+        d = json.loads(subprocess.run(["yt-dlp", *ytauth.args(), "--skip-download", "--no-warnings", "--flat-playlist",
             "--dump-single-json", f"ytsearch10:{q}"], capture_output=True, text=True, timeout=110).stdout) or {}
         return [e for e in (d.get("entries") or []) if e]
     except Exception: return []
@@ -153,8 +158,13 @@ def page_subs(vid):
 
 def meta(vid):
     try:
-        d = json.loads(subprocess.run(["yt-dlp", "--skip-download", "--no-warnings", "-J",
-            f"https://youtu.be/{vid}"], capture_output=True, text=True, timeout=50).stdout)
+        r = subprocess.run(["yt-dlp", *ytauth.args(), "--skip-download", "--no-warnings", "-J",
+            f"https://youtu.be/{vid}"], capture_output=True, text=True, timeout=50)
+        d = json.loads(r.stdout) if r.stdout.strip() else None
+        if not isinstance(d, dict):
+            META_STATS[ytauth.classify(r.stderr)] += 1
+            return None
+        META_STATS["ok"] += 1
         ac = d.get("automatic_captions") or {}
         return {"vid": vid, "date": d.get("upload_date") or "", "ch": (d.get("channel") or "").strip(),
                 "dur": d.get("duration") or 0, "t": d.get("title") or "",
@@ -162,7 +172,9 @@ def meta(vid):
                 "subs": d.get("channel_follower_count"),
                 "cap": "en" in ac,
                 "origlang": orig_lang(d, ac)}
-    except Exception: return None
+    except Exception:
+        META_STATS["timeout/异常"] += 1
+        return None
 
 
 def orig_lang(d, ac):
@@ -465,7 +477,7 @@ def discover_channels(people, vids, days, per_channel_cap=2):
     plan = []
     for pod_en, url, core in CHANNELS:
         try:
-            d = json.loads(subprocess.run(["yt-dlp", "--skip-download", "--no-warnings", "--flat-playlist",
+            d = json.loads(subprocess.run(["yt-dlp", *ytauth.args(), "--skip-download", "--no-warnings", "--flat-playlist",
                 "--playlist-end", "10", "--dump-single-json", url],
                 capture_output=True, text=True, timeout=110).stdout) or {}
             entries = [e for e in (d.get("entries") or []) if e]
@@ -841,6 +853,11 @@ def main():
 
     if not a.dry_run: sync_start()
     base = run_cmd(["git", "rev-parse", "HEAD"])[1].strip()   # 站点验证失败时 master 退回这里
+    # 先确认 YouTube 抓得动(顺带让 yt-dlp 把轮换后的 cookie 写回主文件)。抓不动就别跑 20 分钟再报「没有新内容」
+    ok, why = ytauth.preflight()
+    log(f"YouTube 预检:{why}")
+    if not ok:
+        notify("YouTube 抓取不可用,本轮跳过", why); return
     st = load_state()
     log(f"在站:{len(st['people'])} 人 / {len(st['vids'])} 期")
     if a.channels_only:
@@ -857,6 +874,12 @@ def main():
         if x["vid"] in seen or cnt[x["pid"]] >= 2: continue
         seen.add(x["vid"]); cnt[x["pid"]] += 1; uniq.append(x)
     plan = uniq[:a.max]
+    tried = sum(META_STATS.values()); bad = tried - META_STATS["ok"]
+    log(f"视频详情抓取:{tried} 次,失败 {bad}" + (f"({dict((k, v) for k, v in META_STATS.items() if k != 'ok')})" if bad else ""))
+    if bad >= 5 and bad > tried * 0.5:
+        # 失败过半时「计划收录 0 期」不可信 —— 不是没有新内容,是抓不动
+        notify("YouTube 详情抓取大面积失败", f"{bad}/{tried} 次失败 {dict(META_STATS)},本轮结果不可信;"
+               "若是 bot 类,在终端运行 bash pipeline/refresh_yt_cookies.sh")
     log(f"选题闸门通过、计划收录 {len(plan)} 期:" + ", ".join(f"{x['pid']}({x['date']})" for x in plan))
 
     if a.dry_run:

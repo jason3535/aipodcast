@@ -68,6 +68,8 @@ def _proxy_args(force_direct=False):
     px = "" if force_direct else os.environ.get("YTDLP_PROXY", "http://127.0.0.1:7890")
     return ["--proxy", px]
 
+import ytauth   # YouTube 登录态(2026-12-24),说明见 pipeline/ytauth.py
+
 def vid_of(url):
     m = re.search(r"(?:v=|youtu\.be/|/shorts/|/embed/)([\w-]{11})", url)
     return m.group(1) if m else url
@@ -77,7 +79,7 @@ def yt_meta(url):
     # YouTube 会对密集请求限流,-J 返回空/`null` 会让旧代码 d.get 崩溃。重试 + 兜底(非致命)。
     for a in range(3):
         try:
-            out = subprocess.run(["yt-dlp", *_proxy_args(), "--skip-download", "--no-warnings", "-J", url],
+            out = subprocess.run(["yt-dlp", *_proxy_args(), *ytauth.args(), "--skip-download", "--no-warnings", "-J", url],
                                  capture_output=True, text=True, timeout=90).stdout
             d = json.loads(out) if out.strip() else None
             if isinstance(d, dict):
@@ -100,7 +102,7 @@ def get_subs(url):
     global SUB_END_MIN
     for attempt in range(4):   # 第 4 次(attempt==3)绕过代理直连
         with tempfile.TemporaryDirectory() as td:
-            subprocess.run(["yt-dlp", *_proxy_args(force_direct=(attempt == 3)), "--skip-download", "--ignore-errors", "--write-subs", "--write-auto-subs", "--sub-lang", "en-US-orig,en-orig,en-US,en-GB,en",   # 2026-09-24:各语言轨走不同端点,en 被 429 时 en-US-orig 往往仍可下。必须 --ignore-errors:yt-dlp 默认一条轨失败就中止整个视频,后面的轨轮不到
+            subprocess.run(["yt-dlp", *_proxy_args(force_direct=(attempt == 3)), *ytauth.args(), "--skip-download", "--ignore-errors", "--write-subs", "--write-auto-subs", "--sub-lang", "en-US-orig,en-orig,en-US,en-GB,en",   # 2026-09-24:各语言轨走不同端点,en 被 429 时 en-US-orig 往往仍可下。必须 --ignore-errors:yt-dlp 默认一条轨失败就中止整个视频,后面的轨轮不到
                 "--sub-format", "vtt", "--sleep-subtitles", "2", "-o", f"{td}/s.%(ext)s", url],
                 capture_output=True, timeout=180)
             v = list(Path(td).glob("*.vtt"))
