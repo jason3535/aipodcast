@@ -3,14 +3,14 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 387 位人物 / 957 期访谈
+规模: 390 位人物 / 963 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
 - [Elon Musk / 埃隆·马斯克](https://aipodcast.jasonlin.tech/pp/elon/): Founder, xAI — 28 期
 - [Sam Altman / 萨姆·奥尔特曼](https://aipodcast.jasonlin.tech/pp/altman/): CEO, OpenAI — 28 期
 - [Dario Amodei / 达里奥·阿莫迪](https://aipodcast.jasonlin.tech/pp/dario/): CEO, Anthropic — 21 期
-- [Jensen Huang / 黄仁勋](https://aipodcast.jasonlin.tech/pp/jensen/): Founder & CEO, NVIDIA — 18 期
+- [Jensen Huang / 黄仁勋](https://aipodcast.jasonlin.tech/pp/jensen/): Founder & CEO, NVIDIA — 19 期
 - [Greg Brockman / 格雷格·布罗克曼](https://aipodcast.jasonlin.tech/pp/brockman/): President & Co-founder, OpenAI — 15 期
 - [Demis Hassabis / 杰米斯·哈萨比斯](https://aipodcast.jasonlin.tech/pp/demis/): CEO, Google DeepMind — 14 期
 - [Cristiano Amon / 克里斯蒂亚诺·安蒙](https://aipodcast.jasonlin.tech/pp/cristianoamon/): President & CEO, Qualcomm — 14 期
@@ -65,6 +65,8 @@
 - [Bret Taylor / 布雷特·泰勒](https://aipodcast.jasonlin.tech/pp/brettaylor/): Co-founder & CEO of Sierra; Chairman of the Board, OpenAI — 4 期
 - [Zico Kolter / 齐科·科尔特](https://aipodcast.jasonlin.tech/pp/kolter/): Professor, CMU · OpenAI board — 4 期
 - [Gustav Söderström / 古斯塔夫·瑟德斯特伦](https://aipodcast.jasonlin.tech/pp/gustav/): Co-President & CPTO, Spotify — 4 期
+- [Sergey Levine / 谢尔盖·莱文](https://aipodcast.jasonlin.tech/pp/slevine/): Professor, UC Berkeley; co-founder, Physical Intelligence — 3 期
+- [Melvin Johnson / 梅尔文·约翰逊](https://aipodcast.jasonlin.tech/pp/melvinjohnson/): Engineer, Google DeepMind — 3 期
 - [Aaron Levie / 亚伦·莱维](https://aipodcast.jasonlin.tech/pp/aaronlevie/): Cofounder and CEO, Box — 3 期
 - [Nate Parrott / 内特·帕罗特](https://aipodcast.jasonlin.tech/pp/nateparrott/): Designer at Anthropic — 3 期
 - [Max Jaderberg / 马克斯·亚德伯格](https://aipodcast.jasonlin.tech/pp/jaderberg/): Chief AI Officer · Isomorphic Labs — 3 期
@@ -99,7 +101,6 @@
 - [Jack Clark / 杰克·克拉克](https://aipodcast.jasonlin.tech/pp/jackclark/): Co-founder & Head of Policy, Anthropic — 2 期
 - [Patrick Collison / 帕特里克·科里森](https://aipodcast.jasonlin.tech/pp/collison/): Co-founder & CEO, Stripe — 2 期
 - [Jacob Lauritzen / 雅各布·劳里岑](https://aipodcast.jasonlin.tech/pp/jacoblauritzen/): CTO, Legora — 2 期
-- [Melvin Johnson / 梅尔文·约翰逊](https://aipodcast.jasonlin.tech/pp/melvinjohnson/): Engineer, Google DeepMind — 2 期
 - [Ari Morcos / 阿里·莫尔科斯](https://aipodcast.jasonlin.tech/pp/arimorcos/): CEO of Datology AI, former Meta AI researcher — 2 期
 - [John Ternus / 约翰·特努斯](https://aipodcast.jasonlin.tech/pp/johnternus/): CEO, Apple — 2 期
 - [Tobi Lütke / 托比·卢特克](https://aipodcast.jasonlin.tech/pp/tobi/): Co-founder & CEO, Shopify — 2 期
@@ -139,7 +140,6 @@
 - [Tom McGrath / 汤姆·麦格拉思](https://aipodcast.jasonlin.tech/pp/tommcgrath/): Co-founder & Chief Scientist, Goodfire — 2 期
 - [Justin Johnson / 贾斯汀·约翰逊](https://aipodcast.jasonlin.tech/pp/justinjohnson/): Co-founder, World Labs — 2 期
 - [Max Welling / 马克斯·韦林](https://aipodcast.jasonlin.tech/pp/maxwelling/): Co-founder & CTO, CuspAI; Professor, University of Amsterdam — 2 期
-- [Sergey Levine / 谢尔盖·莱文](https://aipodcast.jasonlin.tech/pp/slevine/): Professor, UC Berkeley; co-founder, Physical Intelligence — 2 期
 - [Michael Kratsios / 迈克尔·克拉齐奥斯](https://aipodcast.jasonlin.tech/pp/michaelkratsios/): Director, White House Office of Science and Technology Policy — 2 期
 - [Max Hodak / 马克斯·霍达克](https://aipodcast.jasonlin.tech/pp/maxhodak/): CEO of Science — 2 期
 - [Ian Silber / 伊恩·西尔伯](https://aipodcast.jasonlin.tech/pp/iansilber/): Head of Product Design, OpenAI — 2 期
@@ -170,6 +170,9 @@
 - [Nad Chishtie / 纳德·奇什蒂](https://aipodcast.jasonlin.tech/pp/nadchishtie/): Founding Designer & Head of Design, Lovable — 2 期
 - [Michael Truell / 迈克尔·特鲁埃尔](https://aipodcast.jasonlin.tech/pp/truell/): Co-founder & CEO, Cursor — 2 期
 - [Pieter Abbeel / 彼得·阿贝尔](https://aipodcast.jasonlin.tech/pp/abbeel/): Professor, UC Berkeley — 2 期
+- [Daksh Gupta / 达克什·古普塔](https://aipodcast.jasonlin.tech/pp/dakshgupta/): CEO, Greptile — 1 期
+- [Joel Califa / 乔尔·卡利法](https://aipodcast.jasonlin.tech/pp/joelcalifa/): Product Designer, Independent — 1 期
+- [Jack Brody / 杰克·布罗迪](https://aipodcast.jasonlin.tech/pp/jackbrody/): Chief Product Officer, Suno — 1 期
 - [Jared Friedman / 贾里德·弗里德曼](https://aipodcast.jasonlin.tech/pp/jaredfriedman/): Partner, Y Combinator — 1 期
 - [Mike Cannon-Brookes / 迈克·坎农-布鲁克斯](https://aipodcast.jasonlin.tech/pp/mikecannonbrookes/): Co-CEO, Atlassian — 1 期
 - [Alex Cornell / 亚历克斯·康奈尔](https://aipodcast.jasonlin.tech/pp/alexcornell/): Product Designer, Meta — 1 期
@@ -396,6 +399,12 @@
 - [Albert Gu / 阿尔伯特·顾](https://aipodcast.jasonlin.tech/pp/albertgu/): Assistant Professor, CMU; Co-founder, Cartesia — 1 期
 
 ## 最新访谈 Latest episodes
+- [The Death of Human Code Review? Greptile CEO Daksh Gupta on Automating Code Validation](https://aipodcast.jasonlin.tech/e/dakshgupta-latentsp-2026/) — Daksh Gupta, Latent Space, 2026-12-24
+- [Are the Big Labs About to Eat Robotics? – Sergey Levine](https://aipodcast.jasonlin.tech/e/slevine-dwarkesh-2026/) — Sergey Levine, Dwarkesh Patel, 2026-12-22
+- [A Conversation with Jensen Huang: Rebuilding Trust Through Action](https://aipodcast.jasonlin.tech/e/jensen-nopriors-2026/) — Jensen Huang, No Priors: AI, Machine Learning, Tech, & Startups, 2026-12-22
+- [Joel Califa: Designing a Portfolio as a SaaS Product](https://aipodcast.jasonlin.tech/e/joelcalifa-diveclub-2026/) — Joel Califa, Dive Club, 2026-12-22
+- [Why AI Is Silently Making Everyone a Creator](https://aipodcast.jasonlin.tech/e/jackbrody-lennyspo-2026/) — Jack Brody, Lenny’s Podcast, 2026-12-22
+- [Gemini's Post-Training VP and API Lead on Google's AI Breakthroughs](https://aipodcast.jasonlin.tech/e/melvinjohnson-thea16zp-2026/) — Melvin Johnson, The a16z Podcast, 2026-12-22
 - [Anthropic, Claude Code & the Future of Programming with Boris Cherny and Katelyn Lesse](https://aipodcast.jasonlin.tech/e/boris-lexfridm-2026/) — Boris Cherny, Lex Fridman Podcast, 2026-12-21
 - [How Y Combinator Reinvented Itself for AI](https://aipodcast.jasonlin.tech/e/jaredfriedman-latentsp-2026/) — Jared Friedman, Latent Space, 2026-12-21
 - [Anthropic Co-Founder Jack Clark on Governing Superintelligent AI](https://aipodcast.jasonlin.tech/e/jackclark-matthieu-2026/) — Jack Clark, Matthieu Stefani - Génération Do It Yourself, 2026-12-20
@@ -430,12 +439,6 @@
 - [Inside Forward Deployed Engineering: The Fastest-Growing Role in Tech](https://aipodcast.jasonlin.tech/e/jackgaul-lennyspo-2026/) — Jack Gaul, Lenny’s Podcast, 2026-12-06
 - [OpenAI CEO Sam Altman on the Singularity, Post-Quantum Encryption, and Where AI Takes Us Next](https://aipodcast.jasonlin.tech/e/altman-thea16zp-2026/) — Sam Altman, The a16z Podcast, 2026-12-06
 - [Meta's Hardware Chiefs on Replacing the Phone and Outpacing Apple in AI](https://aipodcast.jasonlin.tech/e/bosworth-bloomber-2026/) — Andrew Bosworth, Bloomberg Podcasts, 2026-12-05
-- [Inside Ode: Anthropic's $1.5B AI Services Bet](https://aipodcast.jasonlin.tech/e/eddiesiegel-latentsp-2026/) — Eddie Siegel, Latent Space, 2026-12-04
-- [Why Bots Are Hot: Inside Grok Bot 1.0 and the Rise of Digital Coworkers](https://aipodcast.jasonlin.tech/e/laurentan-latentsp-2026/) — Lauren Tan, Latent Space, 2026-12-04
-- [Why LLMs May Master the Scientific Method Before Biology](https://aipodcast.jasonlin.tech/e/srikosuri-latentsp-2026/) — Sri Kosuri, Latent Space, 2026-12-03
-- [Tesla 2026 Annual Shareholder Meeting: Amazing Abundance, Optimus, Cybercab, and FSD](https://aipodcast.jasonlin.tech/e/elon-teslaann-2026/) — Elon Musk, Tesla Annual Shareholder Meeting, 2026-12-03
-- [Can Meta's Muse Replace the iPhone? Alan Dye and Boz on Meta's Hardware Future](https://aipodcast.jasonlin.tech/e/bosworth-poweron-2026/) — Andrew Bosworth, Power On, 2026-12-03
-- [Why the Old Data Center Playbook Has to Change](https://aipodcast.jasonlin.tech/e/dylanpatel-theqtsex-2026/) — Dylan Patel, The QTS Experience Podcast, 2026-12-02
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

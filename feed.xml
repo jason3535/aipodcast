@@ -6,7 +6,49 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 22 Dec 2026 01:47:36 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 01:42:04 -0000</lastBuildDate>
+  <item>
+    <title>Gemini 后训练副总裁兼 API 负责人谈谷歌如何加速 AI 突破 — The a16z Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-thea16zp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-thea16zp-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:42:04 -0000</pubDate>
+    <description>Gemini 后训练副总裁兼 API 负责人 Melvin 讲述谷歌如何加快模型发布节奏、把用户反馈转化为快速迭代，以及为何渐进式改变为初创公司留出空间。  要点: 预训练、后训练与强化学习如今紧密协同迭代，加快了产品交付节奏。 / 信任与权限管理是个人智能体最关键的差异化优势。 / 多智能体集群是与智能水平和思考时间并列的新扩展维度。</description>
+  </item>
+  <item>
+    <title>AI 正悄然让每个人成为创作者 — Lenny’s Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jackbrody-lennyspo-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackbrody-lennyspo-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:41:05 -0000</pubDate>
+    <description>Suno 首席产品官 Jack 讲述 AI 如何颠覆传统产品思维，让同一个模型同时服务零基础创作者与格莱美获奖制作人。  要点: AI 让创作像消费一样无摩擦，人人都能成为创作者。 / 先看模型能做什么，再去找它能解决的问题。 / 与版权方分成是 AI 商业化的范本。</description>
+  </item>
+  <item>
+    <title>Joel Califa：把个人作品集做成 SaaS 产品 — Dive Club</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/joelcalifa-diveclub-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/joelcalifa-diveclub-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:39:57 -0000</pubDate>
+    <description>Joel Califa 分享他如何把个人网站伪装成 SaaS 产品，从超级导航到社会证明，完整讲述创作过程。  要点: 作品集应证明能力而非罗列技能，SaaS 框架让这种证明更有结构。 / AI 擅长生成选项和初稿，但打磨与品味仍靠人。 / 懂得何时舍弃作品是职业能力；生成越容易，完美越难。</description>
+  </item>
+  <item>
+    <title>与黄仁勋对话：以行动重建信任 — No Priors：AI、机器学习、科技与初创</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jensen-nopriors-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jensen-nopriors-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:38:47 -0000</pubDate>
+    <description>黄仁勋反思个人过失、重建信任，并阐述美国为何必须在整个人工智能技术栈上保持领先。  要点: AI 是一场完整的工业革命，技术栈每一层都必须在全球取胜。 / 出租芯片而非出售，让英伟达能掌控技术的整个生命周期。 / 继任规划应为董事会创造条件，而不是指定接班人。</description>
+  </item>
+  <item>
+    <title>大实验室会吞并机器人领域吗？——对话 Sergey Levine — Dwarkesh Patel</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/slevine-dwarkesh-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/slevine-dwarkesh-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:38:08 -0000</pubDate>
+    <description>加州大学伯克利分校教授、Physical Intelligence 联合创始人 Sergey Levine 探讨机器人模型是否会沿袭大实验室的 AI 路线，以及为何数据而非算法决定了能力边界的参差不齐。  要点: 数据而非算法，才是机器人进步的主要瓶颈。 / 机器人需要基础模型的先验知识，并从部署经验中持续学习。 / 机器人将呈异构形态，多种本体共享同一智能层。</description>
+  </item>
+  <item>
+    <title>人类代码审查的终结？Greptile CEO Daksh Gupta 谈代码验证自动化 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/dakshgupta-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dakshgupta-latentsp-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:37:03 -0000</pubDate>
+    <description>Greptile CEO Daksh Gupta 讲述 AI 如何接管代码审查与验证，为何洞察是贬值资产，以及让银行自动合并 AI 生成代码需要什么。  要点: 代码验证必须独立于编码智能体，才能支撑自动化软件工厂。 / 每个洞察都会贬值，必须不断删除并重建产品才能保持领先。 / 精确率与召回率同样重要，误报会被采纳并劣化代码库。</description>
+  </item>
   <item>
     <title>Y Combinator 如何为 AI 重塑自我 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/jaredfriedman-latentsp-2026</link>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/johnternus-omrpodca-2026/</guid>
     <pubDate>Tue, 15 Dec 2026 10:27:47 -0000</pubDate>
     <description>特努斯在柏林接受 OMR 专访，回应苹果 AI 是否被动的质疑，谈日常使用 Siri AI，以及公司最大的内部风险。  要点: 苹果在 AI 上并不被动，它优先做产品整合，而非技术竞赛。 / 小创意对用户体验的变革力，不亚于大创意。 / 苹果最大的威胁，是失去对用户和最佳产品的专注。</description>
-  </item>
-  <item>
-    <title>Meta 的 Muse 能取代 iPhone 吗？Alan Dye 与 Boz 谈 Meta 硬件未来 — Power On</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/bosworth-poweron-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/bosworth-poweron-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 02:32:53 -0000</pubDate>
-    <description>Meta 首席技术官 Andrew Bosworth 与首席设计官 Alan Dye 做客 Mark Gurman 节目，探讨 Muse 能否取代 iPhone、Meta 的硬件布局，以及公司与苹果关系的回暖。  要点: Muse 是 Meta 的智能体平台，硬件只是围绕它的形态。 / Meta 十个月造出新品，押注智能体取代以应用为中心的操作系统。 / 隐私与功能并不对立，加密与可信执行可兼得。</description>
-  </item>
-  <item>
-    <title>如何为一位患者建一座工厂：Multiply Labs 创始人 Fred Parietti — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/fredparietti-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/fredparietti-latentsp-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 01:58:23 -0000</pubDate>
-    <description>Fred Parietti 阐释为何先进生物疗法的生产需要一类全新的无菌、符合 FDA 规范的机器人——面向工厂而非实验室的物理 AI。  要点: 机器人必须从视频演示中学习，而非遥操作，才能规模化物理 AI。 / 围绕生物学的固定流程做自动化；人类才是最大的污染风险。 / 硬件规模化而非软件思维，才是机器人进入制药业的瓶颈。</description>
-  </item>
-  <item>
-    <title>深入解析前向部署工程师：科技行业增长最快的岗位 — Lenny’s Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jackgaul-lennyspo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackgaul-lennyspo-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 01:58:23 -0000</pubDate>
-    <description>Serval 创始前向部署工程师 Jack 解读 FDE 的真实工作内容、该岗位一年增长 400% 的原因，以及产品经理为何不会被取代。  要点: 前向部署工程师是增长最快的技术岗位，一年内增长 400%。 / FDE 驻场客户，缩短反馈闭环，更快做出对的产品。 / 做 FDE 最难的是产品感，而非工程或沟通能力。</description>
-  </item>
-  <item>
-    <title>OpenAI CEO Sam Altman 谈奇点、后量子加密与 AI 的下一步 — The a16z Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/altman-thea16zp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/altman-thea16zp-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 01:58:23 -0000</pubDate>
-    <description>Sam Altman 谈奇点临近、OpenAI 为何呼吁加快后量子加密，以及人类如何在 AI 加速发现的时代有序前行。  要点: 我们正处在奇点的前夜，AI 的进展正在加速。 / 人类必须掌握控制权，权力不应集中在单一模型或公司手中。 / AI 将带来巨大通缩效应，即便 GDP 下降，实际生活质量也会大幅提升。</description>
-  </item>
-  <item>
-    <title>AI 改变不了什么：Jeff Patton 谈打造好产品的根本 — Lenny’s Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jeffpatton-lennyspo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
-    <description>Jeff Patton 解析为何 AI 只会加速有缺陷的做法，而解决真实客户问题的根本始终未变。  要点: AI 会加速有缺陷的方法；它能快速构建，但不能确保你在解决真正的问题。 / 每周花时间与用户交流；在支持工单出现前预测问题；让洞察塑造战略。 / 衡量你构建的东西是否带来了改变，而不仅仅是收入等业务指标。</description>
-  </item>
-  <item>
-    <title>硅谷的奖励黑客：解码创业公司指标游戏 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jessyhuang-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/</guid>
-    <pubDate>Mon, 14 Dec 2026 01:59:43 -0000</pubDate>
-    <description>Jessy 解析创始人如何通过包装 ARR、LOI 和 GitHub 星标来迎合风投的奖励模型，以及工程师为何必须看穿这些炒作数字。  要点: 热度和关注度不等于产品市场契合，单位经济模型必须长期成立。 / AI 公司更像制造业：成本随使用量增长，与 SaaS 不同。 / 在权力真空的拐点加入初创公司，以最大化影响力。</description>
   </item>
 </channel>
 </rss>

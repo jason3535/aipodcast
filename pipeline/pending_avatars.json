@@ -34,5 +34,31 @@
   "from": "Lenny’s Podcast",
   "added": "2026-12-15",
   "auto": true
+ },
+ {
+  "pid": "dakshgupta",
+  "en": "Daksh Gupta",
+  "zh": "达克什·古普塔",
+  "tiEn": "CEO, Greptile",
+  "from": "Latent Space",
+  "added": "2026-12-25"
+ },
+ {
+  "pid": "joelcalifa",
+  "en": "Joel Califa",
+  "zh": "乔尔·卡利法",
+  "tiEn": "Product Designer, Independent",
+  "from": "Dive Club",
+  "added": "2026-12-25",
+  "auto": true
+ },
+ {
+  "pid": "jackbrody",
+  "en": "Jack Brody",
+  "zh": "杰克·布罗迪",
+  "tiEn": "Chief Product Officer, Suno",
+  "from": "Lenny’s Podcast",
+  "added": "2026-12-25",
+  "auto": true
  }
 ]
