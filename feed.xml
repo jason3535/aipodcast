@@ -6,48 +6,48 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:40:34 -0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:51:04 -0000</lastBuildDate>
   <item>
-    <title>DoorDash 如何为智能体时代布局 — Y Combinator</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-ycombina-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-ycombina-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:40:34 -0000</pubDate>
-    <description>DoorDash 联合创始人 Andy 讲述一个 45 分钟搭出的静态网站如何成长为全球配送平台，以及为何快速行动与学习速度仍是公司在智能体时代的核心驱动力。  要点: DoorDash 靠押注郊区市场和餐厅选择取胜，而非照搬 10 分钟配送。 / AI 采用并不均衡，少数先行者贡献了不成比例的成果。 / 对普通用户而言，有信任和上下文的应用内智能体胜过通用智能体。</description>
-  </item>
-  <item>
-    <title>前沿 AI 训练的真实运作方式 — Joseph Noel Walker</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jhoward-josephno-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jhoward-josephno-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:39:52 -0000</pubDate>
-    <description>Jeremy Howard 详解前沿 AI 训练的三步流程——从预训练困惑度到 RLHF 与 RLVR，并剖析当下模型为何仍难以与人类良好协作。  要点: 前沿训练仍是预训练、监督微调、RLHF/RLVR 三步；困惑度是衡量能力的根本指标。 / 数据墙是迷思：合成数据混合可避免模型崩溃，分布式异步训练在技术上可行。 / 递归自我改进是渐进式的，并非智能爆炸；澳大利亚需要超越算力的广泛 AI 战略。</description>
-  </item>
-  <item>
-    <title>机器学习教父：AI 末日论是科幻小说 — 51 Insights</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/mjordan-51insigh-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mjordan-51insigh-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:38:50 -0000</pubDate>
-    <description>现代机器学习奠基人之一迈克尔·乔丹认为，超级智能毁灭人类的说法属于科幻，而万亿美元级的 AI 押注缺乏清晰商业模式。  要点: AI 的真正风险是就业、不平等和安全漏洞，而不是杀手机器人。 / 开源在操作系统和数据分析领域屡次胜出，在 AI 领域也很可能如此。 / AI 的采用仍处于早期，距离成为成熟的全经济范围技术还需十年以上。</description>
-  </item>
-  <item>
-    <title>主权 AI 为何不只是欧洲的构想｜Mistral 联合创始人 Arthur Mensch — Lightspeed</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/mensch-lightspe-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-lightspe-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:38:01 -0000</pubDate>
-    <description>Mistral 联合创始人 Arthur Mensch 阐释主权 AI 为何不止于欧洲：它由业务连续性、知识产权与可迁移性三大约束构成，而掌控从模型到算力的全栈，正是大型机构获得控制力与投资回报的关键。  要点: 主权 AI 关乎业务连续性、知识产权控制与可负担性，而不只是地缘政治。 / 效率与专业化与规模同样重要；用大数据训练的小模型也能胜出。 / 从算力到模型的全栈自研，让企业获得控制权与投资回报。</description>
+    <title>生物学的 GPU：Dyno Therapeutics 谈多重蛋白设计 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/samsinai-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/samsinai-latentsp-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
+    <description>Dyno Therapeutics 联合创始人 Adrian Veres 与 Sam Sinai 讲述如何用大规模多重实验和非常规机器学习模型替代昂贵的动物实验，加速基因药物设计。  要点: 多重条形码实验是生物学的 GPU，数据产出比机器人高几个数量级。 / 轻量可微调模型在蛋白设计上胜过巨型通用模型；先要求线性基线。 / 基因药物是模块化的：递送衣壳与载荷解耦，监管应像手术而非药物。</description>
   </item>
   <item>
     <title>算力现状：新云厂商、GPU 交易与推理——对话 Sail CEO Neil Movva — Unsupervised Learning</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/neilmovva-unsuperv-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/neilmovva-unsuperv-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:37:15 -0000</pubDate>
+    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
     <description>Sail CEO Neil Movva 深度解析大选后的算力市场、英伟达的长尾策略、新云厂商的崛起，以及推理与 GPU 供应的未来走向。  要点: 英伟达对长尾的算力分配催生了多元的新云生态，但到 2028 年推理经济将利好异构芯片。 / GPU 可靠性难保障，因为芯片在极限附近运行且功率密度极高。 / 算力不可互换，流动性市场面临根本性的标准化障碍。</description>
   </item>
   <item>
-    <title>生物学的 GPU：Dyno Therapeutics 谈多重蛋白设计 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/samsinai-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/samsinai-latentsp-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:36:15 -0000</pubDate>
-    <description>Dyno Therapeutics 联合创始人 Adrian Veres 与 Sam Sinai 讲述如何用大规模多重实验和非常规机器学习模型替代昂贵的动物实验，加速基因药物设计。  要点: 多重条形码实验是生物学的 GPU，数据产出比机器人高几个数量级。 / 轻量可微调模型在蛋白设计上胜过巨型通用模型；先要求线性基线。 / 基因药物是模块化的：递送衣壳与载荷解耦，监管应像手术而非药物。</description>
+    <title>主权 AI 为何不只是欧洲的构想｜Mistral 联合创始人 Arthur Mensch — Lightspeed</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/mensch-lightspe-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-lightspe-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
+    <description>Mistral 联合创始人 Arthur Mensch 阐释主权 AI 为何不止于欧洲：它由业务连续性、知识产权与可迁移性三大约束构成，而掌控从模型到算力的全栈，正是大型机构获得控制力与投资回报的关键。  要点: 主权 AI 关乎业务连续性、知识产权控制与可负担性，而不只是地缘政治。 / 效率与专业化与规模同样重要；用大数据训练的小模型也能胜出。 / 从算力到模型的全栈自研，让企业获得控制权与投资回报。</description>
+  </item>
+  <item>
+    <title>机器学习教父：AI 末日论是科幻小说 — 51 Insights</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/mjordan-51insigh-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mjordan-51insigh-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
+    <description>现代机器学习奠基人之一迈克尔·乔丹认为，超级智能毁灭人类的说法属于科幻，而万亿美元级的 AI 押注缺乏清晰商业模式。  要点: AI 的真正风险是就业、不平等和安全漏洞，而不是杀手机器人。 / 开源在操作系统和数据分析领域屡次胜出，在 AI 领域也很可能如此。 / AI 的采用仍处于早期，距离成为成熟的全经济范围技术还需十年以上。</description>
+  </item>
+  <item>
+    <title>前沿 AI 训练的真实运作方式 — Joseph Noel Walker</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jhoward-josephno-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jhoward-josephno-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
+    <description>Jeremy Howard 详解前沿 AI 训练的三步流程——从预训练困惑度到 RLHF 与 RLVR，并剖析当下模型为何仍难以与人类良好协作。  要点: 前沿训练仍是预训练、监督微调、RLHF/RLVR 三步；困惑度是衡量能力的根本指标。 / 数据墙是迷思：合成数据混合可避免模型崩溃，分布式异步训练在技术上可行。 / 递归自我改进是渐进式的，并非智能爆炸；澳大利亚需要超越算力的广泛 AI 战略。</description>
+  </item>
+  <item>
+    <title>DoorDash 如何为智能体时代布局 — Y Combinator</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-ycombina-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-ycombina-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
+    <description>DoorDash 联合创始人 Andy 讲述一个 45 分钟搭出的静态网站如何成长为全球配送平台，以及为何快速行动与学习速度仍是公司在智能体时代的核心驱动力。  要点: DoorDash 靠押注郊区市场和餐厅选择取胜，而非照搬 10 分钟配送。 / AI 采用并不均衡，少数先行者贡献了不成比例的成果。 / 对普通用户而言，有信任和上下文的应用内智能体胜过通用智能体。</description>
   </item>
   <item>
     <title>人类代码审查的终结？Greptile CEO Daksh Gupta 谈代码验证自动化 — Latent Space</title>
