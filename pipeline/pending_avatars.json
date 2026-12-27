@@ -60,5 +60,23 @@
   "from": "Lenny’s Podcast",
   "added": "2026-12-25",
   "auto": true
+ },
+ {
+  "pid": "samsinai",
+  "en": "Sam Sinai",
+  "zh": "萨姆·西奈",
+  "tiEn": "Co-founder & CEO, Dyno Therapeutics",
+  "from": "Latent Space",
+  "added": "2026-12-27",
+  "auto": true
+ },
+ {
+  "pid": "neilmovva",
+  "en": "Neil Movva",
+  "zh": "尼尔·莫瓦",
+  "tiEn": "Founder & CEO, Sail Research",
+  "from": "Unsupervised Learning",
+  "added": "2026-12-27",
+  "auto": true
  }
 ]

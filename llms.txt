@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 390 位人物 / 963 期访谈
+规模: 392 位人物 / 969 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -27,8 +27,8 @@
 - [Alexandr Wang / 亚历山大·王](https://aipodcast.jasonlin.tech/pp/awang/): Founder, Scale AI · Meta Superintelligence — 10 期
 - [Mark Zuckerberg / 马克·扎克伯格](https://aipodcast.jasonlin.tech/pp/zuckerberg/): Founder, Chairman & CEO, Meta Platforms — 10 期
 - [Yoshua Bengio / 约书亚·本吉奥](https://aipodcast.jasonlin.tech/pp/bengio/): Professor, Mila — 10 期
+- [Arthur Mensch / 阿瑟·门施](https://aipodcast.jasonlin.tech/pp/mensch/): Co-founder & CEO, Mistral AI — 9 期
 - [Tony Fadell / 托尼·法德尔](https://aipodcast.jasonlin.tech/pp/fadell/): Principal at Future Shape (Build Collective); creator of the iPod, co-creator of the iPhone, founder of Nest — 9 期
-- [Arthur Mensch / 阿瑟·门施](https://aipodcast.jasonlin.tech/pp/mensch/): Co-founder & CEO, Mistral AI — 8 期
 - [Noam Brown / 诺姆·布朗](https://aipodcast.jasonlin.tech/pp/noambrown/): Research Scientist, OpenAI — 8 期
 - [Richard Sutton / 理查德·萨顿](https://aipodcast.jasonlin.tech/pp/sutton/): Professor, U of Alberta — 8 期
 - [Nathan Lambert / 内森·兰伯特](https://aipodcast.jasonlin.tech/pp/lambert/): Research Scientist, Ai2 — 8 期
@@ -67,6 +67,7 @@
 - [Gustav Söderström / 古斯塔夫·瑟德斯特伦](https://aipodcast.jasonlin.tech/pp/gustav/): Co-President & CPTO, Spotify — 4 期
 - [Sergey Levine / 谢尔盖·莱文](https://aipodcast.jasonlin.tech/pp/slevine/): Professor, UC Berkeley; co-founder, Physical Intelligence — 3 期
 - [Melvin Johnson / 梅尔文·约翰逊](https://aipodcast.jasonlin.tech/pp/melvinjohnson/): Engineer, Google DeepMind — 3 期
+- [Andy Fang / 安迪·方](https://aipodcast.jasonlin.tech/pp/andyfang/): Co-founder and CTO of DoorDash — 3 期
 - [Aaron Levie / 亚伦·莱维](https://aipodcast.jasonlin.tech/pp/aaronlevie/): Cofounder and CEO, Box — 3 期
 - [Nate Parrott / 内特·帕罗特](https://aipodcast.jasonlin.tech/pp/nateparrott/): Designer at Anthropic — 3 期
 - [Max Jaderberg / 马克斯·亚德伯格](https://aipodcast.jasonlin.tech/pp/jaderberg/): Chief AI Officer · Isomorphic Labs — 3 期
@@ -100,7 +101,9 @@
 - [Jan Leike / 扬·莱克](https://aipodcast.jasonlin.tech/pp/leike/): Alignment Lead, Anthropic — 3 期
 - [Jack Clark / 杰克·克拉克](https://aipodcast.jasonlin.tech/pp/jackclark/): Co-founder & Head of Policy, Anthropic — 2 期
 - [Patrick Collison / 帕特里克·科里森](https://aipodcast.jasonlin.tech/pp/collison/): Co-founder & CEO, Stripe — 2 期
+- [Michael I. Jordan / 迈克尔·乔丹](https://aipodcast.jasonlin.tech/pp/mjordan/): Professor, UC Berkeley; foundations of machine learning — 2 期
 - [Jacob Lauritzen / 雅各布·劳里岑](https://aipodcast.jasonlin.tech/pp/jacoblauritzen/): CTO, Legora — 2 期
+- [Jeremy Howard / 杰里米·霍华德](https://aipodcast.jasonlin.tech/pp/jhoward/): Co-founder, fast.ai & Answer.AI — 2 期
 - [Ari Morcos / 阿里·莫尔科斯](https://aipodcast.jasonlin.tech/pp/arimorcos/): CEO of Datology AI, former Meta AI researcher — 2 期
 - [John Ternus / 约翰·特努斯](https://aipodcast.jasonlin.tech/pp/johnternus/): CEO, Apple — 2 期
 - [Tobi Lütke / 托比·卢特克](https://aipodcast.jasonlin.tech/pp/tobi/): Co-founder & CEO, Shopify — 2 期
@@ -112,7 +115,6 @@
 - [Philip Johnston / 菲利普·约翰斯顿](https://aipodcast.jasonlin.tech/pp/philipjohnston/): Co-founder & CEO, Starcloud — 2 期
 - [Chris Pedregal / 克里斯·佩德雷加尔](https://aipodcast.jasonlin.tech/pp/chrispedregal/): Co-founder & CEO of Granola — 2 期
 - [Vlad Tenev / 弗拉德·特内夫](https://aipodcast.jasonlin.tech/pp/vladtenev/): Co-Founder, Chairman & CEO, Robinhood — 2 期
-- [Andy Fang / 安迪·方](https://aipodcast.jasonlin.tech/pp/andyfang/): Co-founder and CTO of DoorDash — 2 期
 - [Shawn Wang / 王绍恩](https://aipodcast.jasonlin.tech/pp/shawnwang/): AI Engineer, Podcaster, Operator at Cognition — 2 期
 - [Richard Socher / 理查德·索赫尔](https://aipodcast.jasonlin.tech/pp/richardsocher/): Founder, Recursive; former Chief Scientist, Salesforce — 2 期
 - [Jeetu Patel / 吉图·帕特尔](https://aipodcast.jasonlin.tech/pp/jeetupatel/): President and Chief Product Officer, Cisco — 2 期
@@ -175,6 +177,8 @@
 - [Jack Brody / 杰克·布罗迪](https://aipodcast.jasonlin.tech/pp/jackbrody/): Chief Product Officer, Suno — 1 期
 - [Jared Friedman / 贾里德·弗里德曼](https://aipodcast.jasonlin.tech/pp/jaredfriedman/): Partner, Y Combinator — 1 期
 - [Mike Cannon-Brookes / 迈克·坎农-布鲁克斯](https://aipodcast.jasonlin.tech/pp/mikecannonbrookes/): Co-CEO, Atlassian — 1 期
+- [Sam Sinai / 萨姆·西奈](https://aipodcast.jasonlin.tech/pp/samsinai/): Co-founder & CEO, Dyno Therapeutics — 1 期
+- [Neil Movva / 尼尔·莫瓦](https://aipodcast.jasonlin.tech/pp/neilmovva/): Founder & CEO, Sail Research — 1 期
 - [Alex Cornell / 亚历克斯·康奈尔](https://aipodcast.jasonlin.tech/pp/alexcornell/): Product Designer, Meta — 1 期
 - [Alex Shaw / 亚历克斯·肖](https://aipodcast.jasonlin.tech/pp/alexshaw/): Cofounder, Manifest — 1 期
 - [Jeff Patton / 杰夫·帕顿](https://aipodcast.jasonlin.tech/pp/jeffpatton/): Product Coach and Author, User Story Mapping — 1 期
@@ -320,7 +324,6 @@
 - [Alex Rives / 亚历克斯·里夫斯](https://aipodcast.jasonlin.tech/pp/alexrives/): Co-founder & Chief Scientist, EvolutionaryScale; creator of ESM — 1 期
 - [Andy Madrick / 安迪·马德里克](https://aipodcast.jasonlin.tech/pp/andymadrick/): Product Designer, Notion — 1 期
 - [Jure Leskovec / 尤雷·莱斯科韦茨](https://aipodcast.jasonlin.tech/pp/jureleskovec/): Professor of Computer Science at Stanford University; Co-founder & Chief Scientist at Kumo.ai — 1 期
-- [Michael I. Jordan / 迈克尔·乔丹](https://aipodcast.jasonlin.tech/pp/mjordan/): Professor, UC Berkeley; foundations of machine learning — 1 期
 - [Tommy Geoco / 汤米·吉奥科](https://aipodcast.jasonlin.tech/pp/tommygeoco/): Design Educator & Commentator — 1 期
 - [Caitlin Kalinowski / 凯特琳·卡利诺夫斯基](https://aipodcast.jasonlin.tech/pp/caitlin/): Head of Robotics & Hardware, OpenAI — 1 期
 - [Eric Jang / 埃里克·张](https://aipodcast.jasonlin.tech/pp/ericjang/): VP of AI, 1X; ex-Google Brain (robotics, RL) — 1 期
@@ -340,7 +343,6 @@
 - [Josh Puckett / 乔什·帕克特](https://aipodcast.jasonlin.tech/pp/joshpuckett/): Creator of Interface Craft — 1 期
 - [Luis Ouriach / 路易斯·乌里亚克](https://aipodcast.jasonlin.tech/pp/luisouriach/): Design Systems Lead & Advocate — 1 期
 - [Cameron Worboys / 卡梅隆·沃博伊斯](https://aipodcast.jasonlin.tech/pp/cameronworboys/): Head of Product Design, Cash App — 1 期
-- [Jeremy Howard / 杰里米·霍华德](https://aipodcast.jasonlin.tech/pp/jhoward/): Co-founder, fast.ai & Answer.AI — 1 期
 - [Sebastian Raschka / 塞巴斯蒂安·拉施卡](https://aipodcast.jasonlin.tech/pp/raschka/): LLM Research Engineer, author and educator — 1 期
 - [Katie Dill / 凯蒂·迪尔](https://aipodcast.jasonlin.tech/pp/katiedill/): VP of Design at Stripe — 1 期
 - [Julien Martin / 朱利安·马丁](https://aipodcast.jasonlin.tech/pp/julienmartin/): Design Lead at Amo — 1 期
@@ -413,13 +415,19 @@
 - [Dark Factories Are Total Bullshit: Atlassian CEO Mike Cannon-Brookes on Teams, AI, and the Future of Work](https://aipodcast.jasonlin.tech/e/mikecannonbrookes-latentsp-2026/) — Mike Cannon-Brookes, Latent Space, 2026-12-18
 - [The State of Agent Engineering](https://aipodcast.jasonlin.tech/e/harrisonchase-latentsp-2026/) — Harrison Chase, Latent Space, 2026-12-17
 - [Big New Announcement with Dario Amodei (EXCLUSIVE)](https://aipodcast.jasonlin.tech/e/dario-cleoabra-2026/) — Dario Amodei, Cleo Abram, 2026-12-17
+- [A GPU for Biology: Dyno Therapeutics on Multiplexed Protein Design](https://aipodcast.jasonlin.tech/e/samsinai-latentsp-2026/) — Sam Sinai, Latent Space, 2026-12-17
+- [The State of Compute: Neoclouds, GPU Deals, and Inference with Sail CEO Neil Movva](https://aipodcast.jasonlin.tech/e/neilmovva-unsuperv-2026/) — Neil Movva, Unsupervised Learning, 2026-12-17
 - [Patrick and John Collison on OpenRouter and the Future of Stripe](https://aipodcast.jasonlin.tech/e/collison-sourcesp-2026/) — Patrick Collison, Sources Podcast, 2026-12-16
 - [Arthur Mensch: Who Will Control Europe's AI?](https://aipodcast.jasonlin.tech/e/mensch-norgesba-2026/) — Arthur Mensch, Norges Bank Investment Management, 2026-12-16
 - [Alex Cornell: The Prototype That Became Muse](https://aipodcast.jasonlin.tech/e/alexcornell-diveclub-2026/) — Alex Cornell, Dive Club, 2026-12-16
+- [Why Sovereign AI Isn't Just a European Idea | Arthur Mensch, Mistral](https://aipodcast.jasonlin.tech/e/mensch-lightspe-2026/) — Arthur Mensch, Lightspeed, 2026-12-16
+- [The Godfather of Machine Learning: AI Doom Is Science Fiction](https://aipodcast.jasonlin.tech/e/mjordan-51insigh-2026/) — Michael I. Jordan, 51 Insights, 2026-12-16
 - [Get Some Sleep: Anthropic Co-founder Jack Clark on What is Coming Next in AI](https://aipodcast.jasonlin.tech/e/jackclark-skynews-2026/) — Jack Clark, Sky News, 2026-12-15
 - [Building Elite AI-Native Engineering Teams with Legora CTO Jacob Lauritzen](https://aipodcast.jasonlin.tech/e/jacoblauritzen-iconiq-2026/) — Jacob Lauritzen, ICONIQ, 2026-12-15
 - [How Google Overcame the Innovator's Dilemma: Inside Gemini's New AI Strategy](https://aipodcast.jasonlin.tech/e/melvinjohnson-lennyspo-2026/) — Melvin Johnson, Lenny’s Podcast, 2026-12-15
 - [How Harbor Became the Standard for AI Agent Evals](https://aipodcast.jasonlin.tech/e/alexshaw-latentsp-2026/) — Alex Shaw, Latent Space, 2026-12-15
+- [How Frontier AI Training Actually Works Today](https://aipodcast.jasonlin.tech/e/jhoward-josephno-2026/) — Jeremy Howard, Joseph Noel Walker, 2026-12-15
+- [How DoorDash Is Building for the Agentic Era](https://aipodcast.jasonlin.tech/e/andyfang-ycombina-2026/) — Andy Fang, Y Combinator, 2026-12-15
 - [Extended Interview: Anthropic CEO Dario Amodei](https://aipodcast.jasonlin.tech/e/dario-60minute-2026/) — Dario Amodei, 60 Minutes, 2026-12-14
 - [What's Next for AI Training Data: Synthetic Data, RL & Owning Your Model](https://aipodcast.jasonlin.tech/e/arimorcos-unsuperv-2026b/) — Ari Morcos, Unsupervised Learning, 2026-12-14
 - [What AI Is Not Changing: Jeff Patton on the Fundamentals of Great Products](https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/) — Jeff Patton, Lenny’s Podcast, 2026-12-13
@@ -433,12 +441,6 @@
 - [Inside Lovable: Engineering the $13B Vibe Coding Machine](https://aipodcast.jasonlin.tech/e/fabianhedin-latentsp-2026/) — Fabian Hedin, Latent Space, 2026-12-10
 - [Demis Hassabis in Conversation with MIT President Sally Kornbluth](https://aipodcast.jasonlin.tech/e/demis-mcgovern-2026/) — Demis Hassabis, McGovern Institute, 2026-12-08
 - [How AI Hacked the Mind of Its Creators](https://aipodcast.jasonlin.tech/e/suleyman-onwithka-2026/) — Mustafa Suleyman, On with Kara Swisher, 2026-12-08
-- [How Figma Builds Figma with Code Layers](https://aipodcast.jasonlin.tech/e/noahlevin-diveclub-2026/) — Noah Levin, Dive Club, 2026-12-08
-- [The Singularity Is Here: Elon Musk on Superintelligence, AI Safety, and Humanoid Robots](https://aipodcast.jasonlin.tech/e/elon-timpools-2026/) — Elon Musk, Tim Pool Show, 2026-12-07
-- [How to Build a Factory for One Patient: Fred Parietti, Multiply Labs](https://aipodcast.jasonlin.tech/e/fredparietti-latentsp-2026/) — Fred Parietti, Latent Space, 2026-12-07
-- [Inside Forward Deployed Engineering: The Fastest-Growing Role in Tech](https://aipodcast.jasonlin.tech/e/jackgaul-lennyspo-2026/) — Jack Gaul, Lenny’s Podcast, 2026-12-06
-- [OpenAI CEO Sam Altman on the Singularity, Post-Quantum Encryption, and Where AI Takes Us Next](https://aipodcast.jasonlin.tech/e/altman-thea16zp-2026/) — Sam Altman, The a16z Podcast, 2026-12-06
-- [Meta's Hardware Chiefs on Replacing the Phone and Outpacing Apple in AI](https://aipodcast.jasonlin.tech/e/bosworth-bloomber-2026/) — Andrew Bosworth, Bloomberg Podcasts, 2026-12-05
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml

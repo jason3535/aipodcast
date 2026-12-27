@@ -6,48 +6,90 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 25 Dec 2026 01:42:04 -0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:40:34 -0000</lastBuildDate>
   <item>
-    <title>Gemini 后训练副总裁兼 API 负责人谈谷歌如何加速 AI 突破 — The a16z Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-thea16zp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-thea16zp-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:42:04 -0000</pubDate>
-    <description>Gemini 后训练副总裁兼 API 负责人 Melvin 讲述谷歌如何加快模型发布节奏、把用户反馈转化为快速迭代，以及为何渐进式改变为初创公司留出空间。  要点: 预训练、后训练与强化学习如今紧密协同迭代，加快了产品交付节奏。 / 信任与权限管理是个人智能体最关键的差异化优势。 / 多智能体集群是与智能水平和思考时间并列的新扩展维度。</description>
+    <title>DoorDash 如何为智能体时代布局 — Y Combinator</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-ycombina-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-ycombina-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:40:34 -0000</pubDate>
+    <description>DoorDash 联合创始人 Andy 讲述一个 45 分钟搭出的静态网站如何成长为全球配送平台，以及为何快速行动与学习速度仍是公司在智能体时代的核心驱动力。  要点: DoorDash 靠押注郊区市场和餐厅选择取胜，而非照搬 10 分钟配送。 / AI 采用并不均衡，少数先行者贡献了不成比例的成果。 / 对普通用户而言，有信任和上下文的应用内智能体胜过通用智能体。</description>
   </item>
   <item>
-    <title>AI 正悄然让每个人成为创作者 — Lenny’s Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jackbrody-lennyspo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackbrody-lennyspo-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:41:05 -0000</pubDate>
-    <description>Suno 首席产品官 Jack 讲述 AI 如何颠覆传统产品思维，让同一个模型同时服务零基础创作者与格莱美获奖制作人。  要点: AI 让创作像消费一样无摩擦，人人都能成为创作者。 / 先看模型能做什么，再去找它能解决的问题。 / 与版权方分成是 AI 商业化的范本。</description>
+    <title>前沿 AI 训练的真实运作方式 — Joseph Noel Walker</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jhoward-josephno-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jhoward-josephno-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:39:52 -0000</pubDate>
+    <description>Jeremy Howard 详解前沿 AI 训练的三步流程——从预训练困惑度到 RLHF 与 RLVR，并剖析当下模型为何仍难以与人类良好协作。  要点: 前沿训练仍是预训练、监督微调、RLHF/RLVR 三步；困惑度是衡量能力的根本指标。 / 数据墙是迷思：合成数据混合可避免模型崩溃，分布式异步训练在技术上可行。 / 递归自我改进是渐进式的，并非智能爆炸；澳大利亚需要超越算力的广泛 AI 战略。</description>
   </item>
   <item>
-    <title>Joel Califa：把个人作品集做成 SaaS 产品 — Dive Club</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/joelcalifa-diveclub-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/joelcalifa-diveclub-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:39:57 -0000</pubDate>
-    <description>Joel Califa 分享他如何把个人网站伪装成 SaaS 产品，从超级导航到社会证明，完整讲述创作过程。  要点: 作品集应证明能力而非罗列技能，SaaS 框架让这种证明更有结构。 / AI 擅长生成选项和初稿，但打磨与品味仍靠人。 / 懂得何时舍弃作品是职业能力；生成越容易，完美越难。</description>
+    <title>机器学习教父：AI 末日论是科幻小说 — 51 Insights</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/mjordan-51insigh-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mjordan-51insigh-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:38:50 -0000</pubDate>
+    <description>现代机器学习奠基人之一迈克尔·乔丹认为，超级智能毁灭人类的说法属于科幻，而万亿美元级的 AI 押注缺乏清晰商业模式。  要点: AI 的真正风险是就业、不平等和安全漏洞，而不是杀手机器人。 / 开源在操作系统和数据分析领域屡次胜出，在 AI 领域也很可能如此。 / AI 的采用仍处于早期，距离成为成熟的全经济范围技术还需十年以上。</description>
   </item>
   <item>
-    <title>与黄仁勋对话：以行动重建信任 — No Priors：AI、机器学习、科技与初创</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jensen-nopriors-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jensen-nopriors-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:38:47 -0000</pubDate>
-    <description>黄仁勋反思个人过失、重建信任，并阐述美国为何必须在整个人工智能技术栈上保持领先。  要点: AI 是一场完整的工业革命，技术栈每一层都必须在全球取胜。 / 出租芯片而非出售，让英伟达能掌控技术的整个生命周期。 / 继任规划应为董事会创造条件，而不是指定接班人。</description>
+    <title>主权 AI 为何不只是欧洲的构想｜Mistral 联合创始人 Arthur Mensch — Lightspeed</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/mensch-lightspe-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-lightspe-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:38:01 -0000</pubDate>
+    <description>Mistral 联合创始人 Arthur Mensch 阐释主权 AI 为何不止于欧洲：它由业务连续性、知识产权与可迁移性三大约束构成，而掌控从模型到算力的全栈，正是大型机构获得控制力与投资回报的关键。  要点: 主权 AI 关乎业务连续性、知识产权控制与可负担性，而不只是地缘政治。 / 效率与专业化与规模同样重要；用大数据训练的小模型也能胜出。 / 从算力到模型的全栈自研，让企业获得控制权与投资回报。</description>
   </item>
   <item>
-    <title>大实验室会吞并机器人领域吗？——对话 Sergey Levine — Dwarkesh Patel</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/slevine-dwarkesh-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/slevine-dwarkesh-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:38:08 -0000</pubDate>
-    <description>加州大学伯克利分校教授、Physical Intelligence 联合创始人 Sergey Levine 探讨机器人模型是否会沿袭大实验室的 AI 路线，以及为何数据而非算法决定了能力边界的参差不齐。  要点: 数据而非算法，才是机器人进步的主要瓶颈。 / 机器人需要基础模型的先验知识，并从部署经验中持续学习。 / 机器人将呈异构形态，多种本体共享同一智能层。</description>
+    <title>算力现状：新云厂商、GPU 交易与推理——对话 Sail CEO Neil Movva — Unsupervised Learning</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/neilmovva-unsuperv-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/neilmovva-unsuperv-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:37:15 -0000</pubDate>
+    <description>Sail CEO Neil Movva 深度解析大选后的算力市场、英伟达的长尾策略、新云厂商的崛起，以及推理与 GPU 供应的未来走向。  要点: 英伟达对长尾的算力分配催生了多元的新云生态，但到 2028 年推理经济将利好异构芯片。 / GPU 可靠性难保障，因为芯片在极限附近运行且功率密度极高。 / 算力不可互换，流动性市场面临根本性的标准化障碍。</description>
+  </item>
+  <item>
+    <title>生物学的 GPU：Dyno Therapeutics 谈多重蛋白设计 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/samsinai-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/samsinai-latentsp-2026/</guid>
+    <pubDate>Sun, 27 Dec 2026 01:36:15 -0000</pubDate>
+    <description>Dyno Therapeutics 联合创始人 Adrian Veres 与 Sam Sinai 讲述如何用大规模多重实验和非常规机器学习模型替代昂贵的动物实验，加速基因药物设计。  要点: 多重条形码实验是生物学的 GPU，数据产出比机器人高几个数量级。 / 轻量可微调模型在蛋白设计上胜过巨型通用模型；先要求线性基线。 / 基因药物是模块化的：递送衣壳与载荷解耦，监管应像手术而非药物。</description>
   </item>
   <item>
     <title>人类代码审查的终结？Greptile CEO Daksh Gupta 谈代码验证自动化 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/dakshgupta-latentsp-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dakshgupta-latentsp-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:37:03 -0000</pubDate>
+    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
     <description>Greptile CEO Daksh Gupta 讲述 AI 如何接管代码审查与验证，为何洞察是贬值资产，以及让银行自动合并 AI 生成代码需要什么。  要点: 代码验证必须独立于编码智能体，才能支撑自动化软件工厂。 / 每个洞察都会贬值，必须不断删除并重建产品才能保持领先。 / 精确率与召回率同样重要，误报会被采纳并劣化代码库。</description>
+  </item>
+  <item>
+    <title>大实验室会吞并机器人领域吗？——对话 Sergey Levine — Dwarkesh Patel</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/slevine-dwarkesh-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/slevine-dwarkesh-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
+    <description>加州大学伯克利分校教授、Physical Intelligence 联合创始人 Sergey Levine 探讨机器人模型是否会沿袭大实验室的 AI 路线，以及为何数据而非算法决定了能力边界的参差不齐。  要点: 数据而非算法，才是机器人进步的主要瓶颈。 / 机器人需要基础模型的先验知识，并从部署经验中持续学习。 / 机器人将呈异构形态，多种本体共享同一智能层。</description>
+  </item>
+  <item>
+    <title>与黄仁勋对话：以行动重建信任 — No Priors：AI、机器学习、科技与初创</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jensen-nopriors-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jensen-nopriors-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
+    <description>黄仁勋反思个人过失、重建信任，并阐述美国为何必须在整个人工智能技术栈上保持领先。  要点: AI 是一场完整的工业革命，技术栈每一层都必须在全球取胜。 / 出租芯片而非出售，让英伟达能掌控技术的整个生命周期。 / 继任规划应为董事会创造条件，而不是指定接班人。</description>
+  </item>
+  <item>
+    <title>Joel Califa：把个人作品集做成 SaaS 产品 — Dive Club</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/joelcalifa-diveclub-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/joelcalifa-diveclub-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
+    <description>Joel Califa 分享他如何把个人网站伪装成 SaaS 产品，从超级导航到社会证明，完整讲述创作过程。  要点: 作品集应证明能力而非罗列技能，SaaS 框架让这种证明更有结构。 / AI 擅长生成选项和初稿，但打磨与品味仍靠人。 / 懂得何时舍弃作品是职业能力；生成越容易，完美越难。</description>
+  </item>
+  <item>
+    <title>AI 正悄然让每个人成为创作者 — Lenny’s Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jackbrody-lennyspo-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackbrody-lennyspo-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
+    <description>Suno 首席产品官 Jack 讲述 AI 如何颠覆传统产品思维，让同一个模型同时服务零基础创作者与格莱美获奖制作人。  要点: AI 让创作像消费一样无摩擦，人人都能成为创作者。 / 先看模型能做什么，再去找它能解决的问题。 / 与版权方分成是 AI 商业化的范本。</description>
+  </item>
+  <item>
+    <title>Gemini 后训练副总裁兼 API 负责人谈谷歌如何加速 AI 突破 — The a16z Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-thea16zp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-thea16zp-2026/</guid>
+    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
+    <description>Gemini 后训练副总裁兼 API 负责人 Melvin 讲述谷歌如何加快模型发布节奏、把用户反馈转化为快速迭代，以及为何渐进式改变为初创公司留出空间。  要点: 预训练、后训练与强化学习如今紧密协同迭代，加快了产品交付节奏。 / 信任与权限管理是个人智能体最关键的差异化优势。 / 多智能体集群是与智能水平和思考时间并列的新扩展维度。</description>
   </item>
   <item>
     <title>Y Combinator 如何为 AI 重塑自我 — Latent Space</title>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-norgesba-2026/</guid>
     <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
     <description>Mistral 首席执行官 Arthur Mensch 谈打造欧洲前沿 AI 实验室、开放权重模型、主权 AI，以及如何缩小与美国的算力差距。  要点: 开放权重模型让各国按需改造 AI，打破垄断。 / 开源与闭源前沿模型的性能差距仅四到六个月。 / AI 目前对 GDP 的贡献近乎为零，瓶颈拖慢了回报。</description>
-  </item>
-  <item>
-    <title>Alex Cornell：从原型到 Muse 的诞生 — Dive Club</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/alexcornell-diveclub-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexcornell-diveclub-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
-    <description>Alex Cornell 在 Figma 画布中讲述他如何用 AI 编程工具做出个人原型，并最终演变为 Meta 全新 AI 应用 Muse。  要点: 把智能体当作一个实体而非工具，新能力才会显得直观。 / 对智能体应用来说，单一主聊天线程胜过分支对话。 / 这位设计师已用 Xcode 原生原型取代 Figma 和 Origami。</description>
-  </item>
-  <item>
-    <title>与 Legora CTO Jacob Lauritzen 共谈打造精英级 AI 原生工程团队 — ICONIQ</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jacoblauritzen-iconiq-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jacoblauritzen-iconiq-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
-    <description>Legora CTO Jacob Lauritzen 分享两次创业经历如何塑造其 AI 原生工程团队建设、创始人招聘与每周迭代模型的实践。  要点: 打造你自己愿意加入的公司；人才密度比流程更重要。 / AI 原生组织应由工程驱动，从技术出发，而非市场导向。 / 假设模型会越来越便宜，让软件自动受益。</description>
-  </item>
-  <item>
-    <title>谷歌如何跨越创新者窘境：Gemini 新 AI 战略内幕 — Lenny’s Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-lennyspo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-lennyspo-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
-    <description>Gemini 后训练负责人 Melvin 讲述谷歌如何重拾快速迭代节奏、以品味优先于能力，并将 Neon 打造成爆款模型。  要点: 后训练迭代速度是竞争优势，快速连续迭代胜过慢节奏。 / 后训练把主观品味转化为客观指标，行为体验常比原始能力更重要。 / 对齐问题可解：用模型自身能力来监控和校准自己。</description>
-  </item>
-  <item>
-    <title>Harbor 如何成为 AI 智能体评测的事实标准 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/alexshaw-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/alexshaw-latentsp-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
-    <description>Manifest 的 Alex Shaw 讲述 Harbor 如何从 Terminal Bench 发展为智能体评测的事实标准，如今每周处理超过 600 万亿 token。  要点: Harbor 已成为智能体评测与强化学习环境的事实标准。 / 评测驱动开发正成为 AI 公司的核心竞争优势。 / 智能体负责自动爬坡迭代，人类负责设定目标与评判质量。</description>
-  </item>
-  <item>
-    <title>先去睡一觉：Anthropic 联合创始人杰克·克拉克谈 AI 下一步 — 天空新闻</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jackclark-skynews-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackclark-skynews-2026/</guid>
-    <pubDate>Wed, 16 Dec 2026 06:28:55 -0000</pubDate>
-    <description>Anthropic 联合创始人 Jack Clark 表示，AI 即将像改变编程一样改变科学与机器人领域，递归自我改进最早可能在 2027 年成为可能，并强调政府必须介入以确保人类保持对技术的控制。  要点: AI 将推动科学工业化，递归自我改进或于 2027 年前在技术上成为可能。 / 政府必须制定规则并保持掌控，仅靠公司无法定义 AI 的未来。 / 安全与能力必须同步推进，第三方测试和发布前政府评估正成为必要标准。</description>
-  </item>
-  <item>
-    <title>苹果 CEO 特努斯谈 AI 战略：并非被动，而是产品优先 — OMR 播客</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/johnternus-omrpodca-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/johnternus-omrpodca-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 10:27:47 -0000</pubDate>
-    <description>特努斯在柏林接受 OMR 专访，回应苹果 AI 是否被动的质疑，谈日常使用 Siri AI，以及公司最大的内部风险。  要点: 苹果在 AI 上并不被动，它优先做产品整合，而非技术竞赛。 / 小创意对用户体验的变革力，不亚于大创意。 / 苹果最大的威胁，是失去对用户和最佳产品的专注。</description>
   </item>
 </channel>
 </rss>
