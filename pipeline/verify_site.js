@@ -22,10 +22,13 @@
  *   --smoke a,b 冒烟样本:只看前端/分享页回归,不看这几篇自身的内容问题(门禁改到 app.js 等全站文件时用)
  *   --net 额外用 curl 探测远程正文图(figs.jasonlin.tech / ar5iv 等)是否还能打开;默认不联网
  *   截图与 JSON 报告写到 pipeline/.verify/(已 gitignore)。有 ✗ 则退出码 1。
- * 依赖:Playwright(全局 npm i -g playwright 即可,脚本会去 npm root -g 找;浏览器用 ~/Library/Caches/ms-playwright)。
+ * 依赖:Playwright(全局 npm i -g playwright 即可,脚本会去 npm root -g 找;浏览器优先用 ~/.local/share/ms-playwright,没有再用默认 ~/Library/Caches/ms-playwright)。
  * 本地验证会拦掉所有非本机请求(统计埋点、CDN、字体),不会污染线上 UV。
  */
 const fs=require('fs'),path=require('path'),http=require('http');
+// macOS 空间紧张时会自动清 ~/Library/Caches,Playwright 浏览器默认装在那里,被清后门禁全挂(12-24、12-27 两次)。
+// 本机若有 ~/.local/share/ms-playwright(不会被系统清理)就用它;装法:PLAYWRIGHT_BROWSERS_PATH=~/.local/share/ms-playwright npx playwright install chromium-headless-shell
+{const d=path.join(require('os').homedir(),'.local/share/ms-playwright');if(!process.env.PLAYWRIGHT_BROWSERS_PATH&&fs.existsSync(d))process.env.PLAYWRIGHT_BROWSERS_PATH=d;}
 const ROOT=path.resolve(__dirname,'..');
 const OUT=path.join(ROOT,'pipeline','.verify');
 const args=process.argv.slice(2);
