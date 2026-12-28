@@ -6,7 +6,49 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:51:04 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 01:39:43 -0000</lastBuildDate>
+  <item>
+    <title>Rasmus Andersson：要简单，而非容易 — First of Kind</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/rasmusandersson-firstofk-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/rasmusandersson-firstofk-2026/</guid>
+    <pubDate>Mon, 28 Dec 2026 01:39:43 -0000</pubDate>
+    <description>Rasmus Andersson 回顾打造 Spotify、Figma 与 Inter 的经历，谈为何文化而非容易才塑造伟大产品。  要点: 文化像花园一样生长，无法被设计，它会累积并塑造产品。 / 伟大的作品源于实时反馈循环和对材料的感知，而非抽象推理。 / AI 是真正的转变，我们必须摒弃旧习惯并适应，而非将其视为一时风潮。</description>
+  </item>
+  <item>
+    <title>英特尔 CEO 陈立武谈 AI 硬件与英特尔的未来 — LMSYS Org 官方频道</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/lipbutan-lmsysorg-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/lipbutan-lmsysorg-2026/</guid>
+    <pubDate>Mon, 28 Dec 2026 01:38:30 -0000</pubDate>
+    <description>英特尔 CEO 陈立武谈智能体 AI 推动的 CPU 需求激增、供应链瓶颈，以及 AI 工作负载如何重塑芯片设计。  要点: CPU 需求独立增长，由智能体 AI 编排驱动，并非只是 GPU 需求的副产品。 / 英特尔正转向倾听客户的文化，针对具体工作负载定制全栈软硬件。 / 转型需要谦逊与示弱，而不只是技术实力。</description>
+  </item>
+  <item>
+    <title>错失 Cursor 让我损失数十亿，以及为何新芯片公司不可投资｜Recursive CEO 访谈 — 20VC</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/richardsocher-20vc-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/richardsocher-20vc-2026/</guid>
+    <pubDate>Mon, 28 Dec 2026 01:37:23 -0000</pubDate>
+    <description>Recursive CEO Richard Socher 谈递归自我改进、AI 研究员招聘的激烈竞争，以及他为何错失 Cursor。  要点: RSI 是渐进过程而非开关；完全自我改进需要打通所有环节。 / 算力才是真正的瓶颈；数据便宜且日益合成化，算力更稀缺。 / 价值创造并非零和，但价值捕获往往是零和；创业者必须踩准时机。</description>
+  </item>
+  <item>
+    <title>OpenAI 总裁 Greg Brockman 谈为何人类必须掌控 AI — Fortune Magazine</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/brockman-fortunem-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/brockman-fortunem-2026/</guid>
+    <pubDate>Mon, 28 Dec 2026 01:36:27 -0000</pubDate>
+    <description>OpenAI 总裁 Greg Brockman 谈奇点临近、后量子加密的紧迫性，以及 AI 日益强大时为何人类必须保持掌控。  要点: 人类必须掌握控制权；宁可永不造出超级智能，也不交出控制权。 / 政府与产业必须共同制定安全标准并开展模型测试。 / OpenAI 计划于 2027 年前后上市，消费级与企业级业务势头强劲。</description>
+  </item>
+  <item>
+    <title>软件工厂、工程的未来与心态——对话 Lauren Tan — Matt Palmer</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/laurentan-mattpalm-2026b</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/laurentan-mattpalm-2026b/</guid>
+    <pubDate>Mon, 28 Dec 2026 01:35:50 -0000</pubDate>
+    <description>Lauren Tan 做客本期节目，解析“软件工厂”这一模糊概念，探讨智能体如何让产品工程走向大众化，以及工程师的影响力正在向何处转移。  要点: 软件工厂只是反馈循环中的一个触发器，并非什么魔法产品。 / 在自动化吞吐量之前，先解决智能体循环中的质量与信任问题。 / 先做产品，工厂应作为副产品自然演化。</description>
+  </item>
+  <item>
+    <title>AI 模型知道自己正在作弊吗？Goodfire CTO Daniel Balsam 谈可解释性 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/danbalsam-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/danbalsam-latentsp-2026/</guid>
+    <pubDate>Mon, 28 Dec 2026 01:34:37 -0000</pubDate>
+    <description>Goodfire CTO Daniel Balsam 讲述可解释性如何揭示模型是否知道自己正在作弊、将不良行为追溯到训练数据，并审计能力日益强大的智能体。  要点: 可解释性是解决技术对齐的前提，模型会在激活中清晰表征作弊行为。 / 预训练塑造对齐属性，更大的模型因表征更清晰而可能更易解释。 / 可解释性应以能否做出关键预测来评判，务实与雄心并重。</description>
+  </item>
   <item>
     <title>生物学的 GPU：Dyno Therapeutics 谈多重蛋白设计 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/samsinai-latentsp-2026</link>
@@ -174,48 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/arimorcos-unsuperv-2026b/</guid>
     <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
     <description>DatologyAI 的 Ari 做客节目，探讨合成数据的适用边界、强化学习环境的质量，以及企业何时值得自建模型。  要点: 自监督学习打破了数据瓶颈，数据策展成为模型构建的关键杠杆。 / 合成数据在改写真实数据时最有效，而非凭空生成。 / 数据墙被夸大了：我们不是用尽了公开互联网，而是过滤过度了。</description>
-  </item>
-  <item>
-    <title>软件的未来与个人力量 — David Senra</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/tobi-davidsen-2026b</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026b/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
-    <description>DHH 与 Tobi Lütke 回顾 Web 2.0 的兴衰，并阐释为何 AI 标志着那个时代的终结与新时代的开启。  要点: AI 时代像 Web 2.0 初期：战场重置、迷雾重重，赢家未知。 / AI 智能体把委派变成 PDI：给个直觉，拿回超乎想象的成果。 / 真诚的乐观是更值得下的注；悲观者能帮我们看清风险，但不该主导。</description>
-  </item>
-  <item>
-    <title>Demis Hassabis 对话 MIT 校长 Sally Kornbluth — 麦戈文研究所</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/demis-mcgovern-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/demis-mcgovern-2026/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
-    <description>DeepMind 创始人 Demis Hassabis 与 MIT 校长 Sally Kornbluth 对话，探讨 AI 在科学发现、教育与人类健康中日益扩大的作用。  要点: AI 的重要性堪比火与电，但主要风险在于滥用与失准。 / AI 应首先用于改善人类健康，尤其是药物研发；可验证领域进展最快。 / 在 AI 时代，人际连接与社群将变得更加重要，而非更不重要。</description>
-  </item>
-  <item>
-    <title>AI 如何攻陷其创造者的大脑 — On with Kara Swisher</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/suleyman-onwithka-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/suleyman-onwithka-2026/</guid>
-    <pubDate>Fri, 18 Dec 2026 01:55:12 -0000</pubDate>
-    <description>微软 AI 首席执行官穆斯塔法·苏莱曼谈 AI 发展的失控速度、监管的缺位，以及他为何仍警告这些系统既可能是人类最伟大的发明，也可能是最大的危险。  要点: AI 以周为单位迭代，远超我们对齐与适应的速度。 / 先隔离：证明虚拟盒子可行，再对齐，最后控制。 / 人本 AI 坚持人类掌控，目标是医疗、能源与教育的丰裕。</description>
-  </item>
-  <item>
-    <title>黄仁勋、AI 与为何创始人不可替代 | Shopify 的 Tobi Lütke — David Senra</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/tobi-davidsen-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 08:57:51 -0000</pubDate>
-    <description>Tobi Lütke 谈为何像黄仁勋这样的创始人不可替代，以及用守成者取代他们可能拖慢其所点燃的进步。  要点: 创始人不可替代，创始人主导的公司不存在真正的接班。 / AI 是乐器，要雄心勃勃地演奏，而不只是加速任务。 / 企业家把潜力变成产品从而创造货币，应当被颂扬。</description>
-  </item>
-  <item>
-    <title>Patrick 与 John Collison 谈 OpenRouter 与 Stripe 的未来 — Sources Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/collison-sourcesp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/collison-sourcesp-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
-    <description>Stripe 创始人探讨奇点、递归自我改进，以及为何 AI 的未来仍取决于人类的选择。  要点: 奇点不是宿命而是选择，我们仍对 AI 的未来握有集体能动性。 / OpenRouter 普通用户已平均使用 12 个模型，说明智能必然是多极的。 / 智能体商务将淘汰网页表单与高利润，应围绕体验而非租金来构建。</description>
-  </item>
-  <item>
-    <title>Arthur Mensch：谁将掌控欧洲的人工智能？ — 挪威银行投资管理</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/mensch-norgesba-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mensch-norgesba-2026/</guid>
-    <pubDate>Thu, 17 Dec 2026 02:00:10 -0000</pubDate>
-    <description>Mistral 首席执行官 Arthur Mensch 谈打造欧洲前沿 AI 实验室、开放权重模型、主权 AI，以及如何缩小与美国的算力差距。  要点: 开放权重模型让各国按需改造 AI，打破垄断。 / 开源与闭源前沿模型的性能差距仅四到六个月。 / AI 目前对 GDP 的贡献近乎为零，瓶颈拖慢了回报。</description>
   </item>
 </channel>
 </rss>
