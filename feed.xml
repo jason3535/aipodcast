@@ -6,48 +6,76 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 29 Dec 2026 01:40:11 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:52:22 -0000</lastBuildDate>
   <item>
-    <title>律师为何不能忽视 AI：Legora 创始人 Max 谈赢家思维、产品驱动增长与野心 — General Catalyst</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/maxjunestrand-generalc-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/maxjunestrand-generalc-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 01:40:11 -0000</pubDate>
-    <description>Legora 创始人 Max Junestrand 讲述为何暂停销售六个月打磨产品、为何应用层价值胜过模型训练，以及欧洲创业者为何必须志在成为第一。  要点: 赢家通吃：软件行业遵循幂律，第一名拿走 90%的市场。 / Legora 曾主动停售六个月，只为把每天接入一千名律师的能力建起来。 / 法律 AI 已跨越鸿沟，完全代理式 AI 已能对数万份文档进行推理。</description>
+    <title>动态文档作为个人软件 — Recurse Center</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/geoffreylitt-recursec-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/geoffreylitt-recursec-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 14:52:22 -0000</pubDate>
+    <description>Geoffrey Litt 分享动态文档与空间编程如何让更多人掌握计算的完整力量。  要点: 动态文档让非程序员也能用上计算，从笔记逐步长成个人软件。 / 原型必须自己天天用才能发现真问题；起步要窄，但目标应是通用媒介。 / AI 该产出可交互的解释，而不是 diff 或大段文字。</description>
   </item>
   <item>
-    <title>迈克尔·克拉齐奥斯：如何为美国科学按下加速键 — Interesting Times</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/michaelkratsios-interest-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/michaelkratsios-interest-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 01:39:25 -0000</pubDate>
-    <description>特朗普首席科学顾问迈克尔·克拉齐奥斯阐述其计划：打造由超级智能驱动的科研仪器，并重新思考大学在科研中的角色。  要点: 超级智能是科学发现的最大突破口；政府应资助它，而非自建前沿模型。 / 线性创新模型已过时；私人研发远超政府，因此资助必须优先考虑投资回报率。 / 大学必须适应合作生态系统，博士培养应改革以对接产业。</description>
+    <title>Scale AI 总经理 Melisa Tokmak：如何成为 CEO 的倍增器 — Second In Command Podcast with Cameron Herold</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/melisatokmak-secondin-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melisatokmak-secondin-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 14:50:54 -0000</pubDate>
+    <description>Scale AI 总经理 Melisa Tokmak 分享她如何打造公司文档 AI 业务，并成为 CEO 的倍增器。  要点: Scale AI 的数据标注是机器学习基础设施的底层基石。 / 海量文档处理需要微调模型，而非现成方案，才能保证质量。 / 领导者应建立常设组织，而非事必躬亲。</description>
   </item>
   <item>
-    <title>如何借助 AI 成为职场顶尖高手 — The Next Big Idea Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/ethanmollick-thenextb-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/ethanmollick-thenextb-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 01:38:38 -0000</pubDate>
-    <description>沃顿商学院教授 Ethan Mollick 分享在工作中使用 AI 的实用方法，并探讨这项技术的未来走向。  要点: AI 能力呈指数增长，自动扶梯式加速才是基准情景，而非停滞。 / 人的深度知识与能动性愈发重要；用 AI 增强而非自动化。 / 能力边界参差不齐且因人而异；现在就去实验摸清它，并塑造 AI 的方向。</description>
+    <title>迈克尔·波伦与克里斯托夫·科赫谈迷幻剂与意识 — UC Berkeley</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/christofkoch-ucberkel-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/christofkoch-ucberkel-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 14:49:22 -0000</pubDate>
+    <description>神经科学家克里斯托夫·科赫与作家迈克尔·波伦共同探讨意识的本质，以及迷幻剂如何帮助我们理解心智。  要点: 意识是我们唯一直接知道的东西，却仍无客观检验；迷幻药能让意识变得陌生。 / 科赫如今倾向唯心论：物质或许源于大心灵，而非相反。 / 大语言模型没有意识，任何测试都能被它钻空子；无聊对意识卫生至关重要。</description>
   </item>
   <item>
-    <title>Amjad Masad 谈 AI、Replit 与哈萨克斯坦的崛起 — 网络国家播客</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/amjadmasad-networks-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/amjadmasad-networks-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 01:37:37 -0000</pubDate>
-    <description>Replit 首席执行官 Amjad Masad 探讨 AI 如何推动机会去中心化，以及哈萨克斯坦为何正成为令人意外的科技创新热土。  要点: AI 正在去中心化权力，让哈萨克斯坦这样的国家能从零搭建数字国家。 / Replit 转向智能体优先证明：AI 必须是产品核心，而非附加功能。 / AI 让你当上 CEO，但编程能力和情商比以往更重要。</description>
-  </item>
-  <item>
-    <title>打造超越生物学的芯片：Naveen Rao 谈 Unconventional AI — SemiAnalysis</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/naveenrao-semianal-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/naveenrao-semianal-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 01:36:44 -0000</pubDate>
-    <description>Naveen Rao 回顾从神经科学到 AI 芯片的历程，阐释为何要超越生物学就必须重构计算范式。  要点: 算力已受能源约束，每 token 焦耳数成为关键指标。 / 硬件应与模型协同设计，而非追求通用。 / 商业模式从卖硬件转向卖智能 token。</description>
+    <title>开源 AI 的理由 — Alex Kantrowitz</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/delangue-alexkant-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/delangue-alexkant-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 14:48:07 -0000</pubDate>
+    <description>Hugging Face CEO Clem Delangue 阐述开源 AI 的理由：防止能力与权力过度集中于少数前沿实验室。  要点: 开源 AI 能防止能力、权力与财富危险地集中于少数前沿实验室。 / 能力分散让攻防态势更均衡，整个生态反而更安全。 / 监管应针对具体用例的滥用行为，而不是一刀切禁止开源模型。</description>
   </item>
   <item>
     <title>吴恩达谈构建 AI 智能体：评估、原型与智能体框架 — Stanford Online</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/andrewng-stanford-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andrewng-stanford-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 01:35:51 -0000</pubDate>
+    <pubDate>Tue, 29 Dec 2026 01:50:32 -0000</pubDate>
     <description>吴恩达分享为何严谨的错误分析与评估是高效智能体团队的关键，以及为何同时掌握快速原型与严格测试至关重要。  要点: 严格的错误分析与评测，是顶尖智能体团队与普通团队的分水岭。 / AI 能力参差不齐：可验证任务很强，判断类任务明显偏弱。 / 真正的风险是人们因恐惧而主动退出工作，而非被 AI 取代。</description>
+  </item>
+  <item>
+    <title>打造超越生物学的芯片：Naveen Rao 谈 Unconventional AI — SemiAnalysis</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/naveenrao-semianal-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/naveenrao-semianal-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 01:50:32 -0000</pubDate>
+    <description>Naveen Rao 回顾从神经科学到 AI 芯片的历程，阐释为何要超越生物学就必须重构计算范式。  要点: 算力已受能源约束，每 token 焦耳数成为关键指标。 / 硬件应与模型协同设计，而非追求通用。 / 商业模式从卖硬件转向卖智能 token。</description>
+  </item>
+  <item>
+    <title>Amjad Masad 谈 AI、Replit 与哈萨克斯坦的崛起 — 网络国家播客</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/amjadmasad-networks-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/amjadmasad-networks-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 01:50:32 -0000</pubDate>
+    <description>Replit 首席执行官 Amjad Masad 探讨 AI 如何推动机会去中心化，以及哈萨克斯坦为何正成为令人意外的科技创新热土。  要点: AI 正在去中心化权力，让哈萨克斯坦这样的国家能从零搭建数字国家。 / Replit 转向智能体优先证明：AI 必须是产品核心，而非附加功能。 / AI 让你当上 CEO，但编程能力和情商比以往更重要。</description>
+  </item>
+  <item>
+    <title>如何借助 AI 成为职场顶尖高手 — The Next Big Idea Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/ethanmollick-thenextb-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/ethanmollick-thenextb-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 01:50:32 -0000</pubDate>
+    <description>沃顿商学院教授 Ethan Mollick 分享在工作中使用 AI 的实用方法，并探讨这项技术的未来走向。  要点: AI 能力呈指数增长，自动扶梯式加速才是基准情景，而非停滞。 / 人的深度知识与能动性愈发重要；用 AI 增强而非自动化。 / 能力边界参差不齐且因人而异；现在就去实验摸清它，并塑造 AI 的方向。</description>
+  </item>
+  <item>
+    <title>迈克尔·克拉齐奥斯：如何为美国科学按下加速键 — Interesting Times</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/michaelkratsios-interest-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/michaelkratsios-interest-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 01:50:32 -0000</pubDate>
+    <description>特朗普首席科学顾问迈克尔·克拉齐奥斯阐述其计划：打造由超级智能驱动的科研仪器，并重新思考大学在科研中的角色。  要点: 超级智能是科学发现的最大突破口；政府应资助它，而非自建前沿模型。 / 线性创新模型已过时；私人研发远超政府，因此资助必须优先考虑投资回报率。 / 大学必须适应合作生态系统，博士培养应改革以对接产业。</description>
+  </item>
+  <item>
+    <title>律师为何不能忽视 AI：Legora 创始人 Max 谈赢家思维、产品驱动增长与野心 — General Catalyst</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/maxjunestrand-generalc-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/maxjunestrand-generalc-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 01:50:32 -0000</pubDate>
+    <description>Legora 创始人 Max Junestrand 讲述为何暂停销售六个月打磨产品、为何应用层价值胜过模型训练，以及欧洲创业者为何必须志在成为第一。  要点: 赢家通吃：软件行业遵循幂律，第一名拿走 90%的市场。 / Legora 曾主动停售六个月，只为把每天接入一千名律师的能力建起来。 / 法律 AI 已跨越鸿沟，完全代理式 AI 已能对数万份文档进行推理。</description>
   </item>
   <item>
     <title>AI 模型知道自己正在作弊吗？Goodfire CTO Daniel Balsam 谈可解释性 — Latent Space</title>
@@ -188,34 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackclark-matthieu-2026/</guid>
     <pubDate>Tue, 22 Dec 2026 01:47:36 -0000</pubDate>
     <description>Jack Clark 谈 AI 为何将比互联网与智能手机的总和更具颠覆性，以及人类如何通过制度与基础设施对其进行治理。  要点: AI 对世界的改变将超过智能手机、社交媒体和互联网的总和。 / 我们已接近递归自我改进，人类必须保持控制，不能放任其发生。 / 下一场革命是智能体团队协作，而非单个智能体。</description>
-  </item>
-  <item>
-    <title>AI 如何摧毁就业、动摇社会并威胁人类 — 第四频道新闻</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/hinton-channel4-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/hinton-channel4-2026/</guid>
-    <pubDate>Tue, 22 Dec 2026 01:47:36 -0000</pubDate>
-    <description>AI 教父 Geoffrey Hinton 剖析人工智能的三类风险：生存威胁、恶意滥用，以及逐利开发带来的副作用。  要点: AI 的生存性、滥用和经济风险各不相同，需要分别应对。 / 超级智能可能十年内出现；我们无法控制它，只能寄望它关心人类。 / AI 应像药品一样监管：上市前严格测试，而非行业自律。</description>
-  </item>
-  <item>
-    <title>世界模型：开启下一场 AI 革命 — MAIN Conference</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/lecun-mainconf-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/lecun-mainconf-2026/</guid>
-    <pubDate>Tue, 22 Dec 2026 01:47:36 -0000</pubDate>
-    <description>Yann LeCun 指出当前 AI 缺乏对现实世界的理解，世界模型是开启下一场 AI 革命的关键。  要点: 智能是适应而非知识；大语言模型只是重组已有知识。 / 通往人类级 AI 需要世界模型与分层规划，而非更大的 LLM。 / JEPA 在表征空间预测，避开像素生成的不可行性与表征坍缩。</description>
-  </item>
-  <item>
-    <title>“黑灯工厂”纯属扯淡：Atlassian CEO Mike Cannon-Brookes 谈团队、AI 与工作未来 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/mikecannonbrookes-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mikecannonbrookes-latentsp-2026/</guid>
-    <pubDate>Tue, 22 Dec 2026 01:47:36 -0000</pubDate>
-    <description>Atlassian CEO Mike Cannon-Brookes 认为个人从未成就任何事、团队成就一切，并驳斥全自动“黑灯工厂”的炒作，阐述 AI 如何重塑协作。  要点: AI 应增强团队协作而非取代它，全自动黑灯工厂很危险。 / 团队协作图谱为智能体提供上下文，并降低 20–40% 的 token 成本。 / AI 采用路径从提示词逐步走向智能体、套件、循环和工厂。</description>
-  </item>
-  <item>
-    <title>Dario Amodei 独家重磅宣布 — Cleo Abram</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/dario-cleoabra-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dario-cleoabra-2026/</guid>
-    <pubDate>Tue, 22 Dec 2026 01:47:36 -0000</pubDate>
-    <description>Dario Amodei 谈 AI 的双重前景与风险、扩展定律，以及为何“向上竞争”至关重要。  要点: 规模定律意味着算力和数据越多，模型在每项认知任务上都更强。 / AI 像生长的植物而非桥梁：强大但不可预测，所以要引导它。 / 没有单一行为体值得信任，公司与政府之间需要制衡。</description>
   </item>
 </channel>
 </rss>

@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 392 位人物 / 981 期访谈
+规模: 392 位人物 / 985 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -106,6 +106,7 @@
 - [Jack Clark / 杰克·克拉克](https://aipodcast.jasonlin.tech/pp/jackclark/): Co-founder & Head of Policy, Anthropic — 2 期
 - [Patrick Collison / 帕特里克·科里森](https://aipodcast.jasonlin.tech/pp/collison/): Co-founder & CEO, Stripe — 2 期
 - [Michael I. Jordan / 迈克尔·乔丹](https://aipodcast.jasonlin.tech/pp/mjordan/): Professor, UC Berkeley; foundations of machine learning — 2 期
+- [Clément Delangue / 克莱芒·德隆格](https://aipodcast.jasonlin.tech/pp/delangue/): Co-founder & CEO, Hugging Face — 2 期
 - [Jacob Lauritzen / 雅各布·劳里岑](https://aipodcast.jasonlin.tech/pp/jacoblauritzen/): CTO, Legora — 2 期
 - [Jeremy Howard / 杰里米·霍华德](https://aipodcast.jasonlin.tech/pp/jhoward/): Co-founder, fast.ai & Answer.AI — 2 期
 - [Ari Morcos / 阿里·莫尔科斯](https://aipodcast.jasonlin.tech/pp/arimorcos/): CEO of Datology AI, former Meta AI researcher — 2 期
@@ -126,11 +127,13 @@
 - [Marvin Schwaibold / 马文·施瓦博尔德](https://aipodcast.jasonlin.tech/pp/marvinschwaibold/): Product design leader at Shopify — 2 期
 - [Ari Weinstein / 阿里·温斯坦](https://aipodcast.jasonlin.tech/pp/ariweinstein/): Product & Engineering Lead, Computer Use, OpenAI — 2 期
 - [Rob Snyder / 罗布·斯奈德](https://aipodcast.jasonlin.tech/pp/robsnyder/): Startup Advisor, Author of The Power of Pull — 2 期
+- [Christof Koch / 克里斯托夫·科赫](https://aipodcast.jasonlin.tech/pp/christofkoch/): Meritorious Investigator, Allen Institute — 2 期
 - [Ioannis Antonoglou / 扬尼斯·安东诺格鲁](https://aipodcast.jasonlin.tech/pp/antonoglou/): Co-founder & CTO, Reflection AI — 2 期
 - [David Silver / 大卫·西尔弗](https://aipodcast.jasonlin.tech/pp/dsilver/): Principal Research Scientist, DeepMind — 2 期
 - [Misha Laskin / 米沙·拉斯金](https://aipodcast.jasonlin.tech/pp/laskin/): Co-founder & CEO, Reflection AI (prev. DeepMind) — 2 期
 - [Liam Fedus / 利亚姆·费杜斯](https://aipodcast.jasonlin.tech/pp/fedus/): Co-founder, Periodic Labs (ex-OpenAI) — 2 期
 - [Tibo Sottiaux / 蒂博·索蒂奥](https://aipodcast.jasonlin.tech/pp/tibosottiaux/): Head of ChatGPT & Codex (Core Products), OpenAI — 2 期
+- [Melisa Tokmak / 梅莉莎·托克马克](https://aipodcast.jasonlin.tech/pp/melisatokmak/): Founder & CEO, Netic — 2 期
 - [Sam Stephenson / 萨姆·斯蒂芬森](https://aipodcast.jasonlin.tech/pp/samstephenson/): Co-founder and Designer, Granola — 2 期
 - [Tara Seshan / 塔拉·塞珊](https://aipodcast.jasonlin.tech/pp/taraseshan/): Product Lead, OpenAI — 2 期
 - [Grant Sanderson / 格兰特·桑德森](https://aipodcast.jasonlin.tech/pp/grantsanderson/): Creator of 3Blue1Brown; math educator — 2 期
@@ -142,6 +145,7 @@
 - [John Schulman / 约翰·舒尔曼](https://aipodcast.jasonlin.tech/pp/schulman/): Co-founder, OpenAI — 2 期
 - [Joel Lewenstein / 乔尔·卢文斯坦](https://aipodcast.jasonlin.tech/pp/joellewenstein/): Head of Product Design at Anthropic — 2 期
 - [Anima Anandkumar / 阿尼玛·阿南德库马尔](https://aipodcast.jasonlin.tech/pp/animaanandkumar/): Professor at Caltech, Co-founder of Accelerated Understanding — 2 期
+- [Geoffrey Litt / 杰弗里·利特](https://aipodcast.jasonlin.tech/pp/geoffreylitt/): Researcher at Ink & Switch — 2 期
 - [Roshan Sadanani / 罗山·萨达纳尼](https://aipodcast.jasonlin.tech/pp/roshansadanani/): Product & Eng Lead, Grok Bot (SpaceXAI) — 2 期
 - [Tom McGrath / 汤姆·麦格拉思](https://aipodcast.jasonlin.tech/pp/tommcgrath/): Co-founder & Chief Scientist, Goodfire — 2 期
 - [Justin Johnson / 贾斯汀·约翰逊](https://aipodcast.jasonlin.tech/pp/justinjohnson/): Co-founder, World Labs — 2 期
@@ -243,7 +247,6 @@
 - [Yash Patil / 亚什·帕蒂尔](https://aipodcast.jasonlin.tech/pp/yashpatil/): CEO, Applied Compute; ex-OpenAI Researcher — 1 期
 - [Alex Zhang / 亚历克斯·张](https://aipodcast.jasonlin.tech/pp/alexzhang/): PhD Researcher, MIT — 1 期
 - [Alexander Embiricos / 亚历山大·恩比里科斯](https://aipodcast.jasonlin.tech/pp/embiricos/): Product Lead, Dots, OpenAI — 1 期
-- [Christof Koch / 克里斯托夫·科赫](https://aipodcast.jasonlin.tech/pp/christofkoch/): Meritorious Investigator, Allen Institute — 1 期
 - [Danny Martinez / 丹尼·马丁内斯](https://aipodcast.jasonlin.tech/pp/dannymartinez/): CEO, Decimals — 1 期
 - [Leo de Moura / 莱奥·德莫拉](https://aipodcast.jasonlin.tech/pp/leodemoura/): Creator of Lean; Co-creator of Z3 — 1 期
 - [Molly Graham / 莫莉·格雷厄姆](https://aipodcast.jasonlin.tech/pp/mollygraham/): Leadership Coach, Former Google/Facebook Exec — 1 期
@@ -279,7 +282,6 @@
 - [Josh Meier / 乔什·迈尔](https://aipodcast.jasonlin.tech/pp/joshmeier/): Co-founder, Chai Discovery — 1 期
 - [Dmitri Dolgov / 德米特里·多尔戈夫](https://aipodcast.jasonlin.tech/pp/dmitridolgov/): Co-CEO, Waymo — 1 期
 - [Tom Verrilli / 汤姆·维里利](https://aipodcast.jasonlin.tech/pp/tomverrilli/): Chief Product Officer, Whatnot — 1 期
-- [Melisa Tokmak / 梅莉莎·托克马克](https://aipodcast.jasonlin.tech/pp/melisatokmak/): Founder & CEO, Netic — 1 期
 - [Adam Gleave / 亚当·格利夫](https://aipodcast.jasonlin.tech/pp/adamgleave/): Founder & CEO, FAR.AI — 1 期
 - [Tim Cook / 蒂姆·库克](https://aipodcast.jasonlin.tech/pp/timcook/): CEO, Apple — 1 期
 - [Charlie Deets / 查理·迪茨](https://aipodcast.jasonlin.tech/pp/charliedeets/): Designer — Safari, Arc, Dia browsers — 1 期
@@ -360,11 +362,9 @@
 - [Shane Legg / 谢恩·莱格](https://aipodcast.jasonlin.tech/pp/shanelegg/): Co-founder & Chief AGI Scientist, DeepMind — 1 期
 - [Olivier Godement / 奥利维耶·戈德芒](https://aipodcast.jasonlin.tech/pp/godement/): Head of Product, Platform (API) at OpenAI — 1 期
 - [Steve Ruiz / 史蒂夫·鲁伊斯](https://aipodcast.jasonlin.tech/pp/steveruiz/): Founder & CEO, tldraw — 1 期
-- [Clément Delangue / 克莱芒·德隆格](https://aipodcast.jasonlin.tech/pp/delangue/): Co-founder & CEO, Hugging Face — 1 期
 - [Emily Campbell / 艾米莉·坎贝尔](https://aipodcast.jasonlin.tech/pp/emilycampbell/): VP of Design, HackerRank — 1 期
 - [Llion Jones / 利昂·琼斯](https://aipodcast.jasonlin.tech/pp/llion/): Co-founder & CTO, Sakana AI; Transformer co-author — 1 期
 - [Devi Parikh / 黛维·帕里克](https://aipodcast.jasonlin.tech/pp/deviparikh/): Co-founder & Co-CEO, Yutori — 1 期
-- [Geoffrey Litt / 杰弗里·利特](https://aipodcast.jasonlin.tech/pp/geoffreylitt/): Researcher at Ink & Switch — 1 期
 - [Bill Peebles / 比尔·皮布尔斯](https://aipodcast.jasonlin.tech/pp/billpeebles/): AI researcher; former head of OpenAI's Sora, co-inventor of Diffusion Transformers (DiT) — 1 期
 - [Jason Wei / 杰森·魏](https://aipodcast.jasonlin.tech/pp/jasonwei/): AI Researcher (ex-OpenAI) — 1 期
 - [Rooz Mahdavian / 鲁兹·马哈达维安](https://aipodcast.jasonlin.tech/pp/roozmahdavian/): Designer at Neuralink — 1 期
@@ -423,6 +423,7 @@
 - [Alex Cornell: The Prototype That Became Muse](https://aipodcast.jasonlin.tech/e/alexcornell-diveclub-2026/) — Alex Cornell, Dive Club, 2026-12-16
 - [Why Sovereign AI Isn't Just a European Idea | Arthur Mensch, Mistral](https://aipodcast.jasonlin.tech/e/mensch-lightspe-2026/) — Arthur Mensch, Lightspeed, 2026-12-16
 - [The Godfather of Machine Learning: AI Doom Is Science Fiction](https://aipodcast.jasonlin.tech/e/mjordan-51insigh-2026/) — Michael I. Jordan, 51 Insights, 2026-12-16
+- [The Case for Open Source AI](https://aipodcast.jasonlin.tech/e/delangue-alexkant-2026/) — Clément Delangue, Alex Kantrowitz, 2026-12-16
 - [Get Some Sleep: Anthropic Co-founder Jack Clark on What is Coming Next in AI](https://aipodcast.jasonlin.tech/e/jackclark-skynews-2026/) — Jack Clark, Sky News, 2026-12-15
 - [Building Elite AI-Native Engineering Teams with Legora CTO Jacob Lauritzen](https://aipodcast.jasonlin.tech/e/jacoblauritzen-iconiq-2026/) — Jacob Lauritzen, ICONIQ, 2026-12-15
 - [How Google Overcame the Innovator's Dilemma: Inside Gemini's New AI Strategy](https://aipodcast.jasonlin.tech/e/melvinjohnson-lennyspo-2026/) — Melvin Johnson, Lenny’s Podcast, 2026-12-15
@@ -440,7 +441,6 @@
 - [Software Factories, the Future of Engineering, and Mindset with Lauren Tan](https://aipodcast.jasonlin.tech/e/laurentan-mattpalm-2026b/) — Lauren Tan, Matt Palmer, 2026-12-11
 - [Dario Amodei: TIME's 2026 Person of the Year on AI's Next Frontier](https://aipodcast.jasonlin.tech/e/dario-time-2026/) — Dario Amodei, TIME, 2026-12-10
 - [Everyone Is Using AI Wrong: Zynga Founder Mark Pincus on Product Signals and Play](https://aipodcast.jasonlin.tech/e/pincus-scottdcl-2026/) — Mark Pincus, Scott D. Clary - Success Story Podcast, 2026-12-10
-- [Inside Lovable: Engineering the $13B Vibe Coding Machine](https://aipodcast.jasonlin.tech/e/fabianhedin-latentsp-2026/) — Fabian Hedin, Latent Space, 2026-12-10
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml
