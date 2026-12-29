@@ -6,34 +6,34 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 29 Dec 2026 14:52:22 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 15:02:55 -0000</lastBuildDate>
   <item>
-    <title>动态文档作为个人软件 — Recurse Center</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/geoffreylitt-recursec-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/geoffreylitt-recursec-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 14:52:22 -0000</pubDate>
-    <description>Geoffrey Litt 分享动态文档与空间编程如何让更多人掌握计算的完整力量。  要点: 动态文档让非程序员也能用上计算，从笔记逐步长成个人软件。 / 原型必须自己天天用才能发现真问题；起步要窄，但目标应是通用媒介。 / AI 该产出可交互的解释，而不是 diff 或大段文字。</description>
-  </item>
-  <item>
-    <title>Scale AI 总经理 Melisa Tokmak：如何成为 CEO 的倍增器 — Second In Command Podcast with Cameron Herold</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/melisatokmak-secondin-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melisatokmak-secondin-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 14:50:54 -0000</pubDate>
-    <description>Scale AI 总经理 Melisa Tokmak 分享她如何打造公司文档 AI 业务，并成为 CEO 的倍增器。  要点: Scale AI 的数据标注是机器学习基础设施的底层基石。 / 海量文档处理需要微调模型，而非现成方案，才能保证质量。 / 领导者应建立常设组织，而非事必躬亲。</description>
+    <title>开源 AI 的理由 — Alex Kantrowitz</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/delangue-alexkant-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/delangue-alexkant-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:02:55 -0000</pubDate>
+    <description>Hugging Face CEO Clem Delangue 阐述开源 AI 的理由：防止能力与权力过度集中于少数前沿实验室。  要点: 开源 AI 能防止能力、权力与财富危险地集中于少数前沿实验室。 / 能力分散让攻防态势更均衡，整个生态反而更安全。 / 监管应针对具体用例的滥用行为，而不是一刀切禁止开源模型。</description>
   </item>
   <item>
     <title>迈克尔·波伦与克里斯托夫·科赫谈迷幻剂与意识 — UC Berkeley</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/christofkoch-ucberkel-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/christofkoch-ucberkel-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 14:49:22 -0000</pubDate>
+    <pubDate>Tue, 29 Dec 2026 15:02:55 -0000</pubDate>
     <description>神经科学家克里斯托夫·科赫与作家迈克尔·波伦共同探讨意识的本质，以及迷幻剂如何帮助我们理解心智。  要点: 意识是我们唯一直接知道的东西，却仍无客观检验；迷幻药能让意识变得陌生。 / 科赫如今倾向唯心论：物质或许源于大心灵，而非相反。 / 大语言模型没有意识，任何测试都能被它钻空子；无聊对意识卫生至关重要。</description>
   </item>
   <item>
-    <title>开源 AI 的理由 — Alex Kantrowitz</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/delangue-alexkant-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/delangue-alexkant-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 14:48:07 -0000</pubDate>
-    <description>Hugging Face CEO Clem Delangue 阐述开源 AI 的理由：防止能力与权力过度集中于少数前沿实验室。  要点: 开源 AI 能防止能力、权力与财富危险地集中于少数前沿实验室。 / 能力分散让攻防态势更均衡，整个生态反而更安全。 / 监管应针对具体用例的滥用行为，而不是一刀切禁止开源模型。</description>
+    <title>Scale AI 总经理 Melisa Tokmak：如何成为 CEO 的倍增器 — Second In Command Podcast with Cameron Herold</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/melisatokmak-secondin-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melisatokmak-secondin-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:02:55 -0000</pubDate>
+    <description>Scale AI 总经理 Melisa Tokmak 分享她如何打造公司文档 AI 业务，并成为 CEO 的倍增器。  要点: Scale AI 的数据标注是机器学习基础设施的底层基石。 / 海量文档处理需要微调模型，而非现成方案，才能保证质量。 / 领导者应建立常设组织，而非事必躬亲。</description>
+  </item>
+  <item>
+    <title>动态文档作为个人软件 — Recurse Center</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/geoffreylitt-recursec-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/geoffreylitt-recursec-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:02:55 -0000</pubDate>
+    <description>Geoffrey Litt 分享动态文档与空间编程如何让更多人掌握计算的完整力量。  要点: 动态文档让非程序员也能用上计算，从笔记逐步长成个人软件。 / 原型必须自己天天用才能发现真问题；起步要窄，但目标应是通用媒介。 / AI 该产出可交互的解释，而不是 diff 或大段文字。</description>
   </item>
   <item>
     <title>吴恩达谈构建 AI 智能体：评估、原型与智能体框架 — Stanford Online</title>
