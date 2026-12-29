@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aipodcast.jasonlin.tech/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/danbalsam/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/dakshgupta/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/slevine/</loc><lastmod>2026-12-25</lastmod></url>
@@ -61,6 +61,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/simonwillison/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/yoheinakajima/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/gabegreenberg/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/andrewng/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/diogoalmeida/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/jeffbarg/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/katelynlessea/</loc><lastmod>2026-11-27</lastmod></url>
@@ -71,9 +72,10 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/christiano/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/noambrown/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/satya/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/naveenrao/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/sherifmansour/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/aravind/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/amjadmasad/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/amjadmasad/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/dhh/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/cristinacordova/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/jacobcoxon/</loc><lastmod>2026-11-20</lastmod></url>
@@ -88,6 +90,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/monasarantakos/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/nateparrott/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/jaderberg/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/ethanmollick/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/tomjohnson/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/brendanfoody/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/zenorocha/</loc><lastmod>2026-11-13</lastmod></url>
@@ -112,7 +115,6 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/amansingh/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/josephkim/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/sutton/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/ethanmollick/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/chaselochmiller/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/jeetupatel/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/jasonyuan/</loc><lastmod>2026-12-05</lastmod></url>
@@ -123,14 +125,14 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/ariweinstein/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/ankurmoitra/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/robsnyder/</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/naveenrao/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/farzamajeed/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/rujulzaparde/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/anekhasokhal/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/alexdanilowicz/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/andreessen/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/joonpark/</loc><lastmod>2026-10-24</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/andrewng/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/michaelkratsios/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/pp/maxjunestrand/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/kylebarber/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/evanconrad/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/joshgao/</loc><lastmod>2026-10-22</lastmod></url>
@@ -178,7 +180,6 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/ericnguyen/</loc><lastmod>2026-09-26</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/frankhutter/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/johnplatt/</loc><lastmod>2026-09-26</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/maxjunestrand/</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/petersellis/</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/hasani/</loc><lastmod>2026-09-19</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/ermon/</loc><lastmod>2026-09-19</lastmod></url>
@@ -207,7 +208,6 @@
   <url><loc>https://aipodcast.jasonlin.tech/pp/ajeyacotra/</loc><lastmod>2026-09-02</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/justinjohnson/</loc><lastmod>2026-09-02</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/maxwelling/</loc><lastmod>2026-10-27</lastmod></url>
-  <url><loc>https://aipodcast.jasonlin.tech/pp/michaelkratsios/</loc><lastmod>2026-09-13</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/maxhodak/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/felixrieseberg/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/pp/patrickmorgan/</loc><lastmod>2026-08-19</lastmod></url>
@@ -464,6 +464,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/e/yoheinakajima-latentsp-2026/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/gabegreenberg-latentsp-2026/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/kokotajlo-dwarkesh-2026/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/andrewng-stanford-2026/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/diogoalmeida-opendata-2026/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/jeffbarg-latentsp-2026/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/katelynlessea-thepragm-2026/</loc><lastmod>2026-11-27</lastmod></url>
@@ -477,6 +478,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/e/kokotajlo-theroman-2026/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/satya-newyorkt-2026/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/hinton-sineadbo-2026/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/naveenrao-semianal-2026/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/brockman-newyorkt-2026/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/sherifmansour-lennyspo-2026/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026/</loc><lastmod>2026-12-17</lastmod></url>
@@ -484,6 +486,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/e/laurentan-mattpalm-2026/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/amjadmasad-wearedev-2026/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/dhh-thea16zp-2026/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/amjadmasad-networks-2026/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/cristinacordova-latentsp-2026/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/jacobcoxon-ycombina-2026/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/elon-mattpoci-2026b/</loc><lastmod>2026-11-21</lastmod></url>
@@ -512,6 +515,7 @@
   <url><loc>https://aipodcast.jasonlin.tech/e/dylanpatel-tbpn-2026/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/jaderberg-nopriors-2026/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/jensen-howibuil-2026/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/ethanmollick-thenextb-2026/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/tomjohnson-diveclub-2026/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/brendanfoody-sourcery-2026/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/jaderberg-siliconv-2026/</loc><lastmod>2026-11-13</lastmod></url>
@@ -575,12 +579,14 @@
   <url><loc>https://aipodcast.jasonlin.tech/e/andreessen-thea16zp-2026c/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/joonpark-coreweav-2026/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/andrewng-etdigita-2026/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/michaelkratsios-interest-2026/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/altman-stanford-2026/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/jensen-nvidia-2026/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/altman-matthewb-2026/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/andrewng-theecono-2026b/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/elon-teslaq3-2026/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/satya-semafor-2026/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aipodcast.jasonlin.tech/e/maxjunestrand-generalc-2026/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/sundarpichai-alexkant-2026/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/kylebarber-diveclub-2026/</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://aipodcast.jasonlin.tech/e/evanconrad-latentsp-2026/</loc><lastmod>2026-10-22</lastmod></url>
