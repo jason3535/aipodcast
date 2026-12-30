@@ -6,7 +6,35 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 29 Dec 2026 15:02:55 -0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 01:41:23 -0000</lastBuildDate>
+  <item>
+    <title>扎克伯格的千亿美元豪赌 — Cheeky Pint</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/zuckerberg-cheekypi-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/zuckerberg-cheekypi-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 01:41:23 -0000</pubDate>
+    <description>Mark 谈 Meta 的巨额 AI 投入，以及 Muse 智能体如何已能指导综合格斗、采购茶叶，并在用户无感知的情况下编写代码。  要点: 模型本身就是产品，差异化如今藏在后训练与模型设计里。 / 个人超级智能需要多模态、记忆、持久性与分寸感，而不只是写代码。 / 前沿训练必须在看到任何证明之前，就押上巨额算力赌注。</description>
+  </item>
+  <item>
+    <title>与 Ethan Mollick 谈 AI 的苦乐参半的教训 — 胡佛研究所</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/ethanmollick-hooverin-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/ethanmollick-hooverin-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 01:40:05 -0000</pubDate>
+    <description>沃顿商学院教授 Ethan Mollick 讲述他如何借助 AI 作为写作伙伴完成新书《Co-Intelligence》，哪些事他信任 AI、哪些不信任，以及为何在 AI 能力指数级跃升之际，以人为中心的经验依然持久。  要点: AI 的能力边界呈锯齿状：某些任务超人类，某些很弱，且不断变化。 / 管理技能——明确目标、背景和成功标准——是与 AI 代理协作的元技能。 / 苦涩的教训一再重演：暴力学习加算力胜过手工人类知识。</description>
+  </item>
+  <item>
+    <title>应用之后是什么？AI 原生软件的五大原语 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/kwindlahultmankramer-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kwindlahultmankramer-latentsp-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 01:39:08 -0000</pubDate>
+    <description>Deepgram 的 Kwindla Kramer 谈实时多模态 AI、语音智能体，以及重塑 AI 原生软件的五大原语。  要点: 语音是仅次于编程代理的第二快增长 LLM 用例，但偏向企业端且不太显眼。 / 永远不要阻塞语音循环；用快速循环加异步并行推理处理其他一切。 / 语音到语音模型是未来，但目前在准确率、延迟和成本上仍落后于工程化流水线。</description>
+  </item>
+  <item>
+    <title>体现用心的设计细节 — Dive Club</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/michaelbrooksjr-diveclub-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/michaelbrooksjr-diveclub-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 01:38:12 -0000</pubDate>
+    <description>Sunflower 联合创始人兼设计负责人 Michael Brooks Jr. 分享如何打造令人愉悦的邮件体验，以及 AI 如何重塑他的设计工作流。  要点: AI 缩小了想法与执行之间的差距，因此匠心与用心才是真正的护城河。 / 设计师应该在代码和生产环境中做原型，而不只是静态的 Figma 文件。 / 在争夺注意力的环境中，平静、非成瘾性的软件可以成为差异化优势。</description>
+  </item>
   <item>
     <title>开源 AI 的理由 — Alex Kantrowitz</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/delangue-alexkant-2026</link>
@@ -188,34 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/joelcalifa-diveclub-2026/</guid>
     <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
     <description>Joel Califa 分享他如何把个人网站伪装成 SaaS 产品，从超级导航到社会证明，完整讲述创作过程。  要点: 作品集应证明能力而非罗列技能，SaaS 框架让这种证明更有结构。 / AI 擅长生成选项和初稿，但打磨与品味仍靠人。 / 懂得何时舍弃作品是职业能力；生成越容易，完美越难。</description>
-  </item>
-  <item>
-    <title>AI 正悄然让每个人成为创作者 — Lenny’s Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jackbrody-lennyspo-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackbrody-lennyspo-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
-    <description>Suno 首席产品官 Jack 讲述 AI 如何颠覆传统产品思维，让同一个模型同时服务零基础创作者与格莱美获奖制作人。  要点: AI 让创作像消费一样无摩擦，人人都能成为创作者。 / 先看模型能做什么，再去找它能解决的问题。 / 与版权方分成是 AI 商业化的范本。</description>
-  </item>
-  <item>
-    <title>Gemini 后训练副总裁兼 API 负责人谈谷歌如何加速 AI 突破 — The a16z Podcast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/melvinjohnson-thea16zp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/melvinjohnson-thea16zp-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
-    <description>Gemini 后训练副总裁兼 API 负责人 Melvin 讲述谷歌如何加快模型发布节奏、把用户反馈转化为快速迭代，以及为何渐进式改变为初创公司留出空间。  要点: 预训练、后训练与强化学习如今紧密协同迭代，加快了产品交付节奏。 / 信任与权限管理是个人智能体最关键的差异化优势。 / 多智能体集群是与智能水平和思考时间并列的新扩展维度。</description>
-  </item>
-  <item>
-    <title>Y Combinator 如何为 AI 重塑自我 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jaredfriedman-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jaredfriedman-latentsp-2026/</guid>
-    <pubDate>Tue, 22 Dec 2026 01:47:36 -0000</pubDate>
-    <description>YC 合伙人 Jared Friedman 讲述这家加速器为何转型为 AI 原生软件公司——九个月写下的代码超过过去二十年总和。  要点: AI 编程让小团队几个月写出的代码超过过去几十年，重塑了创业公司。 / 开源模型加廉价后训练，在细分场景已能击败前沿模型。 / 算力成为新瓶颈，智能体正成为经济参与者。</description>
-  </item>
-  <item>
-    <title>Anthropic 联合创始人 Jack Clark：如何治理超级智能 AI — Matthieu Stefani - Génération Do It Yourself</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jackclark-matthieu-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jackclark-matthieu-2026/</guid>
-    <pubDate>Tue, 22 Dec 2026 01:47:36 -0000</pubDate>
-    <description>Jack Clark 谈 AI 为何将比互联网与智能手机的总和更具颠覆性，以及人类如何通过制度与基础设施对其进行治理。  要点: AI 对世界的改变将超过智能手机、社交媒体和互联网的总和。 / 我们已接近递归自我改进，人类必须保持控制，不能放任其发生。 / 下一场革命是智能体团队协作，而非单个智能体。</description>
   </item>
 </channel>
 </rss>

@@ -70,5 +70,23 @@
   "from": "Unsupervised Learning",
   "added": "2026-12-27",
   "auto": true
+ },
+ {
+  "pid": "michaelbrooksjr",
+  "en": "Michael Brooks Jr.",
+  "zh": "迈克尔·布鲁克斯二世",
+  "tiEn": "Product Designer, Sunflower",
+  "from": "Dive Club",
+  "added": "2026-12-30",
+  "auto": true
+ },
+ {
+  "pid": "kwindlahultmankramer",
+  "en": "Kwindla Hultman Kramer",
+  "zh": "Kwindla Hultman Kramer",
+  "tiEn": "Cofounder, Daily; Creator, Pipecat",
+  "from": "Latent Space",
+  "added": "2026-12-30",
+  "auto": true
  }
 ]
