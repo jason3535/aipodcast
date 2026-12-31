@@ -6,34 +6,55 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 30 Dec 2026 01:41:23 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 01:37:32 -0000</lastBuildDate>
   <item>
-    <title>扎克伯格的千亿美元豪赌 — Cheeky Pint</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/zuckerberg-cheekypi-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/zuckerberg-cheekypi-2026/</guid>
-    <pubDate>Wed, 30 Dec 2026 01:41:23 -0000</pubDate>
-    <description>Mark 谈 Meta 的巨额 AI 投入，以及 Muse 智能体如何已能指导综合格斗、采购茶叶，并在用户无感知的情况下编写代码。  要点: 模型本身就是产品，差异化如今藏在后训练与模型设计里。 / 个人超级智能需要多模态、记忆、持久性与分寸感，而不只是写代码。 / 前沿训练必须在看到任何证明之前，就押上巨额算力赌注。</description>
+    <title>Benchmark 早餐会：Brendan Foody 与 Yash Patil 谈 AI 现状 — Uncapped | Benchmark Breakfast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/yashpatil-uncapped-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/yashpatil-uncapped-2026/</guid>
+    <pubDate>Thu, 31 Dec 2026 01:37:32 -0000</pubDate>
+    <description>Brendan Foody 与 Yash Patil 畅谈数据效率如何重塑 AI 后训练，从 Mercor 的起步到 Applied Compute 被 Palo Alto Networks 收购。  要点: 企业必须用专有数据做后训练，才能拥有自己的智能并超越前沿模型。 / 评估就是新的产品需求文档：它定义了模型即产品要攻克的山头。 / 尽管效率提升，数据需求仍指数级增长——这是杰文斯悖论。</description>
   </item>
   <item>
-    <title>与 Ethan Mollick 谈 AI 的苦乐参半的教训 — 胡佛研究所</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/ethanmollick-hooverin-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/ethanmollick-hooverin-2026/</guid>
-    <pubDate>Wed, 30 Dec 2026 01:40:05 -0000</pubDate>
-    <description>沃顿商学院教授 Ethan Mollick 讲述他如何借助 AI 作为写作伙伴完成新书《Co-Intelligence》，哪些事他信任 AI、哪些不信任，以及为何在 AI 能力指数级跃升之际，以人为中心的经验依然持久。  要点: AI 的能力边界呈锯齿状：某些任务超人类，某些很弱，且不断变化。 / 管理技能——明确目标、背景和成功标准——是与 AI 代理协作的元技能。 / 苦涩的教训一再重演：暴力学习加算力胜过手工人类知识。</description>
+    <title>如何在 AI 时代竞争并取胜 — David Senra</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/brettaylor-davidsen-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/brettaylor-davidsen-2026/</guid>
+    <pubDate>Thu, 31 Dec 2026 01:36:38 -0000</pubDate>
+    <description>Bret Taylor 谈乐观精神如何驱动创业，以及 AI 如何消除守门人、释放新一代创作者与企业的潜力。  要点: AI 智能体将成为每家公司的数字门面，负责获客、留存与服务。 / 技术会摧毁护城河，品牌与信任才是 AI 时代持久的优势。 / AI 的普及会很慢，限制社会的不是技术，而是人的流程。</description>
   </item>
   <item>
-    <title>应用之后是什么？AI 原生软件的五大原语 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/kwindlahultmankramer-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kwindlahultmankramer-latentsp-2026/</guid>
-    <pubDate>Wed, 30 Dec 2026 01:39:08 -0000</pubDate>
-    <description>Deepgram 的 Kwindla Kramer 谈实时多模态 AI、语音智能体，以及重塑 AI 原生软件的五大原语。  要点: 语音是仅次于编程代理的第二快增长 LLM 用例，但偏向企业端且不太显眼。 / 永远不要阻塞语音循环；用快速循环加异步并行推理处理其他一切。 / 语音到语音模型是未来，但目前在准确率、延迟和成本上仍落后于工程化流水线。</description>
+    <title>AI 智能体如何重塑医疗健康 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/dhruvparthasarathy-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dhruvparthasarathy-latentsp-2026/</guid>
+    <pubDate>Thu, 31 Dec 2026 01:35:39 -0000</pubDate>
+    <description>Commure 首席技术官 Dhruv Parthasarathy 讲述 AI 智能体如何自动化账单、申诉与诊疗决策，降低成本并破解医疗健康的核心痛点。  要点: 医疗的核心成本是行政官僚体系，而非医生薪酬。 / 随着买家向集成系统集中，AI 原生平台将取代碎片化的单点方案。 / AI 让构建更快，也让走错方向更快，从而抬高错误决策的代价。</description>
   </item>
   <item>
     <title>体现用心的设计细节 — Dive Club</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/michaelbrooksjr-diveclub-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/michaelbrooksjr-diveclub-2026/</guid>
-    <pubDate>Wed, 30 Dec 2026 01:38:12 -0000</pubDate>
+    <pubDate>Wed, 30 Dec 2026 01:51:57 -0000</pubDate>
     <description>Sunflower 联合创始人兼设计负责人 Michael Brooks Jr. 分享如何打造令人愉悦的邮件体验，以及 AI 如何重塑他的设计工作流。  要点: AI 缩小了想法与执行之间的差距，因此匠心与用心才是真正的护城河。 / 设计师应该在代码和生产环境中做原型，而不只是静态的 Figma 文件。 / 在争夺注意力的环境中，平静、非成瘾性的软件可以成为差异化优势。</description>
+  </item>
+  <item>
+    <title>应用之后是什么？AI 原生软件的五大原语 — Latent Space</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/kwindlahultmankramer-latentsp-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/kwindlahultmankramer-latentsp-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 01:51:57 -0000</pubDate>
+    <description>Deepgram 的 Kwindla Kramer 谈实时多模态 AI、语音智能体，以及重塑 AI 原生软件的五大原语。  要点: 语音是仅次于编程代理的第二快增长 LLM 用例，但偏向企业端且不太显眼。 / 永远不要阻塞语音循环；用快速循环加异步并行推理处理其他一切。 / 语音到语音模型是未来，但目前在准确率、延迟和成本上仍落后于工程化流水线。</description>
+  </item>
+  <item>
+    <title>与 Ethan Mollick 谈 AI 的苦乐参半的教训 — 胡佛研究所</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/ethanmollick-hooverin-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/ethanmollick-hooverin-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 01:51:57 -0000</pubDate>
+    <description>沃顿商学院教授 Ethan Mollick 讲述他如何借助 AI 作为写作伙伴完成新书《Co-Intelligence》，哪些事他信任 AI、哪些不信任，以及为何在 AI 能力指数级跃升之际，以人为中心的经验依然持久。  要点: AI 的能力边界呈锯齿状：某些任务超人类，某些很弱，且不断变化。 / 管理技能——明确目标、背景和成功标准——是与 AI 代理协作的元技能。 / 苦涩的教训一再重演：暴力学习加算力胜过手工人类知识。</description>
+  </item>
+  <item>
+    <title>扎克伯格的千亿美元豪赌 — Cheeky Pint</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/zuckerberg-cheekypi-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/zuckerberg-cheekypi-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 01:51:57 -0000</pubDate>
+    <description>Mark 谈 Meta 的巨额 AI 投入，以及 Muse 智能体如何已能指导综合格斗、采购茶叶，并在用户无感知的情况下编写代码。  要点: 模型本身就是产品，差异化如今藏在后训练与模型设计里。 / 个人超级智能需要多模态、记忆、持久性与分寸感，而不只是写代码。 / 前沿训练必须在看到任何证明之前，就押上巨额算力赌注。</description>
   </item>
   <item>
     <title>开源 AI 的理由 — Alex Kantrowitz</title>
@@ -195,27 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dakshgupta-latentsp-2026/</guid>
     <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
     <description>Greptile CEO Daksh Gupta 讲述 AI 如何接管代码审查与验证，为何洞察是贬值资产，以及让银行自动合并 AI 生成代码需要什么。  要点: 代码验证必须独立于编码智能体，才能支撑自动化软件工厂。 / 每个洞察都会贬值，必须不断删除并重建产品才能保持领先。 / 精确率与召回率同样重要，误报会被采纳并劣化代码库。</description>
-  </item>
-  <item>
-    <title>大实验室会吞并机器人领域吗？——对话 Sergey Levine — Dwarkesh Patel</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/slevine-dwarkesh-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/slevine-dwarkesh-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
-    <description>加州大学伯克利分校教授、Physical Intelligence 联合创始人 Sergey Levine 探讨机器人模型是否会沿袭大实验室的 AI 路线，以及为何数据而非算法决定了能力边界的参差不齐。  要点: 数据而非算法，才是机器人进步的主要瓶颈。 / 机器人需要基础模型的先验知识，并从部署经验中持续学习。 / 机器人将呈异构形态，多种本体共享同一智能层。</description>
-  </item>
-  <item>
-    <title>与黄仁勋对话：以行动重建信任 — No Priors：AI、机器学习、科技与初创</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jensen-nopriors-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jensen-nopriors-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
-    <description>黄仁勋反思个人过失、重建信任，并阐述美国为何必须在整个人工智能技术栈上保持领先。  要点: AI 是一场完整的工业革命，技术栈每一层都必须在全球取胜。 / 出租芯片而非出售，让英伟达能掌控技术的整个生命周期。 / 继任规划应为董事会创造条件，而不是指定接班人。</description>
-  </item>
-  <item>
-    <title>Joel Califa：把个人作品集做成 SaaS 产品 — Dive Club</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/joelcalifa-diveclub-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/joelcalifa-diveclub-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
-    <description>Joel Califa 分享他如何把个人网站伪装成 SaaS 产品，从超级导航到社会证明，完整讲述创作过程。  要点: 作品集应证明能力而非罗列技能，SaaS 框架让这种证明更有结构。 / AI 擅长生成选项和初稿，但打磨与品味仍靠人。 / 懂得何时舍弃作品是职业能力；生成越容易，完美越难。</description>
   </item>
 </channel>
 </rss>

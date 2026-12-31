@@ -3,7 +3,7 @@
 > 把知名 AI 人物(研究者、实验室建设者、创始人)的英文长访谈整理成中英对照全文，提炼核心观点与反共识，并可针对内容问答。A bilingual reading site of famous AI figures' podcast interviews — full English↔Chinese transcripts, key points, contrarian takes, and Q&A.
 
 站点: https://aipodcast.jasonlin.tech/
-规模: 394 位人物 / 989 期访谈
+规模: 395 位人物 / 992 期访谈
 每期静态页含: 双语速览、核心观点、反共识、章节;互动版含中英对照全文 + 单期/全站问答。
 
 ## 人物 People
@@ -46,6 +46,7 @@
 - [Garry Tan / 陈嘉兴](https://aipodcast.jasonlin.tech/pp/garrytan/): President & CEO, Y Combinator — 6 期
 - [Mike Krieger / 迈克·克里格](https://aipodcast.jasonlin.tech/pp/mikekrieger/): Co-lead, Anthropic Labs · Instagram co-founder — 6 期
 - [Andrej Karpathy / 安德烈·卡帕西](https://aipodcast.jasonlin.tech/pp/karpathy/): Founder, Eureka Labs — 6 期
+- [Bret Taylor / 布雷特·泰勒](https://aipodcast.jasonlin.tech/pp/brettaylor/): Co-founder & CEO of Sierra; Chairman of the Board, OpenAI — 5 期
 - [Lip-Bu Tan / 陈立武](https://aipodcast.jasonlin.tech/pp/lipbutan/): CEO, Intel — 5 期
 - [Aravind Srinivas / 阿拉文德·斯里尼瓦斯](https://aipodcast.jasonlin.tech/pp/aravind/): Co-founder & CEO, Perplexity — 5 期
 - [Brett Adcock / 布雷特·阿德科克](https://aipodcast.jasonlin.tech/pp/brettadcock/): Founder & CEO, Figure — 5 期
@@ -62,7 +63,6 @@
 - [Dylan Field / 迪伦·菲尔德](https://aipodcast.jasonlin.tech/pp/dylanfield/): Co-founder & CEO of Figma — 4 期
 - [Pushmeet Kohli / 普什米特·科利](https://aipodcast.jasonlin.tech/pp/kohli/): VP of Research (AI for Science), Google DeepMind — 4 期
 - [Jürgen Schmidhuber / 于尔根·施密德胡伯](https://aipodcast.jasonlin.tech/pp/schmidhuber/): Director, KAUST AI — 4 期
-- [Bret Taylor / 布雷特·泰勒](https://aipodcast.jasonlin.tech/pp/brettaylor/): Co-founder & CEO of Sierra; Chairman of the Board, OpenAI — 4 期
 - [Zico Kolter / 齐科·科尔特](https://aipodcast.jasonlin.tech/pp/kolter/): Professor, CMU · OpenAI board — 4 期
 - [Gustav Söderström / 古斯塔夫·瑟德斯特伦](https://aipodcast.jasonlin.tech/pp/gustav/): Co-President & CPTO, Spotify — 4 期
 - [Sergey Levine / 谢尔盖·莱文](https://aipodcast.jasonlin.tech/pp/slevine/): Professor, UC Berkeley; co-founder, Physical Intelligence — 3 期
@@ -103,6 +103,7 @@
 - [Noam Shazeer / 诺姆·沙泽尔](https://aipodcast.jasonlin.tech/pp/shazeer/): Co-lead, Google Gemini — 3 期
 - [Jan Leike / 扬·莱克](https://aipodcast.jasonlin.tech/pp/leike/): Alignment Lead, Anthropic — 3 期
 - [Dan Balsam / 丹·巴尔萨姆](https://aipodcast.jasonlin.tech/pp/danbalsam/): Co-founder & CTO, Goodfire — 2 期
+- [Yash Patil / 亚什·帕蒂尔](https://aipodcast.jasonlin.tech/pp/yashpatil/): CEO, Applied Compute; ex-OpenAI Researcher — 2 期
 - [Jack Clark / 杰克·克拉克](https://aipodcast.jasonlin.tech/pp/jackclark/): Co-founder & Head of Policy, Anthropic — 2 期
 - [Patrick Collison / 帕特里克·科里森](https://aipodcast.jasonlin.tech/pp/collison/): Co-founder & CEO, Stripe — 2 期
 - [Michael I. Jordan / 迈克尔·乔丹](https://aipodcast.jasonlin.tech/pp/mjordan/): Professor, UC Berkeley; foundations of machine learning — 2 期
@@ -179,6 +180,7 @@
 - [Nad Chishtie / 纳德·奇什蒂](https://aipodcast.jasonlin.tech/pp/nadchishtie/): Founding Designer & Head of Design, Lovable — 2 期
 - [Michael Truell / 迈克尔·特鲁埃尔](https://aipodcast.jasonlin.tech/pp/truell/): Co-founder & CEO, Cursor — 2 期
 - [Pieter Abbeel / 彼得·阿贝尔](https://aipodcast.jasonlin.tech/pp/abbeel/): Professor, UC Berkeley — 2 期
+- [Dhruv Parthasarathy / 德鲁夫·帕塔萨拉蒂](https://aipodcast.jasonlin.tech/pp/dhruvparthasarathy/): Co-founder & CTO, Commure — 1 期
 - [Michael Brooks Jr. / 迈克尔·布鲁克斯二世](https://aipodcast.jasonlin.tech/pp/michaelbrooksjr/): Product Designer, Sunflower — 1 期
 - [Kwindla Hultman Kramer / Kwindla Hultman Kramer](https://aipodcast.jasonlin.tech/pp/kwindlahultmankramer/): Cofounder, Daily; Creator, Pipecat — 1 期
 - [Daksh Gupta / 达克什·古普塔](https://aipodcast.jasonlin.tech/pp/dakshgupta/): CEO, Greptile — 1 期
@@ -246,7 +248,6 @@
 - [Luca Ferrari / 卢卡·法拉利](https://aipodcast.jasonlin.tech/pp/lucaferrari/): Co-founder & CEO, Bending Spoons — 1 期
 - [Rhiannon Bell / 里安农·贝尔](https://aipodcast.jasonlin.tech/pp/rhiannonbell/): VP of UX, Google Search — 1 期
 - [Amin Vahdat / 阿明·瓦赫达特](https://aipodcast.jasonlin.tech/pp/aminvahdat/): Chief Technologist for AI Infrastructure, Google — 1 期
-- [Yash Patil / 亚什·帕蒂尔](https://aipodcast.jasonlin.tech/pp/yashpatil/): CEO, Applied Compute; ex-OpenAI Researcher — 1 期
 - [Alex Zhang / 亚历克斯·张](https://aipodcast.jasonlin.tech/pp/alexzhang/): PhD Researcher, MIT — 1 期
 - [Alexander Embiricos / 亚历山大·恩比里科斯](https://aipodcast.jasonlin.tech/pp/embiricos/): Product Lead, Dots, OpenAI — 1 期
 - [Danny Martinez / 丹尼·马丁内斯](https://aipodcast.jasonlin.tech/pp/dannymartinez/): CEO, Decimals — 1 期
@@ -403,8 +404,10 @@
 - [Albert Gu / 阿尔伯特·顾](https://aipodcast.jasonlin.tech/pp/albertgu/): Assistant Professor, CMU; Co-founder, Cartesia — 1 期
 
 ## 最新访谈 Latest episodes
+- [How AI Agents Are Transforming Healthcare](https://aipodcast.jasonlin.tech/e/dhruvparthasarathy-latentsp-2026/) — Dhruv Parthasarathy, Latent Space, 2026-12-30
 - [Design Details That Show You Care](https://aipodcast.jasonlin.tech/e/michaelbrooksjr-diveclub-2026/) — Michael Brooks Jr., Dive Club, 2026-12-29
 - [What Comes After Apps? The 5 Primitives of AI-Native Software](https://aipodcast.jasonlin.tech/e/kwindlahultmankramer-latentsp-2026/) — Kwindla Hultman Kramer, Latent Space, 2026-12-29
+- [How to Compete and Win in the Age of AI](https://aipodcast.jasonlin.tech/e/brettaylor-davidsen-2026/) — Bret Taylor, David Senra, 2026-12-27
 - [Do AI Models Know When They're Cheating? Goodfire CTO Daniel Balsam on Interpretability](https://aipodcast.jasonlin.tech/e/danbalsam-latentsp-2026/) — Dan Balsam, Latent Space, 2026-12-26
 - [The Death of Human Code Review? Greptile CEO Daksh Gupta on Automating Code Validation](https://aipodcast.jasonlin.tech/e/dakshgupta-latentsp-2026/) — Daksh Gupta, Latent Space, 2026-12-24
 - [Are the Big Labs About to Eat Robotics? – Sergey Levine](https://aipodcast.jasonlin.tech/e/slevine-dwarkesh-2026/) — Sergey Levine, Dwarkesh Patel, 2026-12-22
@@ -415,6 +418,7 @@
 - [Anthropic, Claude Code & the Future of Programming with Boris Cherny and Katelyn Lesse](https://aipodcast.jasonlin.tech/e/boris-lexfridm-2026/) — Boris Cherny, Lex Fridman Podcast, 2026-12-21
 - [How Y Combinator Reinvented Itself for AI](https://aipodcast.jasonlin.tech/e/jaredfriedman-latentsp-2026/) — Jared Friedman, Latent Space, 2026-12-21
 - [The Bittersweet Lesson of AI with Ethan Mollick](https://aipodcast.jasonlin.tech/e/ethanmollick-hooverin-2026/) — Ethan Mollick, Hoover Institution, 2026-12-21
+- [Benchmark Breakfast: Brendan Foody & Yash Patil on the State of AI](https://aipodcast.jasonlin.tech/e/yashpatil-uncapped-2026/) — Yash Patil, Uncapped | Benchmark Breakfast, 2026-12-21
 - [Anthropic Co-Founder Jack Clark on Governing Superintelligent AI](https://aipodcast.jasonlin.tech/e/jackclark-matthieu-2026/) — Jack Clark, Matthieu Stefani - Génération Do It Yourself, 2026-12-20
 - [How AI Could Destroy Jobs, Destabilise Society and Threaten Humanity](https://aipodcast.jasonlin.tech/e/hinton-channel4-2026/) — Geoffrey Hinton, Channel 4 News, 2026-12-18
 - [World Models: Enabling the Next AI Revolution](https://aipodcast.jasonlin.tech/e/lecun-mainconf-2026/) — Yann LeCun, MAIN Conference, 2026-12-18
@@ -440,9 +444,6 @@
 - [What AI Is Not Changing: Jeff Patton on the Fundamentals of Great Products](https://aipodcast.jasonlin.tech/e/jeffpatton-lennyspo-2026/) — Jeff Patton, Lenny’s Podcast, 2026-12-13
 - [Silicon Valley Is Reward Hacking: Decoding Startup Metrics](https://aipodcast.jasonlin.tech/e/jessyhuang-latentsp-2026/) — Jessy Huang, Latent Space, 2026-12-13
 - [Apple CEO John Ternus on AI Strategy: Not Passive, Just Product-First](https://aipodcast.jasonlin.tech/e/johnternus-omrpodca-2026/) — John Ternus, OMR Podcast, 2026-12-13
-- [The Future of Software & The Power of One Person](https://aipodcast.jasonlin.tech/e/tobi-davidsen-2026b/) — Tobi Lütke, David Senra, 2026-12-13
-- [Cognition CEO Scott Wu on Agentic AI and Devin's $1.3B Rise](https://aipodcast.jasonlin.tech/e/scottwu-nopriors-2026/) — Scott Wu, No Priors, 2026-12-12
-- [The Two Shifts Reshaping AI This Year](https://aipodcast.jasonlin.tech/e/benedictevans-thea16zp-2026b/) — Benedict Evans, The a16z Podcast, 2026-12-11
 
 ## 数据接口
 - sitemap: https://aipodcast.jasonlin.tech/sitemap.xml
