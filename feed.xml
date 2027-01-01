@@ -6,27 +6,48 @@
   <atom:link href="https://aipodcast.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>海外一线 AI 人物访谈，中英对照全文阅读——章节速览 · 核心观点/反共识 · AI 问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 31 Dec 2026 01:37:32 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 01:34:31 -0000</lastBuildDate>
   <item>
-    <title>Benchmark 早餐会：Brendan Foody 与 Yash Patil 谈 AI 现状 — Uncapped | Benchmark Breakfast</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/yashpatil-uncapped-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/yashpatil-uncapped-2026/</guid>
-    <pubDate>Thu, 31 Dec 2026 01:37:32 -0000</pubDate>
-    <description>Brendan Foody 与 Yash Patil 畅谈数据效率如何重塑 AI 后训练，从 Mercor 的起步到 Applied Compute 被 Palo Alto Networks 收购。  要点: 企业必须用专有数据做后训练，才能拥有自己的智能并超越前沿模型。 / 评估就是新的产品需求文档：它定义了模型即产品要攻克的山头。 / 尽管效率提升，数据需求仍指数级增长——这是杰文斯悖论。</description>
+    <title>NVIDIA Kumo：面向表格数据的基础模型（斯坦福教授 Jure Leskovec 访谈） — Super Data Science：机器学习与人工智能播客</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/jureleskovec-superdat-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jureleskovec-superdat-2026/</guid>
+    <pubDate>Fri, 01 Jan 2027 01:34:31 -0000</pubDate>
+    <description>斯坦福教授 Jure Leskovec 详解 NVIDIA Kumo 开源基础模型如何将 AI 引入企业表格与关系型数据。  要点: Kumo 为表格数据构建基础模型，无需特征工程即可零样本预测。 / 基于因果模型的合成数据可扩展训练并避免数据污染，且能泛化到真实数据。 / 在智能体时代，人类判断力和基本功变得更重要，而非更不重要。</description>
   </item>
   <item>
-    <title>如何在 AI 时代竞争并取胜 — David Senra</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/brettaylor-davidsen-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/brettaylor-davidsen-2026/</guid>
-    <pubDate>Thu, 31 Dec 2026 01:36:38 -0000</pubDate>
-    <description>Bret Taylor 谈乐观精神如何驱动创业，以及 AI 如何消除守门人、释放新一代创作者与企业的潜力。  要点: AI 智能体将成为每家公司的数字门面，负责获客、留存与服务。 / 技术会摧毁护城河，品牌与信任才是 AI 时代持久的优势。 / AI 的普及会很慢，限制社会的不是技术，而是人的流程。</description>
+    <title>Perplexity CEO Aravind Srinivas：350 亿美元英伟达融资与 IPO 提前至 2027 年 — Deirdre Bosa</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/aravind-deirdreb-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/aravind-deirdreb-2026/</guid>
+    <pubDate>Fri, 01 Jan 2027 01:33:51 -0000</pubDate>
+    <description>Perplexity CEO Aravind Srinivas 谈 350 亿美元英伟达融资、将 IPO 提前至 2027 年，以及面向编程与企业任务的全新统一、模型无关的工作智能体框架。  要点: Perplexity 是模型中立的编排层，而非模型制造商。 / 每个企业级智能体最终都会变成编程智能体。 / 英伟达 350 亿美元融资与 IPO 提前至 2027 年，显示企业业务势头。</description>
+  </item>
+  <item>
+    <title>AI、密码学与安全的未来 — Lex Fridman Podcast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/bruceschneier-lexfridm-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/bruceschneier-lexfridm-2026/</guid>
+    <pubDate>Fri, 01 Jan 2027 01:33:20 -0000</pubDate>
+    <description>传奇密码学家布鲁斯·施奈尔探讨 AI 如何重塑攻防平衡、破解密码学并改变软件安全格局。  要点: AI 放大的是人的能力，真正的威胁是被赋能的人，而非 AI 本身。 / 密码学是对抗性科学，被攻破是常态，因此要在危机前主动升级。 / 在 AI 速度下打补丁已失效，安全需要自愈、敏捷、一开始就做对的系统。</description>
   </item>
   <item>
     <title>AI 智能体如何重塑医疗健康 — Latent Space</title>
     <link>https://aipodcast.jasonlin.tech/#/episode/dhruvparthasarathy-latentsp-2026</link>
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dhruvparthasarathy-latentsp-2026/</guid>
-    <pubDate>Thu, 31 Dec 2026 01:35:39 -0000</pubDate>
+    <pubDate>Thu, 31 Dec 2026 01:47:55 -0000</pubDate>
     <description>Commure 首席技术官 Dhruv Parthasarathy 讲述 AI 智能体如何自动化账单、申诉与诊疗决策，降低成本并破解医疗健康的核心痛点。  要点: 医疗的核心成本是行政官僚体系，而非医生薪酬。 / 随着买家向集成系统集中，AI 原生平台将取代碎片化的单点方案。 / AI 让构建更快，也让走错方向更快，从而抬高错误决策的代价。</description>
+  </item>
+  <item>
+    <title>如何在 AI 时代竞争并取胜 — David Senra</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/brettaylor-davidsen-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/brettaylor-davidsen-2026/</guid>
+    <pubDate>Thu, 31 Dec 2026 01:47:55 -0000</pubDate>
+    <description>Bret Taylor 谈乐观精神如何驱动创业，以及 AI 如何消除守门人、释放新一代创作者与企业的潜力。  要点: AI 智能体将成为每家公司的数字门面，负责获客、留存与服务。 / 技术会摧毁护城河，品牌与信任才是 AI 时代持久的优势。 / AI 的普及会很慢，限制社会的不是技术，而是人的流程。</description>
+  </item>
+  <item>
+    <title>Benchmark 早餐会：Brendan Foody 与 Yash Patil 谈 AI 现状 — Uncapped | Benchmark Breakfast</title>
+    <link>https://aipodcast.jasonlin.tech/#/episode/yashpatil-uncapped-2026</link>
+    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/yashpatil-uncapped-2026/</guid>
+    <pubDate>Thu, 31 Dec 2026 01:47:55 -0000</pubDate>
+    <description>Brendan Foody 与 Yash Patil 畅谈数据效率如何重塑 AI 后训练，从 Mercor 的起步到 Applied Compute 被 Palo Alto Networks 收购。  要点: 企业必须用专有数据做后训练，才能拥有自己的智能并超越前沿模型。 / 评估就是新的产品需求文档：它定义了模型即产品要攻克的山头。 / 尽管效率提升，数据需求仍指数级增长——这是杰文斯悖论。</description>
   </item>
   <item>
     <title>体现用心的设计细节 — Dive Club</title>
@@ -195,27 +216,6 @@
     <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/mjordan-51insigh-2026/</guid>
     <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
     <description>现代机器学习奠基人之一迈克尔·乔丹认为，超级智能毁灭人类的说法属于科幻，而万亿美元级的 AI 押注缺乏清晰商业模式。  要点: AI 的真正风险是就业、不平等和安全漏洞，而不是杀手机器人。 / 开源在操作系统和数据分析领域屡次胜出，在 AI 领域也很可能如此。 / AI 的采用仍处于早期，距离成为成熟的全经济范围技术还需十年以上。</description>
-  </item>
-  <item>
-    <title>前沿 AI 训练的真实运作方式 — Joseph Noel Walker</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/jhoward-josephno-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/jhoward-josephno-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
-    <description>Jeremy Howard 详解前沿 AI 训练的三步流程——从预训练困惑度到 RLHF 与 RLVR，并剖析当下模型为何仍难以与人类良好协作。  要点: 前沿训练仍是预训练、监督微调、RLHF/RLVR 三步；困惑度是衡量能力的根本指标。 / 数据墙是迷思：合成数据混合可避免模型崩溃，分布式异步训练在技术上可行。 / 递归自我改进是渐进式的，并非智能爆炸；澳大利亚需要超越算力的广泛 AI 战略。</description>
-  </item>
-  <item>
-    <title>DoorDash 如何为智能体时代布局 — Y Combinator</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/andyfang-ycombina-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/andyfang-ycombina-2026/</guid>
-    <pubDate>Sun, 27 Dec 2026 01:51:04 -0000</pubDate>
-    <description>DoorDash 联合创始人 Andy 讲述一个 45 分钟搭出的静态网站如何成长为全球配送平台，以及为何快速行动与学习速度仍是公司在智能体时代的核心驱动力。  要点: DoorDash 靠押注郊区市场和餐厅选择取胜，而非照搬 10 分钟配送。 / AI 采用并不均衡，少数先行者贡献了不成比例的成果。 / 对普通用户而言，有信任和上下文的应用内智能体胜过通用智能体。</description>
-  </item>
-  <item>
-    <title>人类代码审查的终结？Greptile CEO Daksh Gupta 谈代码验证自动化 — Latent Space</title>
-    <link>https://aipodcast.jasonlin.tech/#/episode/dakshgupta-latentsp-2026</link>
-    <guid isPermaLink="false">https://aipodcast.jasonlin.tech/e/dakshgupta-latentsp-2026/</guid>
-    <pubDate>Fri, 25 Dec 2026 01:52:11 -0000</pubDate>
-    <description>Greptile CEO Daksh Gupta 讲述 AI 如何接管代码审查与验证，为何洞察是贬值资产，以及让银行自动合并 AI 生成代码需要什么。  要点: 代码验证必须独立于编码智能体，才能支撑自动化软件工厂。 / 每个洞察都会贬值，必须不断删除并重建产品才能保持领先。 / 精确率与召回率同样重要，误报会被采纳并劣化代码库。</description>
   </item>
 </channel>
 </rss>

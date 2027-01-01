@@ -97,5 +97,14 @@
   "from": "Latent Space",
   "added": "2026-12-31",
   "auto": true
+ },
+ {
+  "pid": "bruceschneier",
+  "en": "Bruce Schneier",
+  "zh": "布鲁斯·施奈尔",
+  "tiEn": "Cryptographer and Security Researcher, Harvard Kennedy School",
+  "from": "Lex Fridman Podcast",
+  "added": "2027-01-01",
+  "auto": true
  }
 ]
